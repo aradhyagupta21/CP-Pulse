@@ -83,95 +83,177 @@ router.get('/user-stats/:userId', async (req, res) => {
     let lcStats = { streak: 0, totalSolved: 0, todaySolved: false };
     let gfgStats = { streak: 0, totalSolved: 0, todaySolved: false };
 
-    // 1. Fetch LeetCode Streak & Total Active Days automatically
+    // 1. Fetch LeetCode POTD Streak & Total POTD Solved automatically
     if (user.leetcodeHandle) {
       try {
+        const now = new Date();
+        const year = now.getFullYear();
+        const month = now.getMonth() + 1;
+        const todayStr = now.toISOString().split('T')[0];
+
         const query = `
-          query userStreak($username: String!) {
+          query userPotdStats($username: String!, $year: Int!, $month: Int!) {
             matchedUser(username: $username) {
-              userCalendar {
+              userCalendar(year: $year) {
                 streak
                 totalActiveDays
                 submissionCalendar
               }
-              submitStats {
-                acSubmissionNum {
-                  difficulty
-                  count
+            }
+            activeDailyCodingChallengeQuestion {
+              date
+              userStatus
+              link
+              question {
+                titleSlug
+                title
+                difficulty
+              }
+            }
+            dailyCodingChallengeV2(year: $year, month: $month) {
+              challenges {
+                date
+                userStatus
+                question {
+                  titleSlug
+                  title
                 }
               }
             }
+            recentAcSubmissionList(username: $username, limit: 30) {
+              title
+              titleSlug
+              timestamp
+            }
           }
         `;
+
         const lcRes = await axios.post('https://leetcode.com/graphql', {
           query,
-          variables: { username: user.leetcodeHandle }
+          variables: { username: user.leetcodeHandle, year, month }
         }, {
           headers: {
             'Content-Type': 'application/json',
-            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'
+            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
           },
           timeout: 8000
         });
 
-        const data = lcRes.data?.data?.matchedUser;
-        if (data) {
-          const calendar = data.userCalendar || {};
-          let calendarObj = {};
-          try {
-            calendarObj = JSON.parse(calendar.submissionCalendar || '{}');
-          } catch (_) {}
+        const data = lcRes.data?.data;
+        const activePotd = data?.activeDailyCodingChallengeQuestion;
+        const todaySlug = activePotd?.question?.titleSlug;
+        const activeUserStatus = activePotd?.userStatus;
+        const recentSubmissions = data?.recentAcSubmissionList || [];
 
-          const timestamps = Object.keys(calendarObj).map(Number).sort((a, b) => b - a);
-          const todayStr = new Date().toISOString().split('T')[0];
-          const yesterdayStr = new Date(Date.now() - 86400000).toISOString().split('T')[0];
+        // Check local SheetProgress for POTD
+        const sheetProgress = await dbHelper.getSheetProgress(req.params.userId);
+        const lcProgress = sheetProgress.filter(p => p.patternId === 'potd' && p.status === 'solved');
+        const hasLocalToday = lcProgress.some(p => {
+          const dateStr = p.updatedAt ? new Date(p.updatedAt).toISOString().split('T')[0] : '';
+          return dateStr === todayStr;
+        });
 
-          const activeDates = new Set(
-            timestamps.map(ts => new Date(ts * 1000).toISOString().split('T')[0])
-          );
+        // Check if today's POTD is solved
+        const hasRecentAc = recentSubmissions.some(sub => {
+          if (sub.titleSlug !== todaySlug) return false;
+          const subDate = new Date(Number(sub.timestamp) * 1000).toISOString().split('T')[0];
+          return subDate === todayStr;
+        });
 
-          let computedStreak = calendar.streak || 0;
-          if (activeDates.has(todayStr) || activeDates.has(yesterdayStr)) {
-            let count = 1;
-            let check = activeDates.has(todayStr) ? todayStr : yesterdayStr;
-            while (true) {
-              const prev = new Date(new Date(check).getTime() - 86400000).toISOString().split('T')[0];
-              if (activeDates.has(prev)) {
-                count++;
-                check = prev;
-              } else break;
-            }
-            computedStreak = Math.max(computedStreak, count);
+        const isTodaySolved = activeUserStatus === 'Finish' || activeUserStatus === 'SOLVED' || hasRecentAc || hasLocalToday;
+
+        // Calculate POTD-specific solved count & streak
+        const challenges = data?.dailyCodingChallengeV2?.challenges || [];
+        let potdTotalSolved = 0;
+        let potdStreak = 0;
+
+        challenges.forEach(c => {
+          if (c.userStatus === 'Finish' || c.userStatus === 'SOLVED') {
+            potdTotalSolved++;
           }
+        });
 
-          const totalSolvedCount = calendar.totalActiveDays || activeDates.size || 0;
-          const isTodaySolved = activeDates.has(todayStr);
+        potdTotalSolved = Math.max(potdTotalSolved, lcProgress.length);
 
-          lcStats = {
-            streak: computedStreak,
-            totalSolved: totalSolvedCount,
-            todaySolved: isTodaySolved
-          };
+        const sortedChallenges = [...challenges].sort((a, b) => b.date.localeCompare(a.date));
+        const todayIndex = sortedChallenges.findIndex(c => c.date === todayStr);
+        const checkStart = isTodaySolved ? (todayIndex >= 0 ? todayIndex : 0) : (todayIndex >= 0 ? todayIndex + 1 : 0);
+
+        if (checkStart >= 0 && checkStart < sortedChallenges.length) {
+          for (let i = checkStart; i < sortedChallenges.length; i++) {
+            if (sortedChallenges[i].userStatus === 'Finish' || sortedChallenges[i].userStatus === 'SOLVED') {
+              potdStreak++;
+            } else {
+              break;
+            }
+          }
         }
+
+        lcStats = {
+          streak: potdStreak,
+          totalSolved: potdTotalSolved,
+          todaySolved: isTodaySolved
+        };
       } catch (lcErr) {
         console.warn('LeetCode automatic streak fetch error:', lcErr.message);
+        const sheetProgress = await dbHelper.getSheetProgress(req.params.userId);
+        const lcProgress = sheetProgress.filter(p => p.patternId === 'potd' && p.status === 'solved');
+        const todayStr = new Date().toISOString().split('T')[0];
+        const hasLocalToday = lcProgress.some(p => {
+          const dateStr = p.updatedAt ? new Date(p.updatedAt).toISOString().split('T')[0] : '';
+          return dateStr === todayStr;
+        });
+
+        lcStats = {
+          streak: lcProgress.length || 0,
+          totalSolved: lcProgress.length || 0,
+          todaySolved: hasLocalToday
+        };
       }
     }
 
     // 2. Fetch GeeksforGeeks Streak & Total Solved automatically
-    const gfgHandle = user.gfgHandle || user.username;
+    let gfgHandle = user.gfgHandle;
+    if (!gfgHandle && Array.isArray(user.credentials)) {
+      const gfgCred = user.credentials.find(c => c.platform === 'GeeksforGeeks' || c.platform === 'GFG');
+      if (gfgCred?.handle) gfgHandle = gfgCred.handle;
+    }
+    if (!gfgHandle) gfgHandle = user.leetcodeHandle || user.username;
+
     if (gfgHandle) {
       try {
-        const gfgRes = await axios.get(`https://www.geeksforgeeks.org/user/${gfgHandle}/`, {
-          headers: {
-            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
-            'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
-          },
-          timeout: 8000
-        }).catch(() => null);
+        const urlsToTry = [
+          `https://www.geeksforgeeks.org/user/${gfgHandle}/`,
+          `https://www.geeksforgeeks.org/profile/${gfgHandle}`
+        ];
+        
+        let gfgRes = null;
+        for (const url of urlsToTry) {
+          gfgRes = await axios.get(url, {
+            headers: {
+              'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
+              'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+            },
+            timeout: 8000
+          }).catch(() => null);
+
+          if (gfgRes?.data && typeof gfgRes.data === 'string' && (gfgRes.data.includes('pod_') || gfgRes.data.includes('total_problems_solved'))) {
+            break;
+          }
+        }
+
+        const sheetProgress = await dbHelper.getSheetProgress(req.params.userId);
+        const gfgProgress = sheetProgress.filter(p => p.patternId === 'gfg_potd' && p.status === 'solved');
+        const todayStr = new Date().toISOString().split('T')[0];
+        const hasLocalToday = gfgProgress.some(p => {
+          const dateStr = p.updatedAt ? new Date(p.updatedAt).toISOString().split('T')[0] : '';
+          return dateStr === todayStr;
+        });
 
         if (gfgRes?.data) {
-          const html = gfgRes.data.replace(/\\"/g, '"').replace(/\\\\/g, '\\');
+          const html = typeof gfgRes.data === 'string' 
+            ? gfgRes.data.replace(/\\"/g, '"').replace(/\\\\/g, '\\')
+            : JSON.stringify(gfgRes.data);
           
           let totalSolved = 0;
           let currentStreak = 0;
@@ -191,15 +273,15 @@ router.get('/user-stats/:userId', async (req, res) => {
           if (podSolvedMatch) podCorrectSubmissions = parseInt(podSolvedMatch[1], 10);
 
           gfgStats = {
-            streak: currentStreak || longestStreak || 0,
-            totalSolved: podCorrectSubmissions || totalSolved || 0,
-            todaySolved: currentStreak > 0
+            streak: currentStreak || longestStreak || gfgProgress.length || 0,
+            totalSolved: podCorrectSubmissions || totalSolved || gfgProgress.length || 0,
+            todaySolved: currentStreak > 0 || hasLocalToday
           };
         } else {
           gfgStats = {
-            streak: user.gfgStreak || 0,
-            totalSolved: user.gfgTotalSolved || 0,
-            todaySolved: false
+            streak: user.gfgStreak || gfgProgress.length || 0,
+            totalSolved: user.gfgTotalSolved || gfgProgress.length || 0,
+            todaySolved: hasLocalToday
           };
         }
       } catch (gfgErr) {

@@ -6,10 +6,10 @@
     "platform": "Codeforces",
     "targetType": "rating",
     "targetValue": 1200,
-    "currentValue": 1053,
+    "currentValue": 947,
     "isCompleted": false,
     "createdAt": "2026-06-10T20:07:19.477Z",
-    "updatedAt": "2026-06-12T18:12:02.450Z"
+    "updatedAt": "2026-10-09T13:18:02.002Z"
   },
   {
     "_id": "g_mq8i3msatlugz",
@@ -18,9 +18,9 @@
     "platform": "CodeChef",
     "targetType": "rating",
     "targetValue": 1400,
-    "currentValue": 1398,
-    "isCompleted": false,
+    "currentValue": 1416,
+    "isCompleted": true,
     "createdAt": "2026-06-10T20:08:02.842Z",
-    "updatedAt": "2026-06-12T18:12:02.452Z"
+    "updatedAt": "2026-10-09T13:18:02.003Z"
   }
 ]

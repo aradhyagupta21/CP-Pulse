@@ -65,6 +65,7 @@ export default function Potd({ currentUser, stats }) {
 
   // Fallback solved count from stats if available
   const lcSolvedFromStats = stats?.find(s => s.platform === 'LeetCode')?.solvedCount || 0;
+  const gfgSolvedFromStats = stats?.find(s => s.platform === 'GeeksforGeeks' || s.platform === 'GFG')?.solvedCount || 0;
 
   if (isLoading) {
     return (
@@ -227,7 +228,9 @@ export default function Potd({ currentUser, stats }) {
             <div className="flex items-center gap-8">
               <div>
                 <p className="text-[10px] font-bold text-slate-500 uppercase tracking-widest mb-1">Total Solved</p>
-                <div className="text-4xl font-black text-slate-800 dark:text-slate-200">{gfgStats.totalSolved}</div>
+                <div className="text-4xl font-black text-slate-800 dark:text-slate-200">
+                  {gfgStats.totalSolved || gfgSolvedFromStats}
+                </div>
               </div>
               <div className="w-px h-12 bg-slate-200 dark:bg-slate-800"></div>
               <div>
