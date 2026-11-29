@@ -28,8 +28,11 @@
       }
     ],
     "createdAt": "2026-06-10T15:28:38.261Z",
-    "updatedAt": "2026-09-11T09:21:26.055Z",
-    "gfgHandle": "aradhyagupta2108"
+    "updatedAt": "2026-11-29T14:24:31.803Z",
+    "gfgHandle": "aradhyagupta2108",
+    "gfgStreak": 0,
+    "gfgMaxStreak": 37,
+    "gfgTotalSolved": 114
   },
   {
     "_id": "u_mq88sjrrcilas",
@@ -89,7 +92,10 @@
     "friends": [],
     "credentials": [],
     "createdAt": "2026-09-11T06:22:46.101Z",
-    "updatedAt": "2026-09-11T16:49:12.076Z",
-    "gfgHandle": "aradhyagupta2108"
+    "updatedAt": "2026-11-29T14:31:24.612Z",
+    "gfgHandle": "aradhyagupta2108",
+    "gfgStreak": 1,
+    "gfgMaxStreak": 37,
+    "gfgTotalSolved": 115
   }
 ]

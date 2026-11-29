@@ -6,10 +6,10 @@
     "platform": "Codeforces",
     "targetType": "rating",
     "targetValue": 1200,
-    "currentValue": 947,
+    "currentValue": 922,
     "isCompleted": false,
     "createdAt": "2026-06-10T20:07:19.477Z",
-    "updatedAt": "2026-10-09T13:18:02.002Z"
+    "updatedAt": "2026-11-29T14:24:24.320Z"
   },
   {
     "_id": "g_mq8i3msatlugz",
@@ -21,6 +21,6 @@
     "currentValue": 1416,
     "isCompleted": true,
     "createdAt": "2026-06-10T20:08:02.842Z",
-    "updatedAt": "2026-10-09T13:18:02.003Z"
+    "updatedAt": "2026-11-29T14:24:24.320Z"
   }
 ]

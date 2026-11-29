@@ -1,3784 +1,7558 @@
+// Auto-synced from https://dsa.apnacollege.in/sheet/dsa-sheet
+export const APNA_COLLEGE_SHEET_URL = "https://dsa.apnacollege.in/sheet/dsa-sheet";
+
+export const interviewSheetMeta = {
+  title: "DSA Sheet Most Important Interview Questions",
+  description: "Most Important Interview Questions",
+  totalTopics: 34,
+  totalQuestions: 190,
+  difficultyCounts: {"Easy":40,"Medium":115,"Hard":35},
+};
+
+export const interviewTopics = [
+  {
+    "id": "TOPIC_5081_ID",
+    "topicName": "Day 1 : Array (Part 1)",
+    "category": "Array",
+    "seqNo": 1,
+    "questions": [
+      {
+        "id": "QUESTION_8977_ID",
+        "slug": "merge-2-sorted-arrays",
+        "title": "Merge 2 Sorted Arrays",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/merge-sorted-array/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=-1cLK6PaLsQ&list=PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt&index=27",
+        "articleLink": "https://dsa.apnacollege.in/merge-2-sorted-arrays",
+        "avgTime": "10-20 Min",
+        "companies": [
+          "Amdocs",
+          "Brocade",
+          "Goldman Sachs",
+          "Zoho",
+          "Juniper",
+          "Networks",
+          "Linkedin",
+          "Microsoft",
+          "Quikr",
+          "Snapdeal",
+          "Synopsys",
+          "Adobe"
+        ]
+      },
+      {
+        "id": "QUESTION_4160_ID",
+        "slug": "single-number",
+        "title": "Single Number",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/single-number/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/embed/qsbCBduIs40?mute=1&cc_load_policy=0&autoplay=1&start=30",
+        "articleLink": "https://dsa.apnacollege.in/single-number",
+        "avgTime": "10-20 Min",
+        "companies": [
+          "Qualcomm",
+          "Uber",
+          "Airbnb",
+          "Zoho",
+          "Adobe",
+          "Amazon",
+          "Microsoft",
+          "Google",
+          "TCS",
+          "Meta",
+          "Apple"
+        ]
+      },
+      {
+        "id": "QUESTION_1324_ID",
+        "slug": "stock-buy-sell",
+        "title": "Stock Buy & Sell",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/WBzZCm46mFo?t=835",
+        "articleLink": "https://dsa.apnacollege.in/stock-buy-sell",
+        "avgTime": "10-20 Min",
+        "companies": [
+          "Salesforce",
+          "Media.Net",
+          "Walmart",
+          "Swiggy",
+          "Amazon",
+          "DE Shaw",
+          "Directi",
+          "Flipkart",
+          "Goldman Sachs",
+          "Intuit",
+          "MakeMyTrip",
+          "Microsoft",
+          "Ola",
+          "Oracle",
+          "Paytm",
+          "Pubmatic",
+          "Quikr",
+          "Google"
+        ]
+      },
+      {
+        "id": "QUESTION_2877_ID",
+        "slug": "pow-xn",
+        "title": "Pow (x^n)",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/powx-n/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/WBzZCm46mFo?t=21",
+        "articleLink": "https://dsa.apnacollege.in/pow-xn",
+        "avgTime": "20-25 min",
+        "companies": [
+          "Meta",
+          "Amazon",
+          "Google",
+          "JP morgan",
+          "citadel",
+          "Linkedin",
+          "Oracle",
+          "Microsoft",
+          "Salesforce"
+        ]
+      },
+      {
+        "id": "QUESTION_5430_ID",
+        "slug": "majority-element",
+        "title": "Majority Element",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/majority-element/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/_xqIp2rj8bo?t=882",
+        "articleLink": "https://dsa.apnacollege.in/majority-element",
+        "avgTime": "10-20 Min",
+        "companies": [
+          "Google",
+          "Amazon"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_9842_ID",
+    "topicName": "Day 2 : Array (Part 2)",
+    "category": "Array",
+    "seqNo": 2,
+    "questions": [
+      {
+        "id": "QUESTION_2285_ID",
+        "slug": "kadanes-algorithm",
+        "title": "Kadane's Algorithm",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/maximum-subarray/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/9IZYqostl2M?t=760",
+        "articleLink": null,
+        "avgTime": "20-25 min",
+        "companies": [
+          "Facebook",
+          "Microsoft"
+        ]
+      },
+      {
+        "id": "QUESTION_2510_ID",
+        "slug": "sort-array-of-0s-1s-2s",
+        "title": "Sort array of 0s, 1s & 2s",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/sort-colors/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=J48aGjfjYTI&list=PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt&index=26",
+        "articleLink": "https://dsa.apnacollege.in/sort-array-of-0s-1s-2s",
+        "avgTime": "20-25 min",
+        "companies": [
+          "MakeMyTrip",
+          "Amazon",
+          "Microsoft"
+        ]
+      },
+      {
+        "id": "QUESTION_6185_ID",
+        "slug": "4sum",
+        "title": "4Sum",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/4sum/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=X6sL8JTROLY",
+        "articleLink": "https://dsa.apnacollege.in/4sum",
+        "avgTime": "20-25 min",
+        "companies": [
+          "Adobe",
+          "OYO",
+          "Uber",
+          "Microsoft",
+          "Apple",
+          "TCS",
+          "Rubrik"
+        ]
+      },
+      {
+        "id": "QUESTION_6712_ID",
+        "slug": "3sum",
+        "title": "3Sum",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/3sum/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=K-RsltkN63w",
+        "articleLink": "https://dsa.apnacollege.in/3sum",
+        "avgTime": "20-25 min",
+        "companies": [
+          "Snapdeal",
+          "Times Internet",
+          "Samsung",
+          "Morgan Stanley",
+          "Microsoft",
+          "Amazon",
+          "Adobe"
+        ]
+      },
+      {
+        "id": "QUESTION_7815_ID",
+        "slug": "container-with-most-water",
+        "title": "Container with most water",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/container-with-most-water/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=EbkMABpP52U",
+        "articleLink": "https://dsa.apnacollege.in/container-with-most-water",
+        "avgTime": "20-25 min",
+        "companies": [
+          "Flipkart",
+          "Dunzo"
+        ]
+      },
+      {
+        "id": "QUESTION_6433_ID",
+        "slug": "search-in-2d-matrix",
+        "title": "Search in 2d matrix",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/search-a-2d-matrix/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/LEFFjgt5i6w?t=882",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Meta",
+          "Visa",
+          "Uber",
+          "Amazon",
+          "Goldman Sachs",
+          "Cisco",
+          "Apple"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_4929_ID",
+    "topicName": "Day 3 : Array (Part 3)",
+    "category": "Array",
+    "seqNo": 3,
+    "questions": [
+      {
+        "id": "QUESTION_9315_ID",
+        "slug": "set-matrix-zeroes",
+        "title": "Set matrix zeroes",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/set-matrix-zeroes/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": "https://dsa.apnacollege.in/set-matrix-zeroes",
+        "avgTime": "20-25 min",
+        "companies": [
+          "Microsoft",
+          "Amazon"
+        ]
+      },
+      {
+        "id": "QUESTION_3970_ID",
+        "slug": "next-permutation",
+        "title": "Next permutation",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/next-permutation/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/-1cLK6PaLsQ?list=PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt&t=967",
+        "articleLink": "https://dsa.apnacollege.in/next-permutation",
+        "avgTime": "20-25 min",
+        "companies": [
+          "Uber",
+          "Adobe",
+          "Goldman Sachs"
+        ]
+      },
+      {
+        "id": "QUESTION_9567_ID",
+        "slug": "product-of-array-except-self",
+        "title": "Product of array except self",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/product-of-array-except-self/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=TW2m8m_FNJE",
+        "articleLink": "https://dsa.apnacollege.in/product-of-array-except-self",
+        "avgTime": "20-25 min",
+        "companies": [
+          "Goldman Sachs",
+          "Ola",
+          "Google"
+        ]
+      },
+      {
+        "id": "QUESTION_1242_ID",
+        "slug": "merge-overlapping-intervals",
+        "title": "Merge overlapping intervals",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/merge-intervals/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": "https://dsa.apnacollege.in/merge-overlapping-intervals",
+        "avgTime": "20-25 min",
+        "companies": [
+          "Google"
+        ]
+      },
+      {
+        "id": "QUESTION_5727_ID",
+        "slug": "longest-substring-without-repeating",
+        "title": "Longest substring without repeating",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/longest-substring-without-repeating-characters/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": "https://dsa.apnacollege.in/longest-substring-without-repeating",
+        "avgTime": "20-25 min",
+        "companies": [
+          "Morgan Stanley",
+          "Amazon"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_4191_ID",
+    "topicName": "Day 4 : Array (Part 4)",
+    "category": "Array",
+    "seqNo": 4,
+    "questions": [
+      {
+        "id": "QUESTION_2768_ID",
+        "slug": "spiral-matrix",
+        "title": "Spiral Matrix",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/spiral-matrix/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/XMpdvwUObho?si=opqd98A9rm0GiTMG",
+        "articleLink": null,
+        "avgTime": "20-25 min",
+        "companies": [
+          "Flipkart",
+          "Societe generale",
+          "Apple"
+        ]
+      },
+      {
+        "id": "QUESTION_2715_ID",
+        "slug": "subarray-sum-equals-k",
+        "title": "Subarray sum equals k",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/subarray-sum-equals-k/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/KDH4mhFVvHw?si=LGsc4jbq5QZ0QnsO",
+        "articleLink": "https://dsa.apnacollege.in/subarray-sum-equals-k",
+        "avgTime": "20-25 min",
+        "companies": [
+          "Snapdeal",
+          "Microsoft"
+        ]
+      },
+      {
+        "id": "QUESTION_1243_ID",
+        "slug": "find-duplicate",
+        "title": "Find Duplicate",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/find-the-duplicate-number/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/0Fxc_jKj2vo?t=2000",
+        "articleLink": null,
+        "avgTime": "20-25 min",
+        "companies": [
+          "Yahoo",
+          "Adobe",
+          "IBM",
+          "Goldman Sachs",
+          "Apple"
+        ]
+      },
+      {
+        "id": "QUESTION_3686_ID",
+        "slug": "count-inversions",
+        "title": "Count Inversions",
+        "difficulty": "Hard",
+        "problemLink": "https://www.hackerrank.com/challenges/ctci-merge-sort/problem",
+        "platform": "HR",
+        "solutionLink": "https://www.youtube.com/watch?v=ynnWDBTdVi0",
+        "articleLink": "https://dsa.apnacollege.in/count-inversions",
+        "avgTime": "40-60 min",
+        "companies": [
+          "Salesforce",
+          "Google",
+          "Amazon"
+        ]
+      },
+      {
+        "id": "QUESTION_6737_ID",
+        "slug": "search-in-sorted-matrix-ii",
+        "title": "Search in Sorted matrix II",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/search-a-2d-matrix-ii/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/LEFFjgt5i6w?si=E2QRmGvkNcrrv64t",
+        "articleLink": null,
+        "avgTime": "20-25 min",
+        "companies": [
+          "Amazon",
+          "Microsoft",
+          "Meta",
+          "TCS",
+          "Apple",
+          "Oracle"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_4812_ID",
+    "topicName": "Day 5 : Array (Part 5)",
+    "category": "Array",
+    "seqNo": 5,
+    "questions": [
+      {
+        "id": "QUESTION_3734_ID",
+        "slug": "trapping-rainwater",
+        "title": "Trapping Rainwater",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/trapping-rain-water/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=UHHp8USwx4M",
+        "articleLink": "https://dsa.apnacollege.in/trapping-rainwater",
+        "avgTime": "40-60 min",
+        "companies": [
+          "Samsung"
+        ]
+      },
+      {
+        "id": "QUESTION_3100_ID",
+        "slug": "sliding-window-maximum",
+        "title": "Sliding Window Maximum",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/sliding-window-maximum/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=XwG5cozqfaM",
+        "articleLink": null,
+        "avgTime": "50-70 min",
+        "companies": [
+          "Microsoft",
+          "Google",
+          "Flipkart",
+          "Amazon",
+          "Directi"
+        ]
+      },
+      {
+        "id": "QUESTION_3108_ID",
+        "slug": "largest-rectangle-in-a-histogram",
+        "title": "Largest Rectangle in a Histogram",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/largest-rectangle-in-histogram/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=ysy1o-QEj3k",
+        "articleLink": "https://dsa.apnacollege.in/largest-rectangle-in-a-histogram",
+        "avgTime": "40-60 min",
+        "companies": [
+          "Myntra",
+          "DE Shaw",
+          "Adobe",
+          "Google",
+          "TCS",
+          "Meta",
+          "Doordash"
+        ]
+      },
+      {
+        "id": "QUESTION_8953_ID",
+        "slug": "reverse-pairs",
+        "title": "Reverse Pairs",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/reverse-pairs/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "Uber",
+          "Apple",
+          "Adobe",
+          "Amazon"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_3922_ID",
+    "topicName": "Day 6 : Strings (Part 1)",
+    "category": "Strings",
+    "seqNo": 6,
+    "questions": [
+      {
+        "id": "QUESTION_2131_ID",
+        "slug": "valid-palindrome",
+        "title": "Valid Palindrome",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/valid-palindrome/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/dSRFgEs3a6A?si=WUcnajw8nRAsHlb4",
+        "articleLink": "https://dsa.apnacollege.in/valid-palindrome",
+        "avgTime": "10-20 min",
+        "companies": [
+          "Cisco",
+          "Amazon",
+          "DE Shaw",
+          "Facebook",
+          "FactSet",
+          "Morgan Stanley",
+          "Paytm",
+          "Zoho"
+        ]
+      },
+      {
+        "id": "QUESTION_6640_ID",
+        "slug": "valid-anagram",
+        "title": "Valid Anagram",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/valid-anagram/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": "https://dsa.apnacollege.in/valid-anagram",
+        "avgTime": "10-20 min",
+        "companies": [
+          "Flipkart",
+          "Nagarro",
+          "Media.Net",
+          "Directi",
+          "Google",
+          "Adobe"
+        ]
+      },
+      {
+        "id": "QUESTION_4157_ID",
+        "slug": "string-compression",
+        "title": "String Compression",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/string-compression/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/cAB15h6-sWA?si=eS5enMt3366LGh-7",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Salesforce",
+          "Amazon",
+          "Meta",
+          "GoDaddy",
+          "Pinterest",
+          "Yandex"
+        ]
+      },
+      {
+        "id": "QUESTION_2734_ID",
+        "slug": "reverse-words-in-string",
+        "title": "Reverse Words in String",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/reverse-words-in-a-string/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/RitppzIdMCo?si=bLqHmxS1_C_HlODW",
+        "articleLink": "https://dsa.apnacollege.in/reverse-words-in-string",
+        "avgTime": "20-30 min",
+        "companies": [
+          "Amazon",
+          "Zoho",
+          "Google",
+          "TCS",
+          "Adobe",
+          "Infosys",
+          "Nvidia",
+          "Accenture"
+        ]
+      },
+      {
+        "id": "QUESTION_8621_ID",
+        "slug": "remove-all-occurrences",
+        "title": "Remove All Occurrences",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/remove-all-occurrences-of-a-substring/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/dSRFgEs3a6A?si=OP8Zzi_5VDRzKwju",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Google",
+          "Microsoft",
+          "IBM"
+        ]
+      },
+      {
+        "id": "QUESTION_1140_ID",
+        "slug": "permutation-in-string",
+        "title": "Permutation in String",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/permutation-in-string/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/VXewy91P0S4?si=LpzKLUD9PZf_9Nra",
+        "articleLink": "https://dsa.apnacollege.in/permutation-in-string",
+        "avgTime": "20-30 min",
+        "companies": [
+          "Adobe",
+          "Goldman Sachs",
+          "Uber"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_5424_ID",
+    "topicName": "Day 7 : Strings (Part 2)",
+    "category": "Strings",
+    "seqNo": 7,
+    "questions": [
+      {
+        "id": "QUESTION_7763_ID",
+        "slug": "group-anagrams",
+        "title": "Group Anagrams",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/group-anagrams/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "TCS",
+          "salesforce",
+          "Oracle",
+          "Amazon",
+          "Nvidia",
+          "Meta",
+          "PayPal",
+          "Adobe",
+          "Google"
+        ]
+      },
+      {
+        "id": "QUESTION_7639_ID",
+        "slug": "minimum-window-substring",
+        "title": "Minimum Window Substring",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/minimum-window-substring/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "Atlassian",
+          "Amazon",
+          "Flipkart",
+          "Microsoft",
+          "MakeMyTrip",
+          "Google",
+          "Airbnb"
+        ]
+      },
+      {
+        "id": "QUESTION_5762_ID",
+        "slug": "longest-common-prefix",
+        "title": "Longest Common Prefix",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/longest-common-prefix/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Microsoft",
+          "Apple",
+          "Deloitte",
+          "Infosys",
+          "Amdocs",
+          "Google",
+          "Meta",
+          "TCS",
+          "Amazon"
+        ]
+      },
+      {
+        "id": "QUESTION_9145_ID",
+        "slug": "kmp-algorithm",
+        "title": "KMP Algorithm",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/longest-happy-prefix/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "Amazon",
+          "Google"
+        ]
+      },
+      {
+        "id": "QUESTION_8608_ID",
+        "slug": "robin-karp-algorithm",
+        "title": "Robin-Karp Algorithm",
+        "difficulty": "Hard",
+        "problemLink": null,
+        "platform": null,
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "Microsoft"
+        ]
+      },
+      {
+        "id": "QUESTION_1740467040955_ID",
+        "slug": "reverse-words-in-string-2",
+        "title": "Reverse Words in String",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/reverse-words-in-a-string/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/embed/RitppzIdMCo",
+        "articleLink": null,
+        "avgTime": "20-30",
+        "companies": [
+          "Google",
+          "Infosys",
+          "Accenture",
+          "TCS",
+          "Meta",
+          "Amazon"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_9251_ID",
+    "topicName": "Day 8 : Binary Search",
+    "category": "Binary Search",
+    "seqNo": 8,
+    "questions": [
+      {
+        "id": "QUESTION_1531_ID",
+        "slug": "aggressive-cows",
+        "title": "Aggressive Cows",
+        "difficulty": "Medium",
+        "problemLink": "https://www.spoj.com/problems/AGGRCOW/",
+        "platform": "SPOJ",
+        "solutionLink": "https://youtu.be/7wOzDqsfXy0?si=c6eVx-Wc-1GIrj0y",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Adobe"
+        ]
+      },
+      {
+        "id": "QUESTION_7033_ID",
+        "slug": "peak-index-in-mountain-array",
+        "title": "Peak Index in Mountain Array",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/peak-index-in-a-mountain-array/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/RjxD6UXGlhc?si=cw3-q4z5Z005_R5G",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Amazon",
+          "Meta",
+          "Microsoft",
+          "Adobe",
+          "DE Shaw",
+          "Accenture",
+          "TCS",
+          "Google"
+        ]
+      },
+      {
+        "id": "QUESTION_8531_ID",
+        "slug": "search-in-rotated-sorted",
+        "title": "Search in Rotated Sorted Array ",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/search-in-rotated-sorted-array/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/6WNZQBHWQJs?si=MihpDB7KJ2aCOO9u",
+        "articleLink": "https://dsa.apnacollege.in/search-in-rotated-sorted",
+        "avgTime": "20-30 min",
+        "companies": [
+          "Google",
+          "Goldman Sachs",
+          "Paytm",
+          "Visa",
+          "MakeMyTrip",
+          "Intuit",
+          "Hike",
+          "Flipkart",
+          "DE Shaw",
+          "Amazon",
+          "Adobe",
+          "Microsoft"
+        ]
+      },
+      {
+        "id": "QUESTION_9234_ID",
+        "slug": "single-element-in-sorted-array",
+        "title": "Single Element in Sorted Array",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/single-element-in-a-sorted-array/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/qsbCBduIs40?si=RDuU5EnemxN6j6mW",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Microsoft",
+          "Google",
+          "Meta",
+          "Apple",
+          "Infosys",
+          "Flipkart",
+          "TCS",
+          "blinkit"
+        ]
+      },
+      {
+        "id": "QUESTION_6294_ID",
+        "slug": "allocate-minimum-pages",
+        "title": "Allocate Minimum Pages",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/minimized-maximum-of-products-distributed-to-any-store/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/JRAByolWqhw?t=32",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Amazon",
+          "Salesforce",
+          "Google"
+        ]
+      },
+      {
+        "id": "QUESTION_8427_ID",
+        "slug": "painters-partition",
+        "title": "Painter’s Partition",
+        "difficulty": "Medium",
+        "problemLink": "https://www.hackerearth.com/problem/algorithm/painters-partition/",
+        "platform": "HE",
+        "solutionLink": "https://youtu.be/srsFN5OHBgw?si=k7hAiRe8HnPi4NHF",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Amazon",
+          "Google",
+          "Microsoft",
+          "Oracle"
+        ]
+      },
+      {
+        "id": "QUESTION_7965_ID",
+        "slug": "median-of-2-sorted-arrays",
+        "title": "Median of 2 Sorted Arrays",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "Salesforce",
+          "Oracle",
+          "Google",
+          "Adobe",
+          "Microsoft",
+          "Amazon",
+          "DE Shaw",
+          "Flipkart",
+          "Meta"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_3565_ID",
+    "topicName": "Day 9 : Recursion & Backtracking",
+    "category": "Recursion & Backtracking",
+    "seqNo": 9,
+    "questions": [
+      {
+        "id": "QUESTION_8263_ID",
+        "slug": "n-queens",
+        "title": "N Queens",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/n-queens/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/BdSJnIdR-4s?si=w5K9IKkKeecaXaq7",
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "Salesforce",
+          "Meta",
+          "TCS",
+          "Apple",
+          "citadel",
+          "Oracle",
+          "Google",
+          "Amazon",
+          "Microsoft"
+        ]
+      },
+      {
+        "id": "QUESTION_1415_ID",
+        "slug": "palindrome-partitioning",
+        "title": "Palindrome Partitioning",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/palindrome-partitioning/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/aZ0B1eWkSVU?si=4DLqSJjkT9iT0JMS",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Infosys",
+          "Microsoft",
+          "Amazon",
+          "Meta",
+          "Adobe"
+        ]
+      },
+      {
+        "id": "QUESTION_7528_ID",
+        "slug": "combination-sum-i",
+        "title": "Combination Sum I",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/combination-sum/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/jkgZw2WEaqA?si=3YpIrvX_36R4MOa2",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Oracle",
+          "Adobe",
+          "DE Shaw",
+          "Salesforce",
+          "Amazon",
+          "Microsoft"
+        ]
+      },
+      {
+        "id": "QUESTION_8038_ID",
+        "slug": "combination-sum-ii",
+        "title": "Combination Sum II",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/combination-sum-ii/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Microsoft",
+          "Amazon",
+          "Adobe",
+          "Oracle",
+          "Goldman Sachs"
+        ]
+      },
+      {
+        "id": "QUESTION_7502_ID",
+        "slug": "sudoku-solver",
+        "title": "Sudoku Solver",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/sudoku-solver/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/70cP3qtJp-s?si=Mi8inCRxN2n-VlmR",
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "Meta",
+          "Google",
+          "Amazon",
+          "citadel",
+          "Microsoft",
+          "Oracle",
+          "Intuit",
+          "Goldman Sachs"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_4894_ID",
+    "topicName": "Day 10 : Recursion & Backtracking",
+    "category": "Recursion & Backtracking",
+    "seqNo": 10,
+    "questions": [
+      {
+        "id": "QUESTION_2971_ID",
+        "slug": "merge-sort",
+        "title": "Merge Sort",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/sort-an-array/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=cQDtOBTy7_Y&t=12s",
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Apple",
+          "Adobe",
+          "TCS",
+          "Oracle",
+          "Amazon",
+          "Meta",
+          "Infosys"
+        ]
+      },
+      {
+        "id": "QUESTION_8634_ID",
+        "slug": "knights-tour",
+        "title": "Knights Tour",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/check-knight-tour-configuration/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/Sp1jzttFVdE",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Microsoft",
+          "Amazon",
+          "Google",
+          "Meta"
+        ]
+      },
+      {
+        "id": "QUESTION_2764_ID",
+        "slug": "subsets-ii",
+        "title": "Subsets II",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/subsets-ii/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=pNzljlzDCiI&t=2s",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "TCS",
+          "Apple",
+          "Google",
+          "Flipkart",
+          "Microsoft",
+          "Adobe",
+          "Meta",
+          "Uber",
+          "Swiggy",
+          "Amazon"
+        ]
+      },
+      {
+        "id": "QUESTION_5716_ID",
+        "slug": "rat-in-a-maze",
+        "title": "Rat in a Maze",
+        "difficulty": "Medium",
+        "problemLink": "https://www.geeksforgeeks.org/problems/rat-in-a-maze-problem/1",
+        "platform": "GFG",
+        "solutionLink": "https://youtu.be/D8Yze9CDDAw?si=4HiqdNuf2gYtcMMH",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Amazon",
+          "Microsoft"
+        ]
+      },
+      {
+        "id": "QUESTION_8297_ID",
+        "slug": "count-inversions-2",
+        "title": "Count Inversions 2",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/count-the-number-of-inversions/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=ynnWDBTdVi0&t=69s",
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "Amazon",
+          "Salesforce",
+          "Google"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_7754_ID",
+    "topicName": "Day 11 : Linked List (Part 1)",
+    "category": "Linked List",
+    "seqNo": 11,
+    "questions": [
+      {
+        "id": "QUESTION_6546_ID",
+        "slug": "middle-of-a-linked-list",
+        "title": "Middle of a Linked List",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/middle-of-the-linked-list/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=nzaHG0dme4g",
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Intuit",
+          "Qualcomm",
+          "Goldman Sachs",
+          "Google",
+          "Amazon",
+          "Meta"
+        ]
+      },
+      {
+        "id": "QUESTION_8591_ID",
+        "slug": "reverse-linked-list-i",
+        "title": "Reverse Linked List ",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/reverse-linked-list/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=R-CKBYnOv1U",
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Amazon",
+          "PayPal",
+          "Qualcomm",
+          "JP morgan",
+          "TCS",
+          "Apple",
+          "Meta",
+          "Adobe",
+          "Oracle",
+          "Microsoft",
+          "Google"
+        ]
+      },
+      {
+        "id": "QUESTION_9975_ID",
+        "slug": "remove-cycle-in-a-ll",
+        "title": "Remove Cycle in a LL",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/linked-list-cycle-ii/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=-1E8ZMS0gSs",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Google",
+          "Microsoft",
+          "Paytm",
+          "Oracle",
+          "Amazon"
+        ]
+      },
+      {
+        "id": "QUESTION_3185_ID",
+        "slug": "detect-cycle-in-a-ll",
+        "title": "Detect Cycle in a LL",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/linked-list-cycle/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=-1E8ZMS0gSs",
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Samsung",
+          "Cisco",
+          "Wipro",
+          "Meta",
+          "Goldman Sachs",
+          "Google",
+          "Amazon"
+        ]
+      },
+      {
+        "id": "QUESTION_7648_ID",
+        "slug": "merge-2-sorted-ll",
+        "title": "Merge 2 Sorted LL",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/merge-two-sorted-lists/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=f8RPIb-0DDE",
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Accolite",
+          "Amazon",
+          "Zoho",
+          "Synopsys",
+          "Flipkart",
+          "Samsung",
+          "Oracle",
+          "OATS",
+          "Microsoft",
+          "MakeMyTrip",
+          "FactSet",
+          "Brocade"
+        ]
+      },
+      {
+        "id": "QUESTION_8065_ID",
+        "slug": "flatten-a-linked-list",
+        "title": "Flatten a Linked List",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/flatten-a-multilevel-doubly-linked-list/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=I8b0rff5F9M",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Apple",
+          "Amazon",
+          "Meta"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_3765_ID",
+    "topicName": "Day 12 : Linked List (Part 2)",
+    "category": "Linked List",
+    "seqNo": 12,
+    "questions": [
+      {
+        "id": "QUESTION_1801_ID",
+        "slug": "is-ll-a-palindrome-or-not",
+        "title": "Is LL a Palindrome or Not",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/palindrome-linked-list/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Amazon",
+          "Microsoft",
+          "Qualcomm",
+          "Oracle",
+          "Adobe",
+          "Uber",
+          "Google"
+        ]
+      },
+      {
+        "id": "QUESTION_3479_ID",
+        "slug": "clone-list-with-random-pointers",
+        "title": "Clone List with Random Pointers",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/copy-list-with-random-pointer/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=8ze7Zopdsaw",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Google",
+          "Nvidia",
+          "intel",
+          "Oracle",
+          "Uber",
+          "Flipkart",
+          "Microsoft",
+          "Amazon"
+        ]
+      },
+      {
+        "id": "QUESTION_6228_ID",
+        "slug": "reverse-linked-list-ii",
+        "title": "Reverse Linked List II",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/reverse-linked-list-ii/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Meta",
+          "Google",
+          "Amazon",
+          "Microsoft",
+          "Adobe",
+          "Uber"
+        ]
+      },
+      {
+        "id": "QUESTION_7537_ID",
+        "slug": "add-2-numbers",
+        "title": "Add 2 Numbers",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/add-two-numbers/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "TCS",
+          "Google",
+          "Amazon",
+          "Microsoft",
+          "Oracle",
+          "Accenture",
+          "Tejas network",
+          "Josh technology"
+        ]
+      },
+      {
+        "id": "QUESTION_1450_ID",
+        "slug": "reverse-nodes-in-k-groups",
+        "title": "Reverse Nodes in K Groups",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/reverse-nodes-in-k-group/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=-swgIiMIlJo",
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "Uber",
+          "Apple",
+          "Amazon",
+          "Google",
+          "Microsoft",
+          "Salesforce",
+          "Infosys"
+        ]
+      },
+      {
+        "id": "QUESTION_9422_ID",
+        "slug": "rotate-a-linked-list",
+        "title": "Rotate a Linked List",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/rotate-list/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Google",
+          "Microsoft",
+          "Amazon",
+          "Oracle",
+          "Adobe",
+          "Siemens",
+          "Morgan Stanley",
+          "Nvidia",
+          "Infosys",
+          "Meta"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_3047_ID",
+    "topicName": "Day 13 : Stacks & Queues (Part 1)",
+    "category": "Stacks & Queues",
+    "seqNo": 13,
+    "questions": [
+      {
+        "id": "QUESTION_4213_ID",
+        "slug": "implement-queue-using-stack",
+        "title": "Implement Queue using Stack",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/implement-queue-using-stacks/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=sFvP5Ois0CE",
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Qualcomm",
+          "Amazon",
+          "Google",
+          "Microsoft",
+          "Adobe",
+          "Uber",
+          "Oracle",
+          "Infosys",
+          "Meta"
+        ]
+      },
+      {
+        "id": "QUESTION_8208_ID",
+        "slug": "valid-parenthesis",
+        "title": "Valid Parentheses",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/valid-parentheses/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=NlHupEeDXzY",
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Google",
+          "JP morgan",
+          "Meta",
+          "IBM",
+          "Visa",
+          "Intuit",
+          "Linkedin",
+          "Amazon",
+          "TCS"
+        ]
+      },
+      {
+        "id": "QUESTION_3763_ID",
+        "slug": "next-greater-element",
+        "title": "Next Greater Element I",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/next-greater-element-i/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=NKbExYwvjb0",
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Google",
+          "Microsoft",
+          "Swiggy",
+          "Amazon",
+          "Morgan Stanley",
+          "Oracle",
+          "Apple",
+          "Meta"
+        ]
+      },
+      {
+        "id": "QUESTION_6097_ID",
+        "slug": "implement-stack-using-queue",
+        "title": "Implement Stack using Queue",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/implement-stack-using-queues/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=sFvP5Ois0CE",
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Google",
+          "Optum",
+          "Amazon",
+          "Oracle",
+          "Microsoft",
+          "Adobe",
+          "Meta"
+        ]
+      },
+      {
+        "id": "QUESTION_7936_ID",
+        "slug": "1st-non-repeating-in-stream",
+        "title": "1st Non Repeating in Stream",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/first-unique-character-in-a-string/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Meta",
+          "Goldman Sachs",
+          "Amazon",
+          "Google",
+          "Microsoft",
+          "Adobe",
+          "TCS"
+        ]
+      },
+      {
+        "id": "QUESTION_6584_ID",
+        "slug": "reverse-1st-k-elements-of-queue-2",
+        "title": "Reverse 1st K Elements of Queue",
+        "difficulty": "Easy",
+        "problemLink": "https://www.geeksforgeeks.org/problems/reverse-first-k-elements-of-queue/1",
+        "platform": "GFG",
+        "solutionLink": null,
+        "articleLink": "https://dsa.apnacollege.in/reverse-1st-k-elements-of-queue",
+        "avgTime": "10-20 min",
+        "companies": [
+          "Amdocs",
+          "Microsoft",
+          "Amazon"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_3480_ID",
+    "topicName": "Day 14 : Stacks & Queues (Part 2)",
+    "category": "Stacks & Queues",
+    "seqNo": 14,
+    "questions": [
+      {
+        "id": "QUESTION_6263_ID",
+        "slug": "next-smaller-element",
+        "title": "Next Greater Element II",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/next-greater-element-ii/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/If--3pm9K3U?t=28",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Amazon",
+          "Uber"
+        ]
+      },
+      {
+        "id": "QUESTION_3650_ID",
+        "slug": "celebrity-problem",
+        "title": "Celebrity Problem",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/find-the-celebrity/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=OZPmEA_8FM8",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Apple",
+          "Phone Pe",
+          "Linkedin",
+          "Salesforce",
+          "Uber",
+          "Amazon",
+          "Microsoft",
+          "Google",
+          "Visa"
+        ]
+      },
+      {
+        "id": "QUESTION_3422_ID",
+        "slug": "lru-cache",
+        "title": "LRU Cache",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/lru-cache/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=GsY6y0iPaHw",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Apple",
+          "PayPal",
+          "Microsoft",
+          "Uber",
+          "Meta",
+          "Samsung",
+          "Intuit",
+          "Oracle",
+          "Visa",
+          "Adobe",
+          "Miro",
+          "Ebay",
+          "Goldman Sachs",
+          "Amazon"
+        ]
+      },
+      {
+        "id": "QUESTION_5241_ID",
+        "slug": "time-needed-to-buy-tickets",
+        "title": "Time needed to Buy Tickets",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/time-needed-to-buy-tickets/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Microsoft",
+          "Google",
+          "Uber",
+          "Amazon",
+          "Meta"
+        ]
+      },
+      {
+        "id": "QUESTION_1066_ID",
+        "slug": "get-min-element-from-stack",
+        "title": "Get Min Element from Stack",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/min-stack/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=wHDm-N2m2XY",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Amazon",
+          "Intuit",
+          "PayPal",
+          "Adobe",
+          "Salesforce",
+          "Google",
+          "Meta",
+          "nike"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_4839_ID",
+    "topicName": "Day 15 : Stacks & Queues (Part 3)",
+    "category": "Stacks & Queues",
+    "seqNo": 15,
+    "questions": [
+      {
+        "id": "QUESTION_4838_ID",
+        "slug": "stock-span",
+        "title": "Stock Span",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/online-stock-span/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/01vBuZyMfqk?t=20",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Microsoft",
+          "Adobe",
+          "Google",
+          "Apple",
+          "Meta",
+          "Amazon"
+        ]
+      },
+      {
+        "id": "QUESTION_1266_ID",
+        "slug": "rotten-oranges",
+        "title": "Rotten Oranges",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/rotting-oranges/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/RmXo5SWkhCs?t=20",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Flipkart",
+          "Intuit",
+          "Samsung",
+          "Amazon",
+          "Google",
+          "Microsoft",
+          "Oracle",
+          "Meta",
+          "Phone Pe"
+        ]
+      },
+      {
+        "id": "QUESTION_5397_ID",
+        "slug": "sort-a-stack",
+        "title": "Sort a Stack",
+        "difficulty": "Medium",
+        "problemLink": "https://www.geeksforgeeks.org/problems/sort-a-stack/1",
+        "platform": "GFG",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Amazon",
+          "Intuit",
+          "Microsoft",
+          "Goldman Sachs",
+          "IBM"
+        ]
+      },
+      {
+        "id": "QUESTION_2939_ID",
+        "slug": "circular-tour-gas-station",
+        "title": "Circular Tour / Gas Station",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/gas-station/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=SmTow5Ht4iU",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Meta",
+          "Cisco",
+          "Microsoft",
+          "Amazon",
+          "Google",
+          "Oracle",
+          "Adobe",
+          "Salesforce",
+          "Bank of Newyork",
+          "Infosys"
+        ]
+      },
+      {
+        "id": "QUESTION_7249_ID",
+        "slug": "max-area-in-histogram",
+        "title": "Max Area in Histogram",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/largest-rectangle-in-histogram/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=ysy1o-QEj3k&t=4s",
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "DE Shaw",
+          "Meta",
+          "TCS",
+          "Google",
+          "Amazon",
+          "Microsoft",
+          "Uber",
+          "Adobe"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_5310_ID",
+    "topicName": "Day 16 : Binary Trees (Part 1)",
+    "category": "Binary Trees",
+    "seqNo": 16,
+    "questions": [
+      {
+        "id": "QUESTION_1044_ID",
+        "slug": "preorder-traversal",
+        "title": "Preorder Traversal",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/binary-tree-preorder-traversal/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/eKJrXBCRuNQ?t=2285",
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Meta",
+          "Adobe",
+          "Google",
+          "Microsoft",
+          "Amazon",
+          "Salesforce"
+        ]
+      },
+      {
+        "id": "QUESTION_1218_ID",
+        "slug": "level-order-traversal",
+        "title": "Level Order Traversal",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/binary-tree-level-order-traversal/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/eKJrXBCRuNQ?t=3345",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Adobe",
+          "Meta",
+          "Uber",
+          "Oracle",
+          "Google",
+          "Amazon",
+          "Intuit",
+          "Apple"
+        ]
+      },
+      {
+        "id": "QUESTION_3926_ID",
+        "slug": "inorder-traversal",
+        "title": "Inorder Traversal",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/binary-tree-inorder-traversal/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/eKJrXBCRuNQ?t=2831",
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Microsoft",
+          "Adobe",
+          "Uber",
+          "Amazon",
+          "Google",
+          "Meta"
+        ]
+      },
+      {
+        "id": "QUESTION_1555_ID",
+        "slug": "minimum-distance-between-nodes",
+        "title": "Minimum Distance between Nodes",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/minimum-distance-between-bst-nodes/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=WZmjRXF_Zi4",
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Google",
+          "Microsoft"
+        ]
+      },
+      {
+        "id": "QUESTION_4122_ID",
+        "slug": "symmetric-tree",
+        "title": "Symmetric Tree",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/symmetric-tree/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Linkedin",
+          "Microsoft",
+          "Amazon",
+          "Adobe",
+          "Google"
+        ]
+      },
+      {
+        "id": "QUESTION_4244_ID",
+        "slug": "postorder-traversal-2",
+        "title": "Postorder Traversal",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/binary-tree-postorder-traversal/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/eKJrXBCRuNQ?t=3157",
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Apple",
+          "Meta",
+          "Amazon",
+          "Google",
+          "Adobe"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_6132_ID",
+    "topicName": "Day 17 : Binary Trees (Part 2)",
+    "category": "Binary Trees",
+    "seqNo": 17,
+    "questions": [
+      {
+        "id": "QUESTION_2424_ID",
+        "slug": "subtree-of-another-tree",
+        "title": "Subtree of Another Tree",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/subtree-of-another-tree/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/tumW7jsjv68?t=611",
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Ebay",
+          "Microsoft",
+          "Amazon",
+          "Google",
+          "Uber",
+          "Morgan Stanley"
+        ]
+      },
+      {
+        "id": "QUESTION_8459_ID",
+        "slug": "is-tree-height-balanced",
+        "title": "Is Tree Height Balanced",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/balanced-binary-tree/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=7tzHzN_Ehus",
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Amazon",
+          "Google",
+          "Microsoft",
+          "Adobe",
+          "Uber"
+        ]
+      },
+      {
+        "id": "QUESTION_5797_ID",
+        "slug": "morris-inorder-traversal",
+        "title": "Morris Inorder Traversal",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/binary-tree-inorder-traversal/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/PUfADhkq1LI?t=9",
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Google",
+          "Apple",
+          "Microsoft",
+          "Adobe",
+          "Amazon",
+          "Uber"
+        ]
+      },
+      {
+        "id": "QUESTION_1638_ID",
+        "slug": "diameter-of-a-tree",
+        "title": "Diameter of a Tree",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/diameter-of-binary-tree/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=aPyDPImR5UM",
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Oracle",
+          "Amazon",
+          "Meta",
+          "Adobe",
+          "Visa",
+          "Google",
+          "TCS"
+        ]
+      },
+      {
+        "id": "QUESTION_6037_ID",
+        "slug": "are-2-trees-identical-or-not",
+        "title": "Are 2 Trees Identical or Not",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/same-tree/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/tumW7jsjv68?t=20",
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Apple",
+          "TCS",
+          "Meta",
+          "Uber",
+          "Linkedin",
+          "Flipkart",
+          "Adobe",
+          "Google",
+          "Amazon"
+        ]
+      },
+      {
+        "id": "QUESTION_5574_ID",
+        "slug": "check-if-bt-mirror-of-itself-or-not",
+        "title": "Check if BT Mirror of itself or not",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/symmetric-tree/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Linkedin",
+          "Amazon",
+          "Google",
+          "Microsoft",
+          "Apple",
+          "Meta",
+          "Adobe"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_5173_ID",
+    "topicName": "Day 18 : Binary Trees (Part 3)",
+    "category": "Binary Trees",
+    "seqNo": 18,
+    "questions": [
+      {
+        "id": "QUESTION_6695_ID",
+        "slug": "transform-to-sum-tree",
+        "title": "Transform to Sum Tree",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/binary-search-tree-to-greater-sum-tree/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=TY6kEejJEM0",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Microsoft",
+          "Amazon",
+          "SAP Labs",
+          "Ebay"
+        ]
+      },
+      {
+        "id": "QUESTION_6275_ID",
+        "slug": "bottom-view-of-a-tree",
+        "title": "Bottom View of a Tree",
+        "difficulty": "Medium",
+        "problemLink": "https://www.geeksforgeeks.org/problems/bottom-view-of-binary-tree/1",
+        "platform": "GFG",
+        "solutionLink": "https://www.youtube.com/watch?v=FGr-syrhvOA",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Amazon",
+          "Adobe",
+          "Google",
+          "Josh technology"
+        ]
+      },
+      {
+        "id": "QUESTION_8822_ID",
+        "slug": "top-view-of-a-tree",
+        "title": "Top View of a Tree",
+        "difficulty": "Medium",
+        "problemLink": "https://www.geeksforgeeks.org/problems/top-view-of-binary-tree/1",
+        "platform": "GFG",
+        "solutionLink": "https://www.youtube.com/watch?v=FGr-syrhvOA",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Flipkart",
+          "Oracle",
+          "Uber",
+          "Google",
+          "Amazon",
+          "Accolite",
+          "JP morgan"
+        ]
+      },
+      {
+        "id": "QUESTION_4014_ID",
+        "slug": "lowest-common-ancestor-lca",
+        "title": "Lowest Common Ancestor (LCA)",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=oX5D0uKOMck",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Salesforce",
+          "Flipkart",
+          "Morgan Stanley",
+          "Adobe",
+          "Oracle",
+          "Linkedin",
+          "Intuit",
+          "Google",
+          "Amazon"
+        ]
+      },
+      {
+        "id": "QUESTION_3508_ID",
+        "slug": "kth-level-of-tree",
+        "title": "Kth Level of Tree",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/maximum-level-sum-of-a-binary-tree/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=ze4JO_ODl3w",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Meta",
+          "Google",
+          "Microsoft",
+          "Amazon",
+          "Adobe"
+        ]
+      },
+      {
+        "id": "QUESTION_5343_ID",
+        "slug": "construct-bt-from-inorder-preorder",
+        "title": "Construct BT from Inorder & Preorder",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=33b1M980cCA",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Adobe",
+          "Microsoft",
+          "Amazon",
+          "Uber",
+          "VMWare",
+          "Apple"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_3893_ID",
+    "topicName": "Day 19 : Binary Trees (Part 4)",
+    "category": "Binary Trees",
+    "seqNo": 19,
+    "questions": [
+      {
+        "id": "QUESTION_4792_ID",
+        "slug": "flatten-bt-to-ll",
+        "title": "Flatten BT to LL",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/flatten-binary-tree-to-linked-list/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=dU2Z5HWSGM0",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Myntra",
+          "Google",
+          "Apple",
+          "Amazon",
+          "Microsoft",
+          "Adobe",
+          "Oracle"
+        ]
+      },
+      {
+        "id": "QUESTION_5737_ID",
+        "slug": "max-path-sum",
+        "title": "Max Path Sum",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/binary-tree-maximum-path-sum/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "Oracle",
+          "Uber",
+          "Amazon",
+          "Google",
+          "Salesforce",
+          "Goldman Sachs",
+          "Flipkart"
+        ]
+      },
+      {
+        "id": "QUESTION_3809_ID",
+        "slug": "max-width-of-bt",
+        "title": "Max Width of BT",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/maximum-width-of-binary-tree/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=rhz-csskg_A",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Microsoft",
+          "Google",
+          "Amazon",
+          "Uber",
+          "Adobe"
+        ]
+      },
+      {
+        "id": "QUESTION_4943_ID",
+        "slug": "construct-bt-from-inorder-postorder",
+        "title": "Construct BT from Inorder and Postorder",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/33b1M980cCA?list=PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt&t=7",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Bloomberg",
+          "Google",
+          "Adobe",
+          "Microsoft",
+          "Amazon"
+        ]
+      },
+      {
+        "id": "QUESTION_6321_ID",
+        "slug": "zig-zag-traversal-of-bt",
+        "title": "Zig Zag Traversal of BT",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Oracle",
+          "Microsoft",
+          "Amazon",
+          "Ebay",
+          "Flipkart",
+          "Adobe",
+          "Google",
+          "Meta"
+        ]
+      },
+      {
+        "id": "QUESTION_7072_ID",
+        "slug": "kth-ancestor",
+        "title": "Kth Ancestor",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/kth-ancestor-of-a-tree-node/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "Google",
+          "Amazon",
+          "Microsoft"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_3561_ID",
+    "topicName": "Day 20 : BST (Part 1)",
+    "category": "BST",
+    "seqNo": 20,
+    "questions": [
+      {
+        "id": "QUESTION_8821_ID",
+        "slug": "validate-bst",
+        "title": "Validate BST",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/validate-binary-search-tree/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=dSBcCynP1nA&t=21s",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "IBM",
+          "Adobe",
+          "citadel",
+          "Uber",
+          "Oracle",
+          "Amazon",
+          "Google",
+          "Salesforce"
+        ]
+      },
+      {
+        "id": "QUESTION_8793_ID",
+        "slug": "lca-in-bst",
+        "title": "LCA in BST",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=ORxkZ12FrU4",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Bloomberg",
+          "Microsoft",
+          "Apple",
+          "Meta",
+          "Samsung",
+          "Oracle",
+          "Linkedin",
+          "Amazon"
+        ]
+      },
+      {
+        "id": "QUESTION_2054_ID",
+        "slug": "kth-largest-in-bst",
+        "title": "Kth largest in BST",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/kth-largest-element-in-a-stream/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Meta",
+          "Atlassian",
+          "Salesforce",
+          "Amazon",
+          "Google",
+          "Adobe"
+        ]
+      },
+      {
+        "id": "QUESTION_8692_ID",
+        "slug": "sorted-array-to-balanced-bst",
+        "title": "Sorted Array to Balanced BST",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=0s6sCjs_4g0",
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Amazon",
+          "Adobe",
+          "Airbnb",
+          "Samsung",
+          "Google"
+        ]
+      },
+      {
+        "id": "QUESTION_2236_ID",
+        "slug": "kth-smallest-in-bst",
+        "title": "Kth Smallest in BST",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=Kq4BbvIhj44",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Google",
+          "Amazon",
+          "Accolite",
+          "Uber",
+          "Microsoft"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_8376_ID",
+    "topicName": "Day 21 : BST (Part 2)",
+    "category": "BST",
+    "seqNo": 21,
+    "questions": [
+      {
+        "id": "QUESTION_4693_ID",
+        "slug": "recover-bst",
+        "title": "Recover BST",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/recover-binary-search-tree/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=0KGzfij_SCk",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Oracle",
+          "Google",
+          "Amazon",
+          "Microsoft",
+          "Adobe"
+        ]
+      },
+      {
+        "id": "QUESTION_8303_ID",
+        "slug": "flatten-bst-to-sorted-list",
+        "title": "Flatten BST to Sorted list",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/convert-binary-search-tree-to-sorted-doubly-linked-list/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/dU2Z5HWSGM0?si=wyQANxRxIlsJsDoC",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Amazon",
+          "Microsoft",
+          "Meta",
+          "Nvidia"
+        ]
+      },
+      {
+        "id": "QUESTION_1619_ID",
+        "slug": "bst-iterator",
+        "title": "BST Iterator",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/binary-search-tree-iterator/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=dS1bKglre3A",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Amazon",
+          "Adobe",
+          "Linkedin",
+          "Microsoft"
+        ]
+      },
+      {
+        "id": "QUESTION_7154_ID",
+        "slug": "populate-next-right-pointers",
+        "title": "Populate Next Right Pointers",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/populating-next-right-pointers-in-each-node/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=a8VKpW1DsD8",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Amazon",
+          "Flipkart",
+          "Oracle",
+          "Adobe",
+          "Salesforce"
+        ]
+      },
+      {
+        "id": "QUESTION_7227_ID",
+        "slug": "construct-from-preorder",
+        "title": "Construct from Preorder",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/-n5Ur1wE5Jc?si=Bh0ukUvFtj3p1Ku8",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Microsoft",
+          "Adobe",
+          "Google"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_9297_ID",
+    "topicName": "Day 22 : BST (Part 3)",
+    "category": "BST",
+    "seqNo": 22,
+    "questions": [
+      {
+        "id": "QUESTION_8368_ID",
+        "slug": "merge-2-bsts",
+        "title": "Merge 2 BSTs",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/merge-bsts-to-create-single-bst/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=AiKZjCuy2k4",
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "Bloomberg",
+          "Microsoft"
+        ]
+      },
+      {
+        "id": "QUESTION_6517_ID",
+        "slug": "serialize-deserialize-bst",
+        "title": "Serialize & Deserialize BST",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "citadel",
+          "Qualcomm",
+          "Intuit",
+          "Uber",
+          "Linkedin",
+          "Amazon",
+          "Meta",
+          "Nvidia",
+          "Google"
+        ]
+      },
+      {
+        "id": "QUESTION_9641_ID",
+        "slug": "inorder-predecessor",
+        "title": "Inorder Predecessor",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/delete-node-in-a-bst/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=IHNkql1tAnk",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Flipkart",
+          "Meta",
+          "Amazon",
+          "Google",
+          "Microsoft",
+          "Oracle",
+          "Adobe"
+        ]
+      },
+      {
+        "id": "QUESTION_7969_ID",
+        "slug": "largest-bst-in-bt",
+        "title": "Largest BST in BT",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/largest-bst-subtree/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=Pr-HFxp7npk",
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "Meta",
+          "Microsoft"
+        ]
+      },
+      {
+        "id": "QUESTION_2793_ID",
+        "slug": "inorder-successor",
+        "title": "Inorder Successor",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/inorder-successor-in-bst/description/",
+        "platform": "LC",
+        "solutionLink": "https://www.youtube.com/watch?v=IHNkql1tAnk",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Meta",
+          "Microsoft"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_9795_ID",
+    "topicName": "Day 23 : Heaps",
+    "category": "Heaps",
+    "seqNo": 23,
+    "questions": [
+      {
+        "id": "QUESTION_7928_ID",
+        "slug": "heap-sort",
+        "title": "Heap Sort",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/sort-an-array/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Adobe",
+          "TCS",
+          "Infosys",
+          "Meta",
+          "Apple",
+          "Oracle",
+          "Google",
+          "Amazon"
+        ]
+      },
+      {
+        "id": "QUESTION_5879_ID",
+        "slug": "merge-k-sorted-arrays",
+        "title": "Merge K Sorted Arrays",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/merge-sorted-array/description/?envType=problem-list-v2&envId=sorting",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "HCL",
+          "Adobe",
+          "Oracle",
+          "IBM",
+          "Amazon",
+          "Google",
+          "Microsoft",
+          "Cisco"
+        ]
+      },
+      {
+        "id": "QUESTION_2678_ID",
+        "slug": "k-most-frequent-elements",
+        "title": "K most Frequent Elements",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/top-k-frequent-elements/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Amazon",
+          "Microsoft",
+          "Google",
+          "Oracle",
+          "Goldman Sachs",
+          "Uber",
+          "Salesforce"
+        ]
+      },
+      {
+        "id": "QUESTION_7654_ID",
+        "slug": "median-from-stream",
+        "title": "Median from Stream",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/find-median-from-data-stream/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "PayPal",
+          "Microsoft",
+          "Amazon",
+          "Google",
+          "Goldman Sachs",
+          "Oracle",
+          "Apple",
+          "Pinterest",
+          "Meta"
+        ]
+      },
+      {
+        "id": "QUESTION_8731_ID",
+        "slug": "smallest-range-in-k-sorted-list",
+        "title": "Smallest Range in K Sorted List",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/smallest-range-covering-elements-from-k-lists/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "Amazon",
+          "Meta",
+          "Phone Pe",
+          "Microsoft",
+          "Adobe",
+          "DE Shaw",
+          "Flipkart"
+        ]
+      },
+      {
+        "id": "QUESTION_1717_ID",
+        "slug": "kth-smallest-element",
+        "title": "Kth Smallest Element",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/description/?envType=problem-list-v2&envId=sorting",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Meta",
+          "Salesforce",
+          "Phone Pe",
+          "Amazon",
+          "Apple"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_4429_ID",
+    "topicName": "Day 24 : Tries",
+    "category": "Tries",
+    "seqNo": 24,
+    "questions": [
+      {
+        "id": "QUESTION_9595_ID",
+        "slug": "word-break-problem",
+        "title": "Word Break Problem",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/word-break/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Oracle",
+          "Salesforce",
+          "Flipkart",
+          "Intuit",
+          "Uber",
+          "netflix",
+          "Amazon",
+          "Google",
+          "Walmart"
+        ]
+      },
+      {
+        "id": "QUESTION_2245_ID",
+        "slug": "implement-a-trie",
+        "title": "Implement a Trie",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/implement-trie-prefix-tree/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Nvidia",
+          "Meta",
+          "Amazon",
+          "Google",
+          "Uber",
+          "Microsoft",
+          "Samsung"
+        ]
+      },
+      {
+        "id": "QUESTION_5569_ID",
+        "slug": "longest-string-with-all-prefix",
+        "title": "Longest String with All Prefix",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/longest-word-with-all-prefixes/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Google"
+        ]
+      },
+      {
+        "id": "QUESTION_1247_ID",
+        "slug": "implement-a-phone-directory",
+        "title": "Implement a Phone Directory",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/design-phone-directory/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Google"
+        ]
+      },
+      {
+        "id": "QUESTION_2530_ID",
+        "slug": "longest-common-prefix-2",
+        "title": "Longest Common Prefix",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/longest-common-prefix/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Oracle",
+          "Accenture",
+          "TCS",
+          "Infosys",
+          "Amazon",
+          "Google",
+          "Visa",
+          "Deloitte"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_7959_ID",
+    "topicName": "Day 25 : Graphs (Part 1)",
+    "category": "Graphs",
+    "seqNo": 25,
+    "questions": [
+      {
+        "id": "QUESTION_1145_ID",
+        "slug": "bfs-breadth-first-search",
+        "title": "BFS : Breadth First Search",
+        "difficulty": "Medium",
+        "problemLink": "https://www.geeksforgeeks.org/problems/bfs-traversal-of-graph/1",
+        "platform": "GFG",
+        "solutionLink": "https://youtu.be/scQITTLgFJo?si=wWP38t1K-etIUYRr",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Microsoft",
+          "Samsung",
+          "Adobe",
+          "Amazon",
+          "Flipkart",
+          "Ola",
+          "SAP Labs"
+        ]
+      },
+      {
+        "id": "QUESTION_5176_ID",
+        "slug": "dfs-depth-first-search",
+        "title": "DFS : Depth First Search",
+        "difficulty": "Medium",
+        "problemLink": "https://www.geeksforgeeks.org/problems/depth-first-traversal-for-a-graph/1",
+        "platform": "GFG",
+        "solutionLink": "https://youtu.be/3czYbhac160?si=x2Z0M_2JhXz2J8zr",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Amazon",
+          "Accolite",
+          "Intuit",
+          "Samsung"
+        ]
+      },
+      {
+        "id": "QUESTION_4644_ID",
+        "slug": "detect-cycle-in-undirected-using-bfs",
+        "title": "Detect Cycle in Undirected using BFS",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/course-schedule/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/MIjOkApZ39g?si=2JoLLAipBhDTi_N5",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Visa",
+          "Flipkart",
+          "Amazon",
+          "Google",
+          "Adobe",
+          "Microsoft",
+          "Oracle"
+        ]
+      },
+      {
+        "id": "QUESTION_2573_ID",
+        "slug": "detect-cycle-in-undirected-using-dfs",
+        "title": "Detect Cycle in Undirected using DFS",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/course-schedule/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/OZClCpPQDR4?si=LHmPSDxyURUIDxsD",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Microsoft",
+          "Oracle",
+          "Visa",
+          "Amazon",
+          "Adobe",
+          "Flipkart",
+          "Google"
+        ]
+      },
+      {
+        "id": "QUESTION_8211_ID",
+        "slug": "detect-cycle-in-directed-using-dfs",
+        "title": "Detect Cycle in Directed using DFS",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/redundant-connection/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/AcppN5XFt24?t=27",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Microsoft",
+          "Google",
+          "Amazon",
+          "InMobi"
+        ]
+      },
+      {
+        "id": "QUESTION_6919_ID",
+        "slug": "detect-cycle-in-directed-using-bfs",
+        "title": "Detect Cycle in Directed using BFS",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/redundant-connection/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/AcppN5XFt24",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Microsoft",
+          "Amazon",
+          "InMobi",
+          "Google"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_9345_ID",
+    "topicName": "Day 26 : Graphs (Part 2)",
+    "category": "Graphs",
+    "seqNo": 26,
+    "questions": [
+      {
+        "id": "QUESTION_6936_ID",
+        "slug": "flood-fill-algorithm",
+        "title": "Flood Fill Algorithm",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/flood-fill/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/JI_e2RzARbM?si=WGTSPN-KWL0C4a9q",
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Adobe",
+          "Google",
+          "Microsoft",
+          "Uber",
+          "Amazon",
+          "Yahoo",
+          "Apple"
+        ]
+      },
+      {
+        "id": "QUESTION_6873_ID",
+        "slug": "topological-sorting-dfs",
+        "title": "Topological Sorting (DFS)",
+        "difficulty": "Medium",
+        "problemLink": "https://www.geeksforgeeks.org/problems/topological-sort/1",
+        "platform": "GFG",
+        "solutionLink": "https://youtu.be/0WIINUY12Yg",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Microsoft",
+          "Flipkart",
+          "Samsung",
+          "OYO",
+          "Amazon",
+          "Accolite",
+          "Morgan Stanley",
+          "DE Shaw",
+          "Visa",
+          "Moonfrog Labs"
+        ]
+      },
+      {
+        "id": "QUESTION_7728_ID",
+        "slug": "topological-sorting-bfs",
+        "title": "Topological Sorting (BFS)",
+        "difficulty": "Medium",
+        "problemLink": "https://www.geeksforgeeks.org/problems/topological-sort/1",
+        "platform": "GFG",
+        "solutionLink": "https://youtu.be/BnQpaTZg6Sc",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Flipkart",
+          "Amazon",
+          "Microsoft",
+          "Moonfrog Labs",
+          "Visa",
+          "Samsung",
+          "OYO",
+          "Accolite",
+          "Morgan Stanley",
+          "DE Shaw"
+        ]
+      },
+      {
+        "id": "QUESTION_9323_ID",
+        "slug": "course-schedule-ii",
+        "title": "Course Schedule II",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/course-schedule-ii/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/rZsgWxodGmM?si=OgsOy5YcwN41QYwm",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Google",
+          "Amazon",
+          "Uber",
+          "Salesforce",
+          "Linkedin",
+          "Intuit",
+          "Meta",
+          "Microsoft",
+          "Nvidia"
+        ]
+      },
+      {
+        "id": "QUESTION_9476_ID",
+        "slug": "cheapest-flights-within-k-stops",
+        "title": "Cheapest Flights within K Stops",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/cheapest-flights-within-k-stops/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/CLmykzpeCCs?si=VSbiBnnh-v9PNl6v",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Stripe",
+          "Apple",
+          "Airbnb",
+          "Oracle",
+          "DE Shaw",
+          "Amazon"
+        ]
+      },
+      {
+        "id": "QUESTION_4484_ID",
+        "slug": "dijkstras-algorithm-2",
+        "title": "Dijkstra's Algorithm",
+        "difficulty": "Hard",
+        "problemLink": "https://www.geeksforgeeks.org/problems/implementing-dijkstra-set-1-adjacency-matrix/1",
+        "platform": "GFG",
+        "solutionLink": "https://youtu.be/8gYBHjtjWBI?si=nymThY9oC_NcAMPE",
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "Microsoft",
+          "Flipkart"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_7733_ID",
+    "topicName": "Day 27 : Graphs (Part 3)",
+    "category": "Graphs",
+    "seqNo": 27,
+    "questions": [
+      {
+        "id": "QUESTION_6693_ID",
+        "slug": "rotting-oranges",
+        "title": "Rotting Oranges",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/rotting-oranges/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/RmXo5SWkhCs?si=PekrhTqJxNbimhVp",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Intuit",
+          "Amazon",
+          "Flipkart",
+          "Salesforce",
+          "Google",
+          "Zoho",
+          "Samsung",
+          "Meta",
+          "citadel",
+          "Facebook",
+          "Phone Pe",
+          "Oracle"
+        ]
+      },
+      {
+        "id": "QUESTION_6183_ID",
+        "slug": "bellman-ford-algorithm",
+        "title": "Bellman Ford Algorithm",
+        "difficulty": "Hard",
+        "problemLink": "https://www.geeksforgeeks.org/problems/distance-from-the-source-bellman-ford-algorithm/0",
+        "platform": "GFG",
+        "solutionLink": "https://youtu.be/3rFHlbJ7qKc?si=nSmurlJ6tWbk0ymU",
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "Sharechat",
+          "Microsoft",
+          "Directi",
+          "Amazon"
+        ]
+      },
+      {
+        "id": "QUESTION_6142_ID",
+        "slug": "prims-algorithm-mst",
+        "title": "Prim's Algorithm (MST)",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/min-cost-to-connect-all-points/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/Sflh1z6cIMk?si=a-giZuHw0ZKhq7pm",
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "DE Shaw",
+          "Adobe",
+          "Microsoft",
+          "Directi",
+          "Google",
+          "Uber",
+          "Apple",
+          "Amazon"
+        ]
+      },
+      {
+        "id": "QUESTION_4582_ID",
+        "slug": "floyd-warshall-algorithm",
+        "title": "Floyd Warshall Algorithm",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/iZBXd-vjHUA?t=16",
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "Uber",
+          "Google",
+          "Microsoft",
+          "Amazon",
+          "Meta"
+        ]
+      },
+      {
+        "id": "QUESTION_9717_ID",
+        "slug": "kruskals-algorithm-mst",
+        "title": "Kruskal's Algorithm (MST)",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/min-cost-to-connect-all-points/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/inoM6jwj1CA?si=oI5j5RHPlq_syIOT",
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "Uber",
+          "Amazon",
+          "Adobe",
+          "Microsoft",
+          "DE Shaw",
+          "Directi"
+        ]
+      },
+      {
+        "id": "QUESTION_8801_ID",
+        "slug": "clone-a-graph",
+        "title": "Clone a Graph",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/clone-graph/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Uber",
+          "Adobe",
+          "Amazon",
+          "Google",
+          "Meta"
+        ]
+      },
+      {
+        "id": "QUESTION_1352_ID",
+        "slug": "01-matrix",
+        "title": "01 Matrix",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/01-matrix/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Flipkart",
+          "Doordash",
+          "Adobe",
+          "Linkedin",
+          "Google",
+          "Amazon"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_2732_ID",
+    "topicName": "Day 28 : Graphs (Part 4)",
+    "category": "Graphs",
+    "seqNo": 28,
+    "questions": [
+      {
+        "id": "QUESTION_6772_ID",
+        "slug": "number-of-provinces",
+        "title": "Number of Provinces",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/number-of-provinces/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/J1yCPIP-K8s?si=I86S3sfHWkRMrNxb",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Meta",
+          "Sprinklr",
+          "Google",
+          "Amazon"
+        ]
+      },
+      {
+        "id": "QUESTION_8012_ID",
+        "slug": "number-of-islands",
+        "title": "Number of Islands",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/number-of-islands/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/AME6baBpswY?si=0zFCNvVP0GX8e7U7",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Amazon",
+          "Linkedin",
+          "Oracle",
+          "Salesforce",
+          "Microsoft",
+          "Goldman Sachs",
+          "Meta",
+          "Nvidia",
+          "PayPal",
+          "Apple",
+          "Adobe"
+        ]
+      },
+      {
+        "id": "QUESTION_1394_ID",
+        "slug": "is-graph-bipartite",
+        "title": "Is Graph Bipartite?",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/is-graph-bipartite/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Meta",
+          "Pinterest",
+          "Flipkart",
+          "Microsoft",
+          "Uber",
+          "Samsung"
+        ]
+      },
+      {
+        "id": "QUESTION_8629_ID",
+        "slug": "strongly-connected-components-kosarajus",
+        "title": "Strongly Connected Components (Kosaraju's)",
+        "difficulty": "Hard",
+        "problemLink": "https://www.geeksforgeeks.org/problems/strongly-connected-components-kosarajus-algo/1",
+        "platform": "GFG",
+        "solutionLink": "https://youtu.be/lqY8TE0P1S8",
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "Paytm"
+        ]
+      },
+      {
+        "id": "QUESTION_1950_ID",
+        "slug": "most-stones-removed",
+        "title": "Most Stones Removed",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/most-stones-removed-with-same-row-or-column/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Microsoft",
+          "Amazon",
+          "Google"
+        ]
+      },
+      {
+        "id": "QUESTION_3141_ID",
+        "slug": "number-of-ways-to-arrive-at-destination",
+        "title": "Number of Ways to Arrive at Destination",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Amazon",
+          "Google"
+        ]
+      },
+      {
+        "id": "QUESTION_5005_ID",
+        "slug": "alien-dictionary",
+        "title": "Critical Connections in a Network",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/critical-connections-in-a-network/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/6h1SucBNxgc?list=PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt&t=1426",
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "citadel",
+          "Uber",
+          "Google",
+          "Airbnb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_7546_ID",
+    "topicName": "Day 29 : DP (Part 1)",
+    "category": "DP",
+    "seqNo": 29,
+    "questions": [
+      {
+        "id": "QUESTION_7615_ID",
+        "slug": "0-1-knapsack",
+        "title": "0-1 Knapsack",
+        "difficulty": "Medium",
+        "problemLink": "https://www.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1",
+        "platform": "GFG",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Walmart",
+          "Twitter",
+          "Amazon",
+          "Visa",
+          "GreyOrange",
+          "Flipkart",
+          "Directi",
+          "Snapdeal",
+          "Oracle",
+          "Morgan Stanley",
+          "Mobicip",
+          "Payu",
+          "Microsoft"
+        ]
+      },
+      {
+        "id": "QUESTION_5409_ID",
+        "slug": "coin-change",
+        "title": "Coin Change",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/coin-change/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Microsoft",
+          "Adobe",
+          "Intuit",
+          "Salesforce",
+          "Accenture",
+          "Barclays",
+          "Infosys",
+          "Google",
+          "Amazon",
+          "Apple"
+        ]
+      },
+      {
+        "id": "QUESTION_1552_ID",
+        "slug": "buy-sell-stocks-i",
+        "title": "Buy & Sell Stocks I",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/description/",
+        "platform": "LC",
+        "solutionLink": "https://youtu.be/WBzZCm46mFo?si=0HH8sY1_cmD_h2rz",
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "MakeMyTrip",
+          "Goldman Sachs",
+          "Intuit",
+          "Flipkart",
+          "Media.Net",
+          "Ola",
+          "Oracle",
+          "Amazon",
+          "Pubmatic",
+          "Paytm",
+          "Salesforce",
+          "Swiggy",
+          "Walmart",
+          "Quikr",
+          "DE Shaw",
+          "Directi",
+          "Microsoft",
+          "Google"
+        ]
+      },
+      {
+        "id": "QUESTION_6595_ID",
+        "slug": "target-sum-subset",
+        "title": "Target Sum Subset",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/target-sum/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Amazon",
+          "Myntra",
+          "Microsoft",
+          "Meta"
+        ]
+      },
+      {
+        "id": "QUESTION_5290_ID",
+        "slug": "unbounded-knapsack",
+        "title": "Unbounded Knapsack",
+        "difficulty": "Medium",
+        "problemLink": "https://www.geeksforgeeks.org/problems/knapsack-with-duplicate-items4201/1",
+        "platform": "GFG",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Google",
+          "Amazon"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_5236_ID",
+    "topicName": "Day 30 : DP (Part 2)",
+    "category": "DP",
+    "seqNo": 30,
+    "questions": [
+      {
+        "id": "QUESTION_3369_ID",
+        "slug": "longest-common-substring",
+        "title": "Longest Common Substring",
+        "difficulty": "Medium",
+        "problemLink": "https://www.geeksforgeeks.org/problems/longest-common-substring1452/1",
+        "platform": "GFG",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Morgan Stanley",
+          "Microsoft",
+          "Amazon"
+        ]
+      },
+      {
+        "id": "QUESTION_5668_ID",
+        "slug": "longest-common-subsequence",
+        "title": "Longest Common Subsequence",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/longest-common-subsequence/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Google",
+          "Oracle",
+          "Meta",
+          "Amazon",
+          "TCS",
+          "Microsoft"
+        ]
+      },
+      {
+        "id": "QUESTION_2497_ID",
+        "slug": "longest-increasing-subsequence",
+        "title": "Longest Increasing Subsequence",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/longest-increasing-subsequence/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Google",
+          "Salesforce",
+          "Ibm",
+          "Intuit",
+          "Goldman Sachs",
+          "PayPal",
+          "Atlassian",
+          "Amazon"
+        ]
+      },
+      {
+        "id": "QUESTION_1689_ID",
+        "slug": "edit-distance",
+        "title": "Edit Distance",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/edit-distance/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "TCS",
+          "Google",
+          "Accenture",
+          "Citrix",
+          "Rubrik",
+          "Adobe",
+          "Goldman Sachs"
+        ]
+      },
+      {
+        "id": "QUESTION_2931_ID",
+        "slug": "longest-palindromic-subsequence",
+        "title": "Longest Palindromic Subsequence",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/longest-palindromic-subsequence/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Linkedin",
+          "Meta",
+          "Google",
+          "Amazon",
+          "TCS",
+          "Cisco"
+        ]
+      },
+      {
+        "id": "QUESTION_1351_ID",
+        "slug": "buy-sell-stocks-ii",
+        "title": "Buy & Sell Stocks II",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Amazon",
+          "Uber",
+          "Goldman Sachs",
+          "TCS",
+          "Apple",
+          "Adobe"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_2286_ID",
+    "topicName": "Day 31 : DP (Part 3)",
+    "category": "DP",
+    "seqNo": 31,
+    "questions": [
+      {
+        "id": "QUESTION_5966_ID",
+        "slug": "nth-catalan",
+        "title": "Nth Catalan",
+        "difficulty": "Medium",
+        "problemLink": "https://www.geeksforgeeks.org/problems/nth-catalan-number0817/1",
+        "platform": "GFG",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Amazon",
+          "Google"
+        ]
+      },
+      {
+        "id": "QUESTION_7863_ID",
+        "slug": "unique-bsts",
+        "title": "Unique BSTs",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/unique-binary-search-trees/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Amazon",
+          "Oracle",
+          "Tower Research Capital",
+          "Google",
+          "Microsoft"
+        ]
+      },
+      {
+        "id": "QUESTION_3403_ID",
+        "slug": "rod-cutting",
+        "title": "Rod Cutting",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/minimum-cost-to-cut-a-stick/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "Adobe",
+          "Oracle",
+          "Apple",
+          "Phone Pe"
+        ]
+      },
+      {
+        "id": "QUESTION_8178_ID",
+        "slug": "palindromic-partitioning",
+        "title": "Palindromic Partitioning",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/palindrome-partitioning/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Amazon",
+          "Microsoft",
+          "Google",
+          "Infosys",
+          "Meta"
+        ]
+      },
+      {
+        "id": "QUESTION_7762_ID",
+        "slug": "mcm",
+        "title": "MCM",
+        "difficulty": "Hard",
+        "problemLink": "https://www.geeksforgeeks.org/problems/matrix-chain-multiplication0303/1",
+        "platform": "GFG",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "Flipkart",
+          "Walmart"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_7859_ID",
+    "topicName": "Day 32 : DP (Part 4)",
+    "category": "DP",
+    "seqNo": 32,
+    "questions": [
+      {
+        "id": "QUESTION_1976_ID",
+        "slug": "minimum-partitioning",
+        "title": "Minimum Partitioning",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/partition-array-into-two-arrays-to-minimize-sum-difference/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "Uber",
+          "Meta",
+          "Amazon",
+          "Samsung",
+          "Google",
+          "Arcesium"
+        ]
+      },
+      {
+        "id": "QUESTION_2019_ID",
+        "slug": "max-product-subarray",
+        "title": "Max Product Subarray",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/maximum-product-subarray/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Linkedin",
+          "Meta",
+          "DE Shaw",
+          "Adobe",
+          "Uber",
+          "Amazon"
+        ]
+      },
+      {
+        "id": "QUESTION_9436_ID",
+        "slug": "wildcard-pattern-matching",
+        "title": "Wildcard Pattern Matching",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/wildcard-matching/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "Salesforce",
+          "Ola",
+          "Apple",
+          "Amazon",
+          "Microsoft"
+        ]
+      },
+      {
+        "id": "QUESTION_1679_ID",
+        "slug": "longest-bitonic-subsequence",
+        "title": "Longest Bitonic Subsequence",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/minimum-number-of-removals-to-make-mountain-array/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "Meta",
+          "Google",
+          "Microsoft",
+          "Amazon"
+        ]
+      },
+      {
+        "id": "QUESTION_4392_ID",
+        "slug": "egg-dropping",
+        "title": "Egg Dropping",
+        "difficulty": "Hard",
+        "problemLink": "https://leetcode.com/problems/super-egg-drop/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "40-60 min",
+        "companies": [
+          "Goldman Sachs",
+          "Google",
+          "Hike",
+          "MakeMyTrip",
+          "Myntra",
+          "Nearbuy",
+          "DE Shaw",
+          "Amazon",
+          "Microsoft",
+          "VMWare",
+          "Unisys",
+          "Samsung",
+          "Philips",
+          "Oracle"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_5398_ID",
+    "topicName": "Day 33 : Greedy",
+    "category": "Greedy",
+    "seqNo": 33,
+    "questions": [
+      {
+        "id": "QUESTION_5237_ID",
+        "slug": "fractional-knapsack",
+        "title": "Fractional Knapsack",
+        "difficulty": "Medium",
+        "problemLink": "https://www.geeksforgeeks.org/problems/fractional-knapsack-1587115620/1",
+        "platform": "GFG",
+        "solutionLink": "https://youtu.be/yggezlvUN2w?si=uv6eGxtpvOZq9JxZ",
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Microsoft"
+        ]
+      },
+      {
+        "id": "QUESTION_2329_ID",
+        "slug": "assign-cookies",
+        "title": "Assign Cookies",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/assign-cookies/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Google",
+          "Adobe",
+          "Uber",
+          "Amazon"
+        ]
+      },
+      {
+        "id": "QUESTION_8893_ID",
+        "slug": "indian-coins",
+        "title": "Indian Coins",
+        "difficulty": "Easy",
+        "problemLink": "https://www.geeksforgeeks.org/problems/-minimum-number-of-coins4426/1",
+        "platform": "GFG",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "Accolite",
+          "Samsung",
+          "Oracle",
+          "Google",
+          "Microsoft",
+          "Morgan Stanley",
+          "Visa",
+          "Snapdeal",
+          "Paytm",
+          "Synopsys",
+          "Amazon"
+        ]
+      },
+      {
+        "id": "QUESTION_3654_ID",
+        "slug": "job-scheduling",
+        "title": "Job Scheduling",
+        "difficulty": "Medium",
+        "problemLink": "https://www.geeksforgeeks.org/problems/job-sequencing-problem--170647/1",
+        "platform": "GFG",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Adobe",
+          "Amazon",
+          "Airbnb",
+          "Microsoft"
+        ]
+      },
+      {
+        "id": "QUESTION_6491_ID",
+        "slug": "activity-selection",
+        "title": "Activity Selection",
+        "difficulty": "Medium",
+        "problemLink": "https://www.geeksforgeeks.org/problems/activity-selection-1587115620/1",
+        "platform": "GFG",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Meta",
+          "Amazon",
+          "Microsoft",
+          "Google"
+        ]
+      },
+      {
+        "id": "QUESTION_2511_ID",
+        "slug": "max-length-of-pair-chain",
+        "title": "Max Length of Pair Chain",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/maximum-length-of-pair-chain/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Swiggy",
+          "Bloomberg",
+          "Amazon",
+          "Microsoft",
+          "Adobe"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TOPIC_7967_ID",
+    "topicName": "Day 34 : Miscellaneous",
+    "category": "Miscellaneous",
+    "seqNo": 34,
+    "questions": [
+      {
+        "id": "QUESTION_1650_ID",
+        "slug": "power-set",
+        "title": "Power Set",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/subsets/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Adobe",
+          "Google",
+          "Atlassian",
+          "TCS",
+          "Fiverr",
+          "Uber"
+        ]
+      },
+      {
+        "id": "QUESTION_8412_ID",
+        "slug": "max-xor-of-two-nums",
+        "title": "Max XOR of Two Numbers",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Amazon",
+          "Adobe",
+          "Google",
+          "Goldman Sachs"
+        ]
+      },
+      {
+        "id": "QUESTION_6220_ID",
+        "slug": "power-of-two",
+        "title": "Power of Two",
+        "difficulty": "Easy",
+        "problemLink": "https://leetcode.com/problems/power-of-two/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "10-20 min",
+        "companies": [
+          "TCS",
+          "Adobe",
+          "Apple",
+          "Google",
+          "Snapdeal"
+        ]
+      },
+      {
+        "id": "QUESTION_4021_ID",
+        "slug": "xor-beauty-of-array",
+        "title": "XOR Beauty of Array",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/find-xor-beauty-of-array/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Amazon"
+        ]
+      },
+      {
+        "id": "QUESTION_9499_ID",
+        "slug": "watering-plants",
+        "title": "Watering Plants II",
+        "difficulty": "Medium",
+        "problemLink": "https://leetcode.com/problems/watering-plants-ii/description/",
+        "platform": "LC",
+        "solutionLink": null,
+        "articleLink": null,
+        "avgTime": "20-30 min",
+        "companies": [
+          "Google"
+        ]
+      }
+    ]
+  }
+];
+
 export const interviewQuestions = {
-  "Arrays": [
+  "Day 1 : Array (Part 1)": [
     {
-      "id": "arrays-0",
-      "title": "Maximum and Minimum Element in an Array",
+      "id": "QUESTION_8977_ID",
+      "slug": "merge-2-sorted-arrays",
+      "title": "Merge 2 Sorted Arrays",
       "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/maximum-and-minimum-in-an-array/",
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/merge-sorted-array/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=-1cLK6PaLsQ&list=PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt&index=27",
+      "articleLink": "https://dsa.apnacollege.in/merge-2-sorted-arrays",
+      "avgTime": "10-20 Min",
+      "companies": [
+        "Amdocs",
+        "Brocade",
+        "Goldman Sachs",
+        "Zoho",
+        "Juniper",
+        "Networks",
+        "Linkedin",
+        "Microsoft",
+        "Quikr",
+        "Snapdeal",
+        "Synopsys",
+        "Adobe"
+      ]
     },
     {
-      "id": "arrays-1",
-      "title": "Reverse the Array",
+      "id": "QUESTION_4160_ID",
+      "slug": "single-number",
+      "title": "Single Number",
       "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/write-a-program-to-reverse-an-array-or-string/",
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/single-number/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/embed/qsbCBduIs40?mute=1&cc_load_policy=0&autoplay=1&start=30",
+      "articleLink": "https://dsa.apnacollege.in/single-number",
+      "avgTime": "10-20 Min",
+      "companies": [
+        "Qualcomm",
+        "Uber",
+        "Airbnb",
+        "Zoho",
+        "Adobe",
+        "Amazon",
+        "Microsoft",
+        "Google",
+        "TCS",
+        "Meta",
+        "Apple"
+      ]
     },
     {
-      "id": "arrays-2",
-      "title": "Maximum-Subarray",
+      "id": "QUESTION_1324_ID",
+      "slug": "stock-buy-sell",
+      "title": "Stock Buy & Sell",
       "difficulty": "Easy",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/maximum-subarray/",
-      "gfgLink": null,
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/WBzZCm46mFo?t=835",
+      "articleLink": "https://dsa.apnacollege.in/stock-buy-sell",
+      "avgTime": "10-20 Min",
+      "companies": [
+        "Salesforce",
+        "Media.Net",
+        "Walmart",
+        "Swiggy",
+        "Amazon",
+        "DE Shaw",
+        "Directi",
+        "Flipkart",
+        "Goldman Sachs",
+        "Intuit",
+        "MakeMyTrip",
+        "Microsoft",
+        "Ola",
+        "Oracle",
+        "Paytm",
+        "Pubmatic",
+        "Quikr",
+        "Google"
+      ]
     },
     {
-      "id": "arrays-3",
-      "title": "Contains Duplicate",
-      "difficulty": "Easy",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/contains-duplicate/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "arrays-4",
-      "title": "Chocolate Distribution Problem",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/chocolate-distribution-problem/",
-      "otherLink": null
-    },
-    {
-      "id": "arrays-5",
-      "title": "Search in Rotated Sorted Array",
-      "difficulty": "Easy",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "arrays-6",
-      "title": "Next Permutation",
+      "id": "QUESTION_2877_ID",
+      "slug": "pow-xn",
+      "title": "Pow (x^n)",
       "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/next-permutation/",
-      "gfgLink": null,
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/powx-n/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/WBzZCm46mFo?t=21",
+      "articleLink": "https://dsa.apnacollege.in/pow-xn",
+      "avgTime": "20-25 min",
+      "companies": [
+        "Meta",
+        "Amazon",
+        "Google",
+        "JP morgan",
+        "citadel",
+        "Linkedin",
+        "Oracle",
+        "Microsoft",
+        "Salesforce"
+      ]
     },
     {
-      "id": "arrays-7",
-      "title": "Best time to Buy and Sell Stock",
+      "id": "QUESTION_5430_ID",
+      "slug": "majority-element",
+      "title": "Majority Element",
       "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
-      "gfgLink": null,
-      "otherLink": null
-    },
+      "problemLink": "https://leetcode.com/problems/majority-element/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/_xqIp2rj8bo?t=882",
+      "articleLink": "https://dsa.apnacollege.in/majority-element",
+      "avgTime": "10-20 Min",
+      "companies": [
+        "Google",
+        "Amazon"
+      ]
+    }
+  ],
+  "Day 2 : Array (Part 2)": [
     {
-      "id": "arrays-8",
-      "title": "Repeat and Missing Number Array",
+      "id": "QUESTION_2285_ID",
+      "slug": "kadanes-algorithm",
+      "title": "Kadane's Algorithm",
       "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": false,
-      "lcLink": null,
-      "gfgLink": null,
-      "otherLink": "https://www.interviewbit.com/problems/repeat-and-missing-number-array/"
+      "problemLink": "https://leetcode.com/problems/maximum-subarray/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/9IZYqostl2M?t=760",
+      "articleLink": null,
+      "avgTime": "20-25 min",
+      "companies": [
+        "Facebook",
+        "Microsoft"
+      ]
     },
     {
-      "id": "arrays-9",
-      "title": "Kth-Largest Element in an Array",
+      "id": "QUESTION_2510_ID",
+      "slug": "sort-array-of-0s-1s-2s",
+      "title": "Sort array of 0s, 1s & 2s",
       "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
-      "gfgLink": null,
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/sort-colors/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=J48aGjfjYTI&list=PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt&index=26",
+      "articleLink": "https://dsa.apnacollege.in/sort-array-of-0s-1s-2s",
+      "avgTime": "20-25 min",
+      "companies": [
+        "MakeMyTrip",
+        "Amazon",
+        "Microsoft"
+      ]
     },
     {
-      "id": "arrays-10",
-      "title": "Trapping Rain Water",
+      "id": "QUESTION_6185_ID",
+      "slug": "4sum",
+      "title": "4Sum",
       "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/trapping-rain-water/",
-      "gfgLink": null,
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/4sum/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=X6sL8JTROLY",
+      "articleLink": "https://dsa.apnacollege.in/4sum",
+      "avgTime": "20-25 min",
+      "companies": [
+        "Adobe",
+        "OYO",
+        "Uber",
+        "Microsoft",
+        "Apple",
+        "TCS",
+        "Rubrik"
+      ]
     },
     {
-      "id": "arrays-11",
-      "title": "Product of Array Except Self",
-      "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/product-of-array-except-self/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "arrays-12",
-      "title": "Maximum Product Subarray",
-      "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/maximum-product-subarray/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "arrays-13",
-      "title": "Find Minimum in Rotated Sorted Array",
-      "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "arrays-14",
-      "title": "Find Pair with Sum in Sorted & Rotated Array",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/given-a-sorted-and-rotated-array-find-if-there-is-a-pair-with-a-given-sum/?ref=lbp",
-      "otherLink": null
-    },
-    {
-      "id": "arrays-15",
+      "id": "QUESTION_6712_ID",
+      "slug": "3sum",
       "title": "3Sum",
       "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/3sum/",
-      "gfgLink": null,
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/3sum/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=K-RsltkN63w",
+      "articleLink": "https://dsa.apnacollege.in/3sum",
+      "avgTime": "20-25 min",
+      "companies": [
+        "Snapdeal",
+        "Times Internet",
+        "Samsung",
+        "Morgan Stanley",
+        "Microsoft",
+        "Amazon",
+        "Adobe"
+      ]
     },
     {
-      "id": "arrays-16",
-      "title": "Container With Most Water",
+      "id": "QUESTION_7815_ID",
+      "slug": "container-with-most-water",
+      "title": "Container with most water",
       "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/container-with-most-water/",
-      "gfgLink": null,
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/container-with-most-water/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=EbkMABpP52U",
+      "articleLink": "https://dsa.apnacollege.in/container-with-most-water",
+      "avgTime": "20-25 min",
+      "companies": [
+        "Flipkart",
+        "Dunzo"
+      ]
     },
     {
-      "id": "arrays-17",
-      "title": "Given Sum Pair",
+      "id": "QUESTION_6433_ID",
+      "slug": "search-in-2d-matrix",
+      "title": "Search in 2d matrix",
       "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/given-a-sorted-and-rotated-array-find-if-there-is-a-pair-with-a-given-sum/",
-      "otherLink": null
-    },
-    {
-      "id": "arrays-18",
-      "title": "Kth - Smallest Element",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/kth-smallest-element5635/1",
-      "otherLink": null
-    },
-    {
-      "id": "arrays-19",
-      "title": "Merge Overlapping Intervals",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/merging-intervals/",
-      "otherLink": null
-    },
-    {
-      "id": "arrays-20",
-      "title": "Find Minimum Number of Merge Operations to Make an Array Palindrome",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/find-minimum-number-of-merge-operations-to-make-an-array-palindrome/",
-      "otherLink": null
-    },
-    {
-      "id": "arrays-21",
-      "title": "Given an Array of Numbers Arrange the Numbers to Form the Biggest Number",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/given-an-array-of-numbers-arrange-the-numbers-to-form-the-biggest-number/",
-      "otherLink": null
-    },
-    {
-      "id": "arrays-22",
-      "title": "Space Optimization Using Bit Manipulations",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/space-optimization-using-bit-manipulations/",
-      "otherLink": null
-    },
-    {
-      "id": "arrays-23",
-      "title": "Subarray Sum Divisible K",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/longest-subarray-sum-divisible-k/",
-      "otherLink": null
-    },
-    {
-      "id": "arrays-24",
-      "title": "Print all Possible Combinations of r Elements in a Given Array of Size n",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/print-all-possible-combinations-of-r-elements-in-a-given-array-of-size-n/",
-      "otherLink": null
-    },
-    {
-      "id": "arrays-25",
-      "title": "Mo's Algorithm",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/mos-algorithm-query-square-root-decomposition-set-1-introduction/",
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/search-a-2d-matrix/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/LEFFjgt5i6w?t=882",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Meta",
+        "Visa",
+        "Uber",
+        "Amazon",
+        "Goldman Sachs",
+        "Cisco",
+        "Apple"
+      ]
     }
   ],
-  "Strings": [
+  "Day 3 : Array (Part 3)": [
     {
-      "id": "strings-0",
-      "title": "Valid Palindrome",
-      "difficulty": "Easy",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/valid-palindrome/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "strings-1",
-      "title": "Valid Anagram",
-      "difficulty": "Easy",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/valid-anagram/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "strings-2",
-      "title": "Valid parentheses",
-      "difficulty": "Easy",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/valid-parentheses/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "strings-3",
-      "title": "Remove Consecutive Characters",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/consecutive-elements2306/1",
-      "otherLink": null
-    },
-    {
-      "id": "strings-4",
-      "title": "Longest Common Prefix",
-      "difficulty": "Easy",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/longest-common-prefix/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "strings-5",
-      "title": "Convert a Sentence into its Equivalent Mobile Numeric Keypad Sequence",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/convert-sentence-equivalent-mobile-numeric-keypad-sequence/",
-      "otherLink": null
-    },
-    {
-      "id": "strings-6",
-      "title": "Print all the Duplicates in the Input String",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/print-all-the-duplicates-in-the-input-string/",
-      "otherLink": null
-    },
-    {
-      "id": "strings-7",
-      "title": "Longest Substring without Repeating Characters",
+      "id": "QUESTION_9315_ID",
+      "slug": "set-matrix-zeroes",
+      "title": "Set matrix zeroes",
       "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
-      "gfgLink": null,
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/set-matrix-zeroes/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": "https://dsa.apnacollege.in/set-matrix-zeroes",
+      "avgTime": "20-25 min",
+      "companies": [
+        "Microsoft",
+        "Amazon"
+      ]
     },
     {
-      "id": "strings-8",
-      "title": "Longest Repeating Character Replacement",
+      "id": "QUESTION_3970_ID",
+      "slug": "next-permutation",
+      "title": "Next permutation",
       "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/longest-repeating-character-replacement/",
-      "gfgLink": null,
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/next-permutation/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/-1cLK6PaLsQ?list=PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt&t=967",
+      "articleLink": "https://dsa.apnacollege.in/next-permutation",
+      "avgTime": "20-25 min",
+      "companies": [
+        "Uber",
+        "Adobe",
+        "Goldman Sachs"
+      ]
     },
     {
-      "id": "strings-9",
-      "title": "Group Anagrams",
+      "id": "QUESTION_9567_ID",
+      "slug": "product-of-array-except-self",
+      "title": "Product of array except self",
       "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/group-anagrams/",
-      "gfgLink": null,
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/product-of-array-except-self/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=TW2m8m_FNJE",
+      "articleLink": "https://dsa.apnacollege.in/product-of-array-except-self",
+      "avgTime": "20-25 min",
+      "companies": [
+        "Goldman Sachs",
+        "Ola",
+        "Google"
+      ]
     },
     {
-      "id": "strings-10",
-      "title": "Longest Palindromic Substring",
+      "id": "QUESTION_1242_ID",
+      "slug": "merge-overlapping-intervals",
+      "title": "Merge overlapping intervals",
       "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/longest-palindromic-substring/",
-      "gfgLink": null,
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/merge-intervals/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": "https://dsa.apnacollege.in/merge-overlapping-intervals",
+      "avgTime": "20-25 min",
+      "companies": [
+        "Google"
+      ]
     },
     {
-      "id": "strings-11",
-      "title": "Palindromic Substrings",
+      "id": "QUESTION_5727_ID",
+      "slug": "longest-substring-without-repeating",
+      "title": "Longest substring without repeating",
       "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/palindromic-substrings/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "strings-12",
-      "title": "Next Permutation",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/next-permutation5226/1",
-      "otherLink": null
-    },
-    {
-      "id": "strings-13",
-      "title": "Count Palindromic Subsequences",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/count-palindromic-subsequences/1",
-      "otherLink": null
-    },
-    {
-      "id": "strings-14",
-      "title": "Smallest Window in a String Containing all the Characters of Another String",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/smallest-window-in-a-string-containing-all-the-characters-of-another-string-1587115621/1",
-      "otherLink": null
-    },
-    {
-      "id": "strings-15",
-      "title": "Wildcard String Matching",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/wildcard-string-matching1126/1",
-      "otherLink": null
-    },
-    {
-      "id": "strings-16",
-      "title": "Longest Prefix Suffix",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/longest-prefix-suffix2527/1",
-      "otherLink": null
-    },
-    {
-      "id": "strings-17",
-      "title": "Rabin-Karp Algorithm for Pattern Searching",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/rabin-karp-algorithm-for-pattern-searching/",
-      "otherLink": null
-    },
-    {
-      "id": "strings-18",
-      "title": "Transform One String to Another using Minimum Number of Given Operation",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/transform-one-string-to-another-using-minimum-number-of-given-operation/",
-      "otherLink": null
-    },
-    {
-      "id": "strings-19",
-      "title": "Minimum Window Substring",
-      "difficulty": "Hard",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/minimum-window-substring/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "strings-20",
-      "title": "Boyer Moore Algorithm for Pattern Searching",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/boyer-moore-algorithm-for-pattern-searching/",
-      "otherLink": null
-    },
-    {
-      "id": "strings-21",
-      "title": "Word Wrap",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/word-wrap1646/1",
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/longest-substring-without-repeating-characters/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": "https://dsa.apnacollege.in/longest-substring-without-repeating",
+      "avgTime": "20-25 min",
+      "companies": [
+        "Morgan Stanley",
+        "Amazon"
+      ]
     }
   ],
-  "2D Arrays": [
+  "Day 4 : Array (Part 4)": [
     {
-      "id": "2d-arrays-0",
-      "title": "Zigzag (or diagonal) Traversal of Matrix",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/zigzag-or-diagonal-traversal-of-matrix/",
-      "otherLink": null
-    },
-    {
-      "id": "2d-arrays-1",
-      "title": "Set Matrix Zeroes",
-      "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/set-matrix-zeroes/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "2d-arrays-2",
+      "id": "QUESTION_2768_ID",
+      "slug": "spiral-matrix",
       "title": "Spiral Matrix",
       "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/spiral-matrix/",
-      "gfgLink": null,
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/spiral-matrix/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/XMpdvwUObho?si=opqd98A9rm0GiTMG",
+      "articleLink": null,
+      "avgTime": "20-25 min",
+      "companies": [
+        "Flipkart",
+        "Societe generale",
+        "Apple"
+      ]
     },
     {
-      "id": "2d-arrays-3",
-      "title": "Rotate Image",
+      "id": "QUESTION_2715_ID",
+      "slug": "subarray-sum-equals-k",
+      "title": "Subarray sum equals k",
       "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/rotate-image/",
-      "gfgLink": null,
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/subarray-sum-equals-k/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/KDH4mhFVvHw?si=LGsc4jbq5QZ0QnsO",
+      "articleLink": "https://dsa.apnacollege.in/subarray-sum-equals-k",
+      "avgTime": "20-25 min",
+      "companies": [
+        "Snapdeal",
+        "Microsoft"
+      ]
     },
     {
-      "id": "2d-arrays-4",
-      "title": "Word Search",
+      "id": "QUESTION_1243_ID",
+      "slug": "find-duplicate",
+      "title": "Find Duplicate",
       "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/word-search/",
-      "gfgLink": null,
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/find-the-duplicate-number/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/0Fxc_jKj2vo?t=2000",
+      "articleLink": null,
+      "avgTime": "20-25 min",
+      "companies": [
+        "Yahoo",
+        "Adobe",
+        "IBM",
+        "Goldman Sachs",
+        "Apple"
+      ]
     },
     {
-      "id": "2d-arrays-5",
-      "title": "Find the Number of Islands | Set 1 (Using DFS)",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/find-number-of-islands/",
-      "otherLink": null
-    },
-    {
-      "id": "2d-arrays-6",
-      "title": "Given a Matrix of ‘O’ and ‘X’, Replace ‘O’ with ‘X’ if Surrounded by ‘X’",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/given-matrix-o-x-replace-o-x-surrounded-x/",
-      "otherLink": null
-    },
-    {
-      "id": "2d-arrays-7",
-      "title": "Find a Common Element in all Rows of a Given Row-Wise Sorted Matrix",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/find-common-element-rows-row-wise-sorted-matrix/",
-      "otherLink": null
-    },
-    {
-      "id": "2d-arrays-8",
-      "title": "Create a Matrix with Alternating Rectangles of O and X",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/create-a-matrix-with-alternating-rectangles-of-0-and-x/",
-      "otherLink": null
-    },
-    {
-      "id": "2d-arrays-9",
-      "title": "Maximum Size Rectangle of all 1s",
+      "id": "QUESTION_3686_ID",
+      "slug": "count-inversions",
+      "title": "Count Inversions",
       "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/maximum-size-rectangle-binary-sub-matrix-1s/",
-      "otherLink": null
+      "problemLink": "https://www.hackerrank.com/challenges/ctci-merge-sort/problem",
+      "platform": "HR",
+      "solutionLink": "https://www.youtube.com/watch?v=ynnWDBTdVi0",
+      "articleLink": "https://dsa.apnacollege.in/count-inversions",
+      "avgTime": "40-60 min",
+      "companies": [
+        "Salesforce",
+        "Google",
+        "Amazon"
+      ]
+    },
+    {
+      "id": "QUESTION_6737_ID",
+      "slug": "search-in-sorted-matrix-ii",
+      "title": "Search in Sorted matrix II",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/search-a-2d-matrix-ii/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/LEFFjgt5i6w?si=E2QRmGvkNcrrv64t",
+      "articleLink": null,
+      "avgTime": "20-25 min",
+      "companies": [
+        "Amazon",
+        "Microsoft",
+        "Meta",
+        "TCS",
+        "Apple",
+        "Oracle"
+      ]
     }
   ],
-  "Searching & Sorting": [
+  "Day 5 : Array (Part 5)": [
     {
-      "id": "searching-sorting-0",
-      "title": "Permute Two Arrays such that Sum of Every Pair is Greater or Equal to K",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/permute-two-arrays-sum-every-pair-greater-equal-k/",
-      "otherLink": null
-    },
-    {
-      "id": "searching-sorting-1",
-      "title": "counting sort",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/counting-sort/",
-      "otherLink": null
-    },
-    {
-      "id": "searching-sorting-2",
-      "title": "find common elements three sorted arrays",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/find-common-elements-three-sorted-arrays/",
-      "otherLink": null
-    },
-    {
-      "id": "searching-sorting-3",
-      "title": "Searching in an array where adjacent differ by at most k",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/searching-array-adjacent-differ-k/",
-      "otherLink": null
-    },
-    {
-      "id": "searching-sorting-4",
-      "title": "ceiling in a sorted array",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/ceiling-in-a-sorted-array/",
-      "otherLink": null
-    },
-    {
-      "id": "searching-sorting-5",
-      "title": "Piar with given difference",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/find-a-pair-with-the-given-difference/",
-      "otherLink": null
-    },
-    {
-      "id": "searching-sorting-6",
-      "title": "majority element",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/majority-element/",
-      "otherLink": null
-    },
-    {
-      "id": "searching-sorting-7",
-      "title": "count triplets with sum smaller that a given value",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/count-triplets-with-sum-smaller-that-a-given-value/",
-      "otherLink": null
-    },
-    {
-      "id": "searching-sorting-8",
-      "title": "Maximum Sum Subsequence with no adjacent elements",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/maximum-sum-such-that-no-two-elements-are-adjacent/",
-      "otherLink": null
-    },
-    {
-      "id": "searching-sorting-9",
-      "title": "Merge Sorted Arrays using O(1) Space",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/merge-two-sorted-arrays-o1-extra-space/",
-      "otherLink": null
-    },
-    {
-      "id": "searching-sorting-10",
-      "title": "Inversion of Array",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/inversion-of-array-1587115620/1",
-      "otherLink": null
-    },
-    {
-      "id": "searching-sorting-11",
-      "title": "Find Duplicates in O(n) Time and O(1) Extra Space",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/find-duplicates-in-on-time-and-constant-extra-space/",
-      "otherLink": null
-    },
-    {
-      "id": "searching-sorting-12",
-      "title": "Radix Sort",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/radix-sort/",
-      "otherLink": null
-    },
-    {
-      "id": "searching-sorting-13",
-      "title": "Product of Array except itself",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/a-product-array-puzzle/",
-      "otherLink": null
-    },
-    {
-      "id": "searching-sorting-14",
-      "title": "Make all Array Elements Equal",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/make-array-elements-equal-minimum-cost/",
-      "otherLink": null
-    },
-    {
-      "id": "searching-sorting-15",
-      "title": "Check if Reversing a Sub Array Make the Array Sorted",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/check-reversing-sub-array-make-array-sorted/",
-      "otherLink": null
-    },
-    {
-      "id": "searching-sorting-16",
-      "title": "Find Four Elements that Sum to a Given Value",
+      "id": "QUESTION_3734_ID",
+      "slug": "trapping-rainwater",
+      "title": "Trapping Rainwater",
       "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/find-four-elements-that-sum-to-a-given-value-set-2/",
-      "otherLink": null
-    },
-    {
-      "id": "searching-sorting-17",
-      "title": "Median of Two Sorted Array with Different Size",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/median-of-two-sorted-arrays-of-different-sizes/",
-      "otherLink": null
-    },
-    {
-      "id": "searching-sorting-18",
-      "title": "Median of Stream of Integers Running Integers",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/median-of-stream-of-integers-running-integers/",
-      "otherLink": null
-    },
-    {
-      "id": "searching-sorting-19",
-      "title": "Print Subarrays with 0 Sum",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/print-all-subarrays-with-0-sum/",
-      "otherLink": null
-    },
-    {
-      "id": "searching-sorting-20",
-      "title": "Aggressive Cows",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": false,
-      "lcLink": null,
-      "gfgLink": null,
-      "otherLink": "https://www.spoj.com/problems/AGGRCOW/"
-    },
-    {
-      "id": "searching-sorting-21",
-      "title": "Allocate Minimum number of Pages",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/allocate-minimum-number-of-pages0937/1",
-      "otherLink": null
-    },
-    {
-      "id": "searching-sorting-22",
-      "title": "Minimum Swaps to Sort",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/minimum-number-swaps-required-sort-array/",
-      "otherLink": null
-    }
-  ],
-  "Backtracking": [
-    {
-      "id": "backtracking-0",
-      "title": "Backtracking Set 2 Rat in a Maze",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/backttracking-set-2-rat-in-a-maze/",
-      "otherLink": null
-    },
-    {
-      "id": "backtracking-1",
-      "title": "Combinational Sum",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/combinational-sum/",
-      "otherLink": null
-    },
-    {
-      "id": "backtracking-2",
-      "title": "Crossword-Puzzle",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": false,
-      "lcLink": null,
-      "gfgLink": null,
-      "otherLink": "https://www.hackerrank.com/challenges/crossword-puzzle/problem"
-    },
-    {
-      "id": "backtracking-3",
-      "title": "Longest Possible Route in a Matrix with Hurdles",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/longest-possible-route-in-a-matrix-with-hurdles/",
-      "otherLink": null
-    },
-    {
-      "id": "backtracking-4",
-      "title": "Printing all solutions in N-Queen Problem",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/printing-solutions-n-queen-problem/",
-      "otherLink": null
-    },
-    {
-      "id": "backtracking-5",
-      "title": "Solve the Sudoku",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/solve-the-sudoku-1587115621/1",
-      "otherLink": null
-    },
-    {
-      "id": "backtracking-6",
-      "title": "Partition Equal Subset Sum",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/subset-sum-problem2014/1",
-      "otherLink": null
-    },
-    {
-      "id": "backtracking-7",
-      "title": "M Coloring Problem",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/m-coloring-problem-1587115620/1",
-      "otherLink": null
-    },
-    {
-      "id": "backtracking-8",
-      "title": "Knight Tour",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/backtracking-set-1-the-knights-tour-problem/",
-      "otherLink": null
-    },
-    {
-      "id": "backtracking-9",
-      "title": "Soduko",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/backtracking-set-7-suduku/",
-      "otherLink": null
-    },
-    {
-      "id": "backtracking-10",
-      "title": "Remove Invalid Parentheses",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/remove-invalid-parentheses/",
-      "otherLink": null
-    },
-    {
-      "id": "backtracking-11",
-      "title": "Word Break Problem using Backtracking",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/word-break-problem-using-backtracking/",
-      "otherLink": null
-    },
-    {
-      "id": "backtracking-12",
-      "title": "Print all Palindromic Partitions of a String",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/print-palindromic-partitions-string/",
-      "otherLink": null
-    },
-    {
-      "id": "backtracking-13",
-      "title": "Find Shortest Safe Route in a Path with Landmines",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/find-shortest-safe-route-in-a-path-with-landmines/",
-      "otherLink": null
-    },
-    {
-      "id": "backtracking-14",
-      "title": "Partition of Set into K Subsets with Equal Sum",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/partition-set-k-subsets-equal-sum/",
-      "otherLink": null
-    },
-    {
-      "id": "backtracking-15",
-      "title": "Backtracking set-7 hamiltonian cycle",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/backtracking-set-7-hamiltonian-cycle/",
-      "otherLink": null
-    },
-    {
-      "id": "backtracking-16",
-      "title": "tug-of-war",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/tug-of-war/",
-      "otherLink": null
-    },
-    {
-      "id": "backtracking-17",
-      "title": "Maximum Possible Number by doing at most K swaps",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/find-maximum-number-possible-by-doing-at-most-k-swaps/",
-      "otherLink": null
-    },
-    {
-      "id": "backtracking-18",
-      "title": "Backtracking set-8 solving cryptarithmetic puzzles",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/backtracking-set-8-solving-cryptarithmetic-puzzles/",
-      "otherLink": null
-    },
-    {
-      "id": "backtracking-19",
-      "title": "Find paths from corner cell to middle cell in maze",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/find-paths-from-corner-cell-to-middle-cell-in-maze/",
-      "otherLink": null
-    },
-    {
-      "id": "backtracking-20",
-      "title": "Arithmetic Expressions",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": false,
-      "lcLink": null,
-      "gfgLink": null,
-      "otherLink": "https://www.hackerrank.com/challenges/arithmetic-expressions/problem"
-    }
-  ],
-  "Linked List": [
-    {
-      "id": "linked-list-0",
-      "title": "Reverse Linked List",
-      "difficulty": "Easy",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/reverse-linked-list/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "linked-list-1",
-      "title": "Linked List Cycle",
-      "difficulty": "Easy",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/linked-list-cycle/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "linked-list-2",
-      "title": "Merge Two Sorted Lists",
-      "difficulty": "Easy",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/merge-two-sorted-lists/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "linked-list-3",
-      "title": "Delete without Head node",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/given-only-a-pointer-to-a-node-to-be-deleted-in-a-singly-linked-list-how-do-you-delete-it/",
-      "otherLink": null
-    },
-    {
-      "id": "linked-list-4",
-      "title": "Remove duplicates from an unsorted linked list",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/remove-duplicates-from-an-unsorted-linked-list/",
-      "otherLink": null
-    },
-    {
-      "id": "linked-list-5",
-      "title": "Sort a linked list of 0s-1s-or-2s",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/sort-a-linked-list-of-0s-1s-or-2s/",
-      "otherLink": null
-    },
-    {
-      "id": "linked-list-6",
-      "title": "Multiply two numbers represented linked lists",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/multiply-two-numbers-represented-linked-lists/",
-      "otherLink": null
-    },
-    {
-      "id": "linked-list-7",
-      "title": "Remove nth node from end of list",
-      "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "linked-list-8",
-      "title": "Reorder List",
-      "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/reorder-list/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "linked-list-9",
-      "title": "Detect and remove loop in a linked list",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/detect-and-remove-loop-in-a-linked-list/",
-      "otherLink": null
-    },
-    {
-      "id": "linked-list-10",
-      "title": "Write a Function to get the Intersection Point of two Linked Lists",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/write-a-function-to-get-the-intersection-point-of-two-linked-lists/",
-      "otherLink": null
-    },
-    {
-      "id": "linked-list-11",
-      "title": "Flatten a linked list with next and child pointers",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/flatten-a-linked-list-with-next-and-child-pointers/",
-      "otherLink": null
-    },
-    {
-      "id": "linked-list-12",
-      "title": "Linked list in zig-zag fashion",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/linked-list-in-zig-zag-fashion/",
-      "otherLink": null
-    },
-    {
-      "id": "linked-list-13",
-      "title": "Reverse a doubly linked list",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/reverse-a-doubly-linked-list/1",
-      "otherLink": null
-    },
-    {
-      "id": "linked-list-14",
-      "title": "Delete nodes which have a greater value on right side",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/delete-nodes-which-have-a-greater-value-on-right-side/",
-      "otherLink": null
-    },
-    {
-      "id": "linked-list-15",
-      "title": "Segregate even and odd Elements in a Linked List",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/segregate-even-and-odd-elements-in-a-linked-list/",
-      "otherLink": null
-    },
-    {
-      "id": "linked-list-16",
-      "title": "Point to next higher value node in a linked list with an Arbitrary Pointer",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/point-to-next-higher-value-node-in-a-linked-list-with-an-arbitrary-pointer/",
-      "otherLink": null
-    },
-    {
-      "id": "linked-list-17",
-      "title": "Rearrange a given linked list in place",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/rearrange-a-given-linked-list-in-place/",
-      "otherLink": null
-    },
-    {
-      "id": "linked-list-18",
-      "title": "Sort Biotonic Doubly Linked Lists",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/sort-biotonic-doubly-linked-list/",
-      "otherLink": null
-    },
-    {
-      "id": "linked-list-19",
-      "title": "Merge K Sorted Lists",
-      "difficulty": "Hard",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/merge-k-sorted-lists/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "linked-list-20",
-      "title": "Merge sort for linked list",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/merge-sort-for-linked-list/",
-      "otherLink": null
-    },
-    {
-      "id": "linked-list-21",
-      "title": "Quicksort on singly-linked list",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/quicksort-on-singly-linked-list/",
-      "otherLink": null
-    },
-    {
-      "id": "linked-list-22",
-      "title": "Sum of two linked lists",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/sum-of-two-linked-lists/",
-      "otherLink": null
-    },
-    {
-      "id": "linked-list-23",
-      "title": "Flattening a linked list",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/flattening-a-linked-list/",
-      "otherLink": null
-    },
-    {
-      "id": "linked-list-24",
-      "title": "Clone a linked list with next and random Pointer",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/a-linked-list-with-next-and-arbit-pointer/",
-      "otherLink": null
-    },
-    {
-      "id": "linked-list-25",
-      "title": "Subtract two numbers represented as linked lists",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/subtract-two-numbers-represented-as-linked-lists/",
-      "otherLink": null
-    }
-  ],
-  "Stacks & Queues": [
-    {
-      "id": "stacks-queues-0",
-      "title": "Implement two stacks in an Array",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/implement-two-stacks-in-an-array/",
-      "otherLink": null
-    },
-    {
-      "id": "stacks-queues-1",
-      "title": "Evaluation of Postfix Expression",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/stack-set-4-evaluation-postfix-expression/",
-      "otherLink": null
-    },
-    {
-      "id": "stacks-queues-2",
-      "title": "Implement Stack using Queues",
-      "difficulty": "Easy",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/implement-stack-using-queues/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "stacks-queues-3",
-      "title": "Queue Reversal",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/queue-reversal/1",
-      "otherLink": null
-    },
-    {
-      "id": "stacks-queues-4",
-      "title": "Implement Stack Queue using Deque",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/implement-stack-queue-using-deque/",
-      "otherLink": null
-    },
-    {
-      "id": "stacks-queues-5",
-      "title": "Reverse first k elements of queue",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/reverse-first-k-elements-of-queue/1",
-      "otherLink": null
-    },
-    {
-      "id": "stacks-queues-6",
-      "title": "Design Stack with Middle Operation",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/design-a-stack-with-find-middle-operation/",
-      "otherLink": null
-    },
-    {
-      "id": "stacks-queues-7",
-      "title": "Infix to Postfix",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/stack-set-2-infix-to-postfix/",
-      "otherLink": null
-    },
-    {
-      "id": "stacks-queues-8",
-      "title": "Design and Implement Special stack",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/design-and-implement-special-stack-data-structure/",
-      "otherLink": null
-    },
-    {
-      "id": "stacks-queues-9",
-      "title": "Longest Valid String",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/length-of-the-longest-valid-substring/",
-      "otherLink": null
-    },
-    {
-      "id": "stacks-queues-10",
-      "title": "Find if an expression has duplicate parenthesis or not",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/find-expression-duplicate-parenthesis-not/",
-      "otherLink": null
-    },
-    {
-      "id": "stacks-queues-11",
-      "title": "Stack permutations check if an array is stack permutation of other",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/stack-permutations-check-if-an-array-is-stack-permutation-of-other/",
-      "otherLink": null
-    },
-    {
-      "id": "stacks-queues-12",
-      "title": "Count natural numbers whose permutation greater number",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/count-natural-numbers-whose-permutation-greater-number/",
-      "otherLink": null
-    },
-    {
-      "id": "stacks-queues-13",
-      "title": "Sort a stack using Recursion",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/sort-a-stack-using-recursion/",
-      "otherLink": null
-    },
-    {
-      "id": "stacks-queues-14",
-      "title": "Queue based approach for first non repeating character in a stream",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/queue-based-approach-for-first-non-repeating-character-in-a-stream/",
-      "otherLink": null
-    },
-    {
-      "id": "stacks-queues-15",
-      "title": "The Celebrity Problem",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/the-celebrity-problem/1",
-      "otherLink": null
-    },
-    {
-      "id": "stacks-queues-16",
-      "title": "Next larger Element",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/next-larger-element-1587115620/1",
-      "otherLink": null
-    },
-    {
-      "id": "stacks-queues-17",
-      "title": "Distance of nearest cell",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/distance-of-nearest-cell-having-1-1587115620/1",
-      "otherLink": null
-    },
-    {
-      "id": "stacks-queues-18",
-      "title": "Rotten-oranges",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/rotten-oranges2536/1",
-      "otherLink": null
-    },
-    {
-      "id": "stacks-queues-19",
-      "title": "Next smaller element",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/next-smaller-element/",
-      "otherLink": null
-    },
-    {
-      "id": "stacks-queues-20",
-      "title": "Circular-tour",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/circular-tour/1",
-      "otherLink": null
-    },
-    {
-      "id": "stacks-queues-21",
-      "title": "Efficiently implement k-stacks single array",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/efficiently-implement-k-stacks-single-array/",
-      "otherLink": null
-    },
-    {
-      "id": "stacks-queues-22",
-      "title": "The celebrity problem",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "http://geeksforgeeks.org/the-celebrity-problem/",
-      "otherLink": null
-    },
-    {
-      "id": "stacks-queues-23",
-      "title": "Iterative tower of hanoi",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/iterative-tower-of-hanoi/",
-      "otherLink": null
-    },
-    {
-      "id": "stacks-queues-24",
-      "title": "Find the maximum of minimums for every window size in a given array",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/find-the-maximum-of-minimums-for-every-window-size-in-a-given-array/",
-      "otherLink": null
-    },
-    {
-      "id": "stacks-queues-25",
-      "title": "lru cache implementation",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/lru-cache-implementation/",
-      "otherLink": null
-    },
-    {
-      "id": "stacks-queues-26",
-      "title": "Find a tour that visits all stations",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/find-a-tour-that-visits-all-stations/",
-      "otherLink": null
-    }
-  ],
-  "Greedy": [
-    {
-      "id": "greedy-0",
-      "title": "Activity selection problem greedy algo",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/activity-selection-problem-greedy-algo-1/",
-      "otherLink": null
-    },
-    {
-      "id": "greedy-1",
-      "title": "Greedy algorithm to find minimum number of coins",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/greedy-algorithm-to-find-minimum-number-of-coins/",
-      "otherLink": null
-    },
-    {
-      "id": "greedy-2",
-      "title": "Minimum sum two numbers formed digits array-2",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/minimum-sum-two-numbers-formed-digits-array-2/",
-      "otherLink": null
-    },
-    {
-      "id": "greedy-3",
-      "title": "Minimum sum absolute difference pairs two arrays",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/minimum-sum-absolute-difference-pairs-two-arrays/",
-      "otherLink": null
-    },
-    {
-      "id": "greedy-4",
-      "title": "Find maximum height pyramid from the given array of objects",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/find-maximum-height-pyramid-from-the-given-array-of-objects/",
-      "otherLink": null
-    },
-    {
-      "id": "greedy-5",
-      "title": "Minimum cost for acquiring all coins with k extra coins allowed with every coin",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/minimum-cost-for-acquiring-all-coins-with-k-extra-coins-allowed-with-every-coin/",
-      "otherLink": null
-    },
-    {
-      "id": "greedy-6",
-      "title": "Find maximum equal sum of every three stacks",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "http://geeksforgeeks.org/find-maximum-sum-possible-equal-sum-three-stacks/",
-      "otherLink": null
-    },
-    {
-      "id": "greedy-7",
-      "title": "Job sequencing problem",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/job-sequencing-problem/",
-      "otherLink": null
-    },
-    {
-      "id": "greedy-8",
-      "title": "Greedy algorithm egyptian fraction",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/greedy-algorithm-egyptian-fraction/",
-      "otherLink": null
-    },
-    {
-      "id": "greedy-9",
-      "title": "Fractional knapsack problem",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/fractional-knapsack-problem/",
-      "otherLink": null
-    },
-    {
-      "id": "greedy-10",
-      "title": "Maximum length chain of pairs",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/maximum-length-chain-of-pairs-dp-20/",
-      "otherLink": null
-    },
-    {
-      "id": "greedy-11",
-      "title": "Find smallest number with given number of digits and digit sum",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/find-smallest-number-with-given-number-of-digits-and-digit-sum/",
-      "otherLink": null
-    },
-    {
-      "id": "greedy-12",
-      "title": "Maximize sum of consecutive differences circular-array",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/maximize-sum-consecutive-differences-circular-array/",
-      "otherLink": null
-    },
-    {
-      "id": "greedy-13",
-      "title": "paper-cut minimum number squares",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/paper-cut-minimum-number-squares/",
-      "otherLink": null
-    },
-    {
-      "id": "greedy-14",
-      "title": "Lexicographically smallest array-k consecutive swaps",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "http://geeksforgeeks.org/lexicographically-smallest-array-k-consecutive-swaps/",
-      "otherLink": null
-    },
-    {
-      "id": "greedy-15",
-      "title": "Problems-CHOCOLA",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": false,
-      "lcLink": null,
-      "gfgLink": null,
-      "otherLink": "https://www.spoj.com/problems/CHOCOLA/"
-    },
-    {
-      "id": "greedy-16",
-      "title": "Find minimum time to finish all jobs with given constraints",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/find-minimum-time-to-finish-all-jobs-with-given-constraints/",
-      "otherLink": null
-    },
-    {
-      "id": "greedy-17",
-      "title": "Job sequencing using disjoint set union",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/job-sequencing-using-disjoint-set-union/",
-      "otherLink": null
-    },
-    {
-      "id": "greedy-18",
-      "title": "Rearrange characters string such that no two adjacent are same",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/rearrange-characters-string-no-two-adjacent/",
-      "otherLink": null
-    },
-    {
-      "id": "greedy-19",
-      "title": "Minimum edges to reverse to make path from a source to a destination",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/minimum-edges-reverse-make-path-source-destination/",
-      "otherLink": null
-    },
-    {
-      "id": "greedy-20",
-      "title": "Minimize Cash Flow among a given set of friends who have borrowed money from each other",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/minimize-cash-flow-among-given-set-friends-borrowed-money/",
-      "otherLink": null
-    },
-    {
-      "id": "greedy-21",
-      "title": "Minimum Cost to cut a board into squares",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/minimum-cost-cut-board-squares/",
-      "otherLink": null
-    }
-  ],
-  "Binary Trees": [
-    {
-      "id": "binary-trees-0",
-      "title": "Maximum Depth of Binary Tree",
-      "difficulty": "Easy",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-1",
-      "title": "Reverse Level Order Traversal",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/reverse-level-order-traversal/1",
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-2",
-      "title": "Subtree of Another Tree",
-      "difficulty": "Easy",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/subtree-of-another-tree/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-3",
-      "title": "Invert Binary Tree",
-      "difficulty": "Easy",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/invert-binary-tree/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-4",
-      "title": "Binary Tree Level Order Traversal",
-      "difficulty": "Easy",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-5",
-      "title": "Left View of Binary Tree",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/left-view-of-binary-tree/1",
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-6",
-      "title": "Right View of Binary Tree",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/right-view-of-binary-tree/1",
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-7",
-      "title": "ZigZag Tree Traversal",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/zigzag-tree-traversal/1",
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-8",
-      "title": "Create a mirror tree from the given binary tree",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/create-a-mirror-tree-from-the-given-binary-tree/",
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-9",
-      "title": "Leaf at same level",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/leaf-at-same-level/1",
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-10",
-      "title": "Check for Balanced Tree",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/check-for-balanced-tree/1",
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-11",
-      "title": "Transform to Sum Tree",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/transform-to-sum-tree/1",
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-12",
-      "title": "Check if Tree is Isomorphic",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/check-if-tree-is-isomorphic/1",
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-13",
-      "title": "Same Tree",
-      "difficulty": "Easy",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/same-tree/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-14",
-      "title": "Construct Binary Tree from Preorder and Inorder Traversal",
-      "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-15",
-      "title": "Height of Binary Tree",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/height-of-binary-tree/1",
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-16",
-      "title": "Diameter of a Binary Tree",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/diameter-of-binary-tree/1",
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-17",
-      "title": "Top View of Binary Tree",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/top-view-of-binary-tree/1",
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-18",
-      "title": "Bottom View of Binary Tree",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/bottom-view-of-binary-tree/1",
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-19",
-      "title": "Diagonal Traversal of Binary Tree",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/diagonal-traversal-of-binary-tree/",
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-20",
-      "title": "Boundary Traversal of binary tree",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/boundary-traversal-of-binary-tree/1",
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-21",
-      "title": "Construct Binary Tree from String with Brackets",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/construct-binary-tree-string-bracket-representation/",
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-22",
-      "title": "Minimum swap required to convert binary tree to binary search tree",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/minimum-swap-required-convert-binary-tree-binary-search-tree/",
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-23",
-      "title": "Duplicate subtree in Binary Tree",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/duplicate-subtree-in-binary-tree/1",
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-24",
-      "title": "Check if a given graph is tree or not",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/check-given-graph-tree/",
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-25",
-      "title": "Lowest Common Ancestor in a Binary Tree",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/lowest-common-ancestor-in-a-binary-tree/1",
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-26",
-      "title": "Min distance between two given nodes of a Binary Tree",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/min-distance-between-two-given-nodes-of-a-binary-tree/1",
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-27",
-      "title": "Duplicate Subtrees",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/duplicate-subtrees/1",
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-28",
-      "title": "Kth ancestor of a node in binary tree",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/kth-ancestor-node-binary-tree-set-2/",
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-29",
-      "title": "Binary Tree Maximum Path Sum",
-      "difficulty": "Hard",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-30",
-      "title": "Serialize and Deserialize Binary Tree",
-      "difficulty": "Hard",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-31",
-      "title": "Binary Tree to DLL",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/binary-tree-to-dll/1",
-      "otherLink": null
-    },
-    {
-      "id": "binary-trees-32",
-      "title": "Print all k-sum paths in a binary tree",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/print-k-sum-paths-binary-tree/",
-      "otherLink": null
-    }
-  ],
-  "Binary Search Trees": [
-    {
-      "id": "binary-search-trees-0",
-      "title": "Lowest Common Ancestor of a Binary Search Tree",
-      "difficulty": "Easy",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "binary-search-trees-1",
-      "title": "Binary Search Tree | Set 1 (Search and Insertion)",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/binary-search-tree-set-1-search-and-insertion/",
-      "otherLink": null
-    },
-    {
-      "id": "binary-search-trees-2",
-      "title": "Minimum element in BST",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/minimum-element-in-bst/1",
-      "otherLink": null
-    },
-    {
-      "id": "binary-search-trees-3",
-      "title": "Predecessor and Successor",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/predecessor-and-successor/1",
-      "otherLink": null
-    },
-    {
-      "id": "binary-search-trees-4",
-      "title": "Check whether BST contains Dead End",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/check-whether-bst-contains-dead-end/1",
-      "otherLink": null
-    },
-    {
-      "id": "binary-search-trees-5",
-      "title": "Binary Tree to BST",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/binary-tree-to-bst/1",
-      "otherLink": null
-    },
-    {
-      "id": "binary-search-trees-6",
-      "title": "Kth largest element in BST",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/kth-largest-element-in-bst/1",
-      "otherLink": null
-    },
-    {
-      "id": "binary-search-trees-7",
-      "title": "Validate Binary Search Tree",
-      "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/validate-binary-search-tree/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "binary-search-trees-8",
-      "title": "Kth Smallest Element in a BST",
-      "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "binary-search-trees-9",
-      "title": "Delete Node in a BST",
-      "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/delete-node-in-a-bst/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "binary-search-trees-10",
-      "title": "Flatten BST to sorted list",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/flatten-bst-to-sorted-list-increasing-order/",
-      "otherLink": null
-    },
-    {
-      "id": "binary-search-trees-11",
-      "title": "Preorder to Postorder",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/preorder-to-postorder4423/1",
-      "otherLink": null
-    },
-    {
-      "id": "binary-search-trees-12",
-      "title": "Count BST nodes that lie in a given range",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/count-bst-nodes-that-lie-in-a-given-range/1",
-      "otherLink": null
-    },
-    {
-      "id": "binary-search-trees-13",
-      "title": "Populate Inorder Successor for all Nodes",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/populate-inorder-successor-for-all-nodes/1",
-      "otherLink": null
-    },
-    {
-      "id": "binary-search-trees-14",
-      "title": "Convert Normal BST to Balanced BST",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/convert-normal-bst-balanced-bst/",
-      "otherLink": null
-    },
-    {
-      "id": "binary-search-trees-15",
-      "title": "Merge two BSTs",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/merge-two-balanced-binary-search-trees/",
-      "otherLink": null
-    },
-    {
-      "id": "binary-search-trees-16",
-      "title": "Given n appointments, find all conflicting appointments",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/given-n-appointments-find-conflicting-appointments/",
-      "otherLink": null
-    },
-    {
-      "id": "binary-search-trees-17",
-      "title": "Replace every element",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/replace-every-element-with-the-least-greater-element-on-its-right/",
-      "otherLink": null
-    },
-    {
-      "id": "binary-search-trees-18",
-      "title": "Construct BST from given preorder traversal",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/construct-bst-from-given-preorder-traversa/",
-      "otherLink": null
-    },
-    {
-      "id": "binary-search-trees-19",
-      "title": "Find median of BST in O(n) time and O(1) space",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/find-median-bst-time-o1-space/",
-      "otherLink": null
-    },
-    {
-      "id": "binary-search-trees-20",
-      "title": "Largest BST in a Binary Tree",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/largest-bst-binary-tree-set-2/",
-      "otherLink": null
-    }
-  ],
-  "Heaps & Hashing": [
-    {
-      "id": "heaps-hashing-0",
-      "title": "Choose k array elements such that difference of maximum and minimum is minimized",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/k-numbers-difference-maximum-minimum-k-number-minimized/",
-      "otherLink": null
-    },
-    {
-      "id": "heaps-hashing-1",
-      "title": "Heap Sort",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/heap-sort/",
-      "otherLink": null
-    },
-    {
-      "id": "heaps-hashing-2",
-      "title": "Top K Frequent Elements",
-      "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/top-k-frequent-elements/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "heaps-hashing-3",
-      "title": "k largest elements in an array",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/k-largestor-smallest-elements-in-an-array/",
-      "otherLink": null
-    },
-    {
-      "id": "heaps-hashing-4",
-      "title": "Next Greater Element",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/next-greater-element/",
-      "otherLink": null
-    },
-    {
-      "id": "heaps-hashing-5",
-      "title": "K’th Smallest/Largest Element in Unsorted Array",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/kth-smallestlargest-element-unsorted-array/",
-      "otherLink": null
-    },
-    {
-      "id": "heaps-hashing-6",
-      "title": "Find the maximum repeating number in O(n) time and O(1) extra space",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/find-the-maximum-repeating-number-in-ok-time/",
-      "otherLink": null
-    },
-    {
-      "id": "heaps-hashing-7",
-      "title": "K-th smallest element after removing some integers from natural numbers",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/k-th-smallest-element-removing-integers-natural-numbers/",
-      "otherLink": null
-    },
-    {
-      "id": "heaps-hashing-8",
-      "title": "Find k closest elements to a given value",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/find-k-closest-elements-given-value/",
-      "otherLink": null
-    },
-    {
-      "id": "heaps-hashing-9",
-      "title": "K’th largest element in a stream",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/kth-largest-element-in-a-stream/",
-      "otherLink": null
-    },
-    {
-      "id": "heaps-hashing-10",
-      "title": "Connect Ropes",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/connect-n-ropes-minimum-cost/",
-      "otherLink": null
-    },
-    {
-      "id": "heaps-hashing-11",
-      "title": "Cuckoo Hashing",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/cuckoo-hashing/",
-      "otherLink": null
-    },
-    {
-      "id": "heaps-hashing-12",
-      "title": "Itinerary from a List of Tickets",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/find-itinerary-from-a-given-list-of-tickets/",
-      "otherLink": null
-    },
-    {
-      "id": "heaps-hashing-13",
-      "title": "Largest Subarray with 0 Sum",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "http://geeksforgeeks.org/find-the-largest-subarray-with-0-sum/",
-      "otherLink": null
-    },
-    {
-      "id": "heaps-hashing-14",
-      "title": "Count distinct elements in every window of size  k",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/count-distinct-elements-in-every-window-of-size-k/",
-      "otherLink": null
-    },
-    {
-      "id": "heaps-hashing-15",
-      "title": "Group Shifted Strings",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/group-shifted-string/",
-      "otherLink": null
-    },
-    {
-      "id": "heaps-hashing-16",
-      "title": "Merge K Sorted lists",
-      "difficulty": "Hard",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/merge-k-sorted-lists/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "heaps-hashing-17",
-      "title": "Find Median from Data Stream",
-      "difficulty": "Hard",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/find-median-from-data-stream/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "heaps-hashing-18",
+      "problemLink": "https://leetcode.com/problems/trapping-rain-water/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=UHHp8USwx4M",
+      "articleLink": "https://dsa.apnacollege.in/trapping-rainwater",
+      "avgTime": "40-60 min",
+      "companies": [
+        "Samsung"
+      ]
+    },
+    {
+      "id": "QUESTION_3100_ID",
+      "slug": "sliding-window-maximum",
       "title": "Sliding Window Maximum",
       "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/sliding-window-maximum-maximum-of-all-subarrays-of-size-k/",
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/sliding-window-maximum/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=XwG5cozqfaM",
+      "articleLink": null,
+      "avgTime": "50-70 min",
+      "companies": [
+        "Microsoft",
+        "Google",
+        "Flipkart",
+        "Amazon",
+        "Directi"
+      ]
     },
     {
-      "id": "heaps-hashing-19",
-      "title": "Find the smallest positive number",
+      "id": "QUESTION_3108_ID",
+      "slug": "largest-rectangle-in-a-histogram",
+      "title": "Largest Rectangle in a Histogram",
       "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/find-the-smallest-positive-number-missing-from-an-unsorted-array/",
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/largest-rectangle-in-histogram/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=ysy1o-QEj3k",
+      "articleLink": "https://dsa.apnacollege.in/largest-rectangle-in-a-histogram",
+      "avgTime": "40-60 min",
+      "companies": [
+        "Myntra",
+        "DE Shaw",
+        "Adobe",
+        "Google",
+        "TCS",
+        "Meta",
+        "Doordash"
+      ]
     },
     {
-      "id": "heaps-hashing-20",
-      "title": "Find Surpasser Count of each element in array",
+      "id": "QUESTION_8953_ID",
+      "slug": "reverse-pairs",
+      "title": "Reverse Pairs",
       "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/find-surpasser-count-of-each-element-in-array/",
-      "otherLink": null
-    },
-    {
-      "id": "heaps-hashing-21",
-      "title": "Tournament Tree and Binary Heap",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/tournament-tree-and-binary-heap/",
-      "otherLink": null
-    },
-    {
-      "id": "heaps-hashing-22",
-      "title": "Check for palindrome",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/online-algorithm-for-checking-palindrome-in-a-stream/",
-      "otherLink": null
-    },
-    {
-      "id": "heaps-hashing-23",
-      "title": "Length of the largest subarray with contiguous elements",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/length-largest-subarray-contiguous-elements-set-2/",
-      "otherLink": null
-    },
-    {
-      "id": "heaps-hashing-24",
-      "title": "Palindrome Substring Queries",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/palindrome-substring-queries/",
-      "otherLink": null
-    },
-    {
-      "id": "heaps-hashing-25",
-      "title": "Subarray distinct elements",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/subarrays-distinct-elements/",
-      "otherLink": null
-    },
-    {
-      "id": "heaps-hashing-26",
-      "title": "Find the recurring function",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/find-recurring-sequence-fraction/",
-      "otherLink": null
-    },
-    {
-      "id": "heaps-hashing-27",
-      "title": "K maximum sum combinations from two arrays",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/k-maximum-sum-combinations-two-arrays/",
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/reverse-pairs/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "Uber",
+        "Apple",
+        "Adobe",
+        "Amazon"
+      ]
     }
   ],
-  "Graphs": [
+  "Day 6 : Strings (Part 1)": [
     {
-      "id": "graphs-0",
-      "title": "BFS",
+      "id": "QUESTION_2131_ID",
+      "slug": "valid-palindrome",
+      "title": "Valid Palindrome",
       "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/bfs-traversal-of-graph/1",
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/valid-palindrome/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/dSRFgEs3a6A?si=WUcnajw8nRAsHlb4",
+      "articleLink": "https://dsa.apnacollege.in/valid-palindrome",
+      "avgTime": "10-20 min",
+      "companies": [
+        "Cisco",
+        "Amazon",
+        "DE Shaw",
+        "Facebook",
+        "FactSet",
+        "Morgan Stanley",
+        "Paytm",
+        "Zoho"
+      ]
     },
     {
-      "id": "graphs-1",
-      "title": "DFS",
+      "id": "QUESTION_6640_ID",
+      "slug": "valid-anagram",
+      "title": "Valid Anagram",
       "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/depth-first-search-or-dfs-for-a-graph/",
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/valid-anagram/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": "https://dsa.apnacollege.in/valid-anagram",
+      "avgTime": "10-20 min",
+      "companies": [
+        "Flipkart",
+        "Nagarro",
+        "Media.Net",
+        "Directi",
+        "Google",
+        "Adobe"
+      ]
     },
     {
-      "id": "graphs-2",
+      "id": "QUESTION_4157_ID",
+      "slug": "string-compression",
+      "title": "String Compression",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/string-compression/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/cAB15h6-sWA?si=eS5enMt3366LGh-7",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Salesforce",
+        "Amazon",
+        "Meta",
+        "GoDaddy",
+        "Pinterest",
+        "Yandex"
+      ]
+    },
+    {
+      "id": "QUESTION_2734_ID",
+      "slug": "reverse-words-in-string",
+      "title": "Reverse Words in String",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/reverse-words-in-a-string/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/RitppzIdMCo?si=bLqHmxS1_C_HlODW",
+      "articleLink": "https://dsa.apnacollege.in/reverse-words-in-string",
+      "avgTime": "20-30 min",
+      "companies": [
+        "Amazon",
+        "Zoho",
+        "Google",
+        "TCS",
+        "Adobe",
+        "Infosys",
+        "Nvidia",
+        "Accenture"
+      ]
+    },
+    {
+      "id": "QUESTION_8621_ID",
+      "slug": "remove-all-occurrences",
+      "title": "Remove All Occurrences",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/remove-all-occurrences-of-a-substring/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/dSRFgEs3a6A?si=OP8Zzi_5VDRzKwju",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Google",
+        "Microsoft",
+        "IBM"
+      ]
+    },
+    {
+      "id": "QUESTION_1140_ID",
+      "slug": "permutation-in-string",
+      "title": "Permutation in String",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/permutation-in-string/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/VXewy91P0S4?si=LpzKLUD9PZf_9Nra",
+      "articleLink": "https://dsa.apnacollege.in/permutation-in-string",
+      "avgTime": "20-30 min",
+      "companies": [
+        "Adobe",
+        "Goldman Sachs",
+        "Uber"
+      ]
+    }
+  ],
+  "Day 7 : Strings (Part 2)": [
+    {
+      "id": "QUESTION_7763_ID",
+      "slug": "group-anagrams",
+      "title": "Group Anagrams",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/group-anagrams/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "TCS",
+        "salesforce",
+        "Oracle",
+        "Amazon",
+        "Nvidia",
+        "Meta",
+        "PayPal",
+        "Adobe",
+        "Google"
+      ]
+    },
+    {
+      "id": "QUESTION_7639_ID",
+      "slug": "minimum-window-substring",
+      "title": "Minimum Window Substring",
+      "difficulty": "Hard",
+      "problemLink": "https://leetcode.com/problems/minimum-window-substring/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "Atlassian",
+        "Amazon",
+        "Flipkart",
+        "Microsoft",
+        "MakeMyTrip",
+        "Google",
+        "Airbnb"
+      ]
+    },
+    {
+      "id": "QUESTION_5762_ID",
+      "slug": "longest-common-prefix",
+      "title": "Longest Common Prefix",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/longest-common-prefix/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Microsoft",
+        "Apple",
+        "Deloitte",
+        "Infosys",
+        "Amdocs",
+        "Google",
+        "Meta",
+        "TCS",
+        "Amazon"
+      ]
+    },
+    {
+      "id": "QUESTION_9145_ID",
+      "slug": "kmp-algorithm",
+      "title": "KMP Algorithm",
+      "difficulty": "Hard",
+      "problemLink": "https://leetcode.com/problems/longest-happy-prefix/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "Amazon",
+        "Google"
+      ]
+    },
+    {
+      "id": "QUESTION_8608_ID",
+      "slug": "robin-karp-algorithm",
+      "title": "Robin-Karp Algorithm",
+      "difficulty": "Hard",
+      "problemLink": null,
+      "platform": null,
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "Microsoft"
+      ]
+    },
+    {
+      "id": "QUESTION_1740467040955_ID",
+      "slug": "reverse-words-in-string-2",
+      "title": "Reverse Words in String",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/reverse-words-in-a-string/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/embed/RitppzIdMCo",
+      "articleLink": null,
+      "avgTime": "20-30",
+      "companies": [
+        "Google",
+        "Infosys",
+        "Accenture",
+        "TCS",
+        "Meta",
+        "Amazon"
+      ]
+    }
+  ],
+  "Day 8 : Binary Search": [
+    {
+      "id": "QUESTION_1531_ID",
+      "slug": "aggressive-cows",
+      "title": "Aggressive Cows",
+      "difficulty": "Medium",
+      "problemLink": "https://www.spoj.com/problems/AGGRCOW/",
+      "platform": "SPOJ",
+      "solutionLink": "https://youtu.be/7wOzDqsfXy0?si=c6eVx-Wc-1GIrj0y",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Adobe"
+      ]
+    },
+    {
+      "id": "QUESTION_7033_ID",
+      "slug": "peak-index-in-mountain-array",
+      "title": "Peak Index in Mountain Array",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/peak-index-in-a-mountain-array/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/RjxD6UXGlhc?si=cw3-q4z5Z005_R5G",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Amazon",
+        "Meta",
+        "Microsoft",
+        "Adobe",
+        "DE Shaw",
+        "Accenture",
+        "TCS",
+        "Google"
+      ]
+    },
+    {
+      "id": "QUESTION_8531_ID",
+      "slug": "search-in-rotated-sorted",
+      "title": "Search in Rotated Sorted Array ",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/search-in-rotated-sorted-array/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/6WNZQBHWQJs?si=MihpDB7KJ2aCOO9u",
+      "articleLink": "https://dsa.apnacollege.in/search-in-rotated-sorted",
+      "avgTime": "20-30 min",
+      "companies": [
+        "Google",
+        "Goldman Sachs",
+        "Paytm",
+        "Visa",
+        "MakeMyTrip",
+        "Intuit",
+        "Hike",
+        "Flipkart",
+        "DE Shaw",
+        "Amazon",
+        "Adobe",
+        "Microsoft"
+      ]
+    },
+    {
+      "id": "QUESTION_9234_ID",
+      "slug": "single-element-in-sorted-array",
+      "title": "Single Element in Sorted Array",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/single-element-in-a-sorted-array/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/qsbCBduIs40?si=RDuU5EnemxN6j6mW",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Microsoft",
+        "Google",
+        "Meta",
+        "Apple",
+        "Infosys",
+        "Flipkart",
+        "TCS",
+        "blinkit"
+      ]
+    },
+    {
+      "id": "QUESTION_6294_ID",
+      "slug": "allocate-minimum-pages",
+      "title": "Allocate Minimum Pages",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/minimized-maximum-of-products-distributed-to-any-store/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/JRAByolWqhw?t=32",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Amazon",
+        "Salesforce",
+        "Google"
+      ]
+    },
+    {
+      "id": "QUESTION_8427_ID",
+      "slug": "painters-partition",
+      "title": "Painter’s Partition",
+      "difficulty": "Medium",
+      "problemLink": "https://www.hackerearth.com/problem/algorithm/painters-partition/",
+      "platform": "HE",
+      "solutionLink": "https://youtu.be/srsFN5OHBgw?si=k7hAiRe8HnPi4NHF",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Amazon",
+        "Google",
+        "Microsoft",
+        "Oracle"
+      ]
+    },
+    {
+      "id": "QUESTION_7965_ID",
+      "slug": "median-of-2-sorted-arrays",
+      "title": "Median of 2 Sorted Arrays",
+      "difficulty": "Hard",
+      "problemLink": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "Salesforce",
+        "Oracle",
+        "Google",
+        "Adobe",
+        "Microsoft",
+        "Amazon",
+        "DE Shaw",
+        "Flipkart",
+        "Meta"
+      ]
+    }
+  ],
+  "Day 9 : Recursion & Backtracking": [
+    {
+      "id": "QUESTION_8263_ID",
+      "slug": "n-queens",
+      "title": "N Queens",
+      "difficulty": "Hard",
+      "problemLink": "https://leetcode.com/problems/n-queens/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/BdSJnIdR-4s?si=w5K9IKkKeecaXaq7",
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "Salesforce",
+        "Meta",
+        "TCS",
+        "Apple",
+        "citadel",
+        "Oracle",
+        "Google",
+        "Amazon",
+        "Microsoft"
+      ]
+    },
+    {
+      "id": "QUESTION_1415_ID",
+      "slug": "palindrome-partitioning",
+      "title": "Palindrome Partitioning",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/palindrome-partitioning/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/aZ0B1eWkSVU?si=4DLqSJjkT9iT0JMS",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Infosys",
+        "Microsoft",
+        "Amazon",
+        "Meta",
+        "Adobe"
+      ]
+    },
+    {
+      "id": "QUESTION_7528_ID",
+      "slug": "combination-sum-i",
+      "title": "Combination Sum I",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/combination-sum/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/jkgZw2WEaqA?si=3YpIrvX_36R4MOa2",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Oracle",
+        "Adobe",
+        "DE Shaw",
+        "Salesforce",
+        "Amazon",
+        "Microsoft"
+      ]
+    },
+    {
+      "id": "QUESTION_8038_ID",
+      "slug": "combination-sum-ii",
+      "title": "Combination Sum II",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/combination-sum-ii/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Microsoft",
+        "Amazon",
+        "Adobe",
+        "Oracle",
+        "Goldman Sachs"
+      ]
+    },
+    {
+      "id": "QUESTION_7502_ID",
+      "slug": "sudoku-solver",
+      "title": "Sudoku Solver",
+      "difficulty": "Hard",
+      "problemLink": "https://leetcode.com/problems/sudoku-solver/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/70cP3qtJp-s?si=Mi8inCRxN2n-VlmR",
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "Meta",
+        "Google",
+        "Amazon",
+        "citadel",
+        "Microsoft",
+        "Oracle",
+        "Intuit",
+        "Goldman Sachs"
+      ]
+    }
+  ],
+  "Day 10 : Recursion & Backtracking": [
+    {
+      "id": "QUESTION_2971_ID",
+      "slug": "merge-sort",
+      "title": "Merge Sort",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/sort-an-array/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=cQDtOBTy7_Y&t=12s",
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Apple",
+        "Adobe",
+        "TCS",
+        "Oracle",
+        "Amazon",
+        "Meta",
+        "Infosys"
+      ]
+    },
+    {
+      "id": "QUESTION_8634_ID",
+      "slug": "knights-tour",
+      "title": "Knights Tour",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/check-knight-tour-configuration/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/Sp1jzttFVdE",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Microsoft",
+        "Amazon",
+        "Google",
+        "Meta"
+      ]
+    },
+    {
+      "id": "QUESTION_2764_ID",
+      "slug": "subsets-ii",
+      "title": "Subsets II",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/subsets-ii/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=pNzljlzDCiI&t=2s",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "TCS",
+        "Apple",
+        "Google",
+        "Flipkart",
+        "Microsoft",
+        "Adobe",
+        "Meta",
+        "Uber",
+        "Swiggy",
+        "Amazon"
+      ]
+    },
+    {
+      "id": "QUESTION_5716_ID",
+      "slug": "rat-in-a-maze",
+      "title": "Rat in a Maze",
+      "difficulty": "Medium",
+      "problemLink": "https://www.geeksforgeeks.org/problems/rat-in-a-maze-problem/1",
+      "platform": "GFG",
+      "solutionLink": "https://youtu.be/D8Yze9CDDAw?si=4HiqdNuf2gYtcMMH",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Amazon",
+        "Microsoft"
+      ]
+    },
+    {
+      "id": "QUESTION_8297_ID",
+      "slug": "count-inversions-2",
+      "title": "Count Inversions 2",
+      "difficulty": "Hard",
+      "problemLink": "https://leetcode.com/problems/count-the-number-of-inversions/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=ynnWDBTdVi0&t=69s",
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "Amazon",
+        "Salesforce",
+        "Google"
+      ]
+    }
+  ],
+  "Day 11 : Linked List (Part 1)": [
+    {
+      "id": "QUESTION_6546_ID",
+      "slug": "middle-of-a-linked-list",
+      "title": "Middle of a Linked List",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/middle-of-the-linked-list/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=nzaHG0dme4g",
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Intuit",
+        "Qualcomm",
+        "Goldman Sachs",
+        "Google",
+        "Amazon",
+        "Meta"
+      ]
+    },
+    {
+      "id": "QUESTION_8591_ID",
+      "slug": "reverse-linked-list-i",
+      "title": "Reverse Linked List ",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/reverse-linked-list/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=R-CKBYnOv1U",
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Amazon",
+        "PayPal",
+        "Qualcomm",
+        "JP morgan",
+        "TCS",
+        "Apple",
+        "Meta",
+        "Adobe",
+        "Oracle",
+        "Microsoft",
+        "Google"
+      ]
+    },
+    {
+      "id": "QUESTION_9975_ID",
+      "slug": "remove-cycle-in-a-ll",
+      "title": "Remove Cycle in a LL",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/linked-list-cycle-ii/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=-1E8ZMS0gSs",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Google",
+        "Microsoft",
+        "Paytm",
+        "Oracle",
+        "Amazon"
+      ]
+    },
+    {
+      "id": "QUESTION_3185_ID",
+      "slug": "detect-cycle-in-a-ll",
+      "title": "Detect Cycle in a LL",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/linked-list-cycle/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=-1E8ZMS0gSs",
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Samsung",
+        "Cisco",
+        "Wipro",
+        "Meta",
+        "Goldman Sachs",
+        "Google",
+        "Amazon"
+      ]
+    },
+    {
+      "id": "QUESTION_7648_ID",
+      "slug": "merge-2-sorted-ll",
+      "title": "Merge 2 Sorted LL",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/merge-two-sorted-lists/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=f8RPIb-0DDE",
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Accolite",
+        "Amazon",
+        "Zoho",
+        "Synopsys",
+        "Flipkart",
+        "Samsung",
+        "Oracle",
+        "OATS",
+        "Microsoft",
+        "MakeMyTrip",
+        "FactSet",
+        "Brocade"
+      ]
+    },
+    {
+      "id": "QUESTION_8065_ID",
+      "slug": "flatten-a-linked-list",
+      "title": "Flatten a Linked List",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/flatten-a-multilevel-doubly-linked-list/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=I8b0rff5F9M",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Apple",
+        "Amazon",
+        "Meta"
+      ]
+    }
+  ],
+  "Day 12 : Linked List (Part 2)": [
+    {
+      "id": "QUESTION_1801_ID",
+      "slug": "is-ll-a-palindrome-or-not",
+      "title": "Is LL a Palindrome or Not",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/palindrome-linked-list/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Amazon",
+        "Microsoft",
+        "Qualcomm",
+        "Oracle",
+        "Adobe",
+        "Uber",
+        "Google"
+      ]
+    },
+    {
+      "id": "QUESTION_3479_ID",
+      "slug": "clone-list-with-random-pointers",
+      "title": "Clone List with Random Pointers",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/copy-list-with-random-pointer/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=8ze7Zopdsaw",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Google",
+        "Nvidia",
+        "intel",
+        "Oracle",
+        "Uber",
+        "Flipkart",
+        "Microsoft",
+        "Amazon"
+      ]
+    },
+    {
+      "id": "QUESTION_6228_ID",
+      "slug": "reverse-linked-list-ii",
+      "title": "Reverse Linked List II",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/reverse-linked-list-ii/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Meta",
+        "Google",
+        "Amazon",
+        "Microsoft",
+        "Adobe",
+        "Uber"
+      ]
+    },
+    {
+      "id": "QUESTION_7537_ID",
+      "slug": "add-2-numbers",
+      "title": "Add 2 Numbers",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/add-two-numbers/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "TCS",
+        "Google",
+        "Amazon",
+        "Microsoft",
+        "Oracle",
+        "Accenture",
+        "Tejas network",
+        "Josh technology"
+      ]
+    },
+    {
+      "id": "QUESTION_1450_ID",
+      "slug": "reverse-nodes-in-k-groups",
+      "title": "Reverse Nodes in K Groups",
+      "difficulty": "Hard",
+      "problemLink": "https://leetcode.com/problems/reverse-nodes-in-k-group/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=-swgIiMIlJo",
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "Uber",
+        "Apple",
+        "Amazon",
+        "Google",
+        "Microsoft",
+        "Salesforce",
+        "Infosys"
+      ]
+    },
+    {
+      "id": "QUESTION_9422_ID",
+      "slug": "rotate-a-linked-list",
+      "title": "Rotate a Linked List",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/rotate-list/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Google",
+        "Microsoft",
+        "Amazon",
+        "Oracle",
+        "Adobe",
+        "Siemens",
+        "Morgan Stanley",
+        "Nvidia",
+        "Infosys",
+        "Meta"
+      ]
+    }
+  ],
+  "Day 13 : Stacks & Queues (Part 1)": [
+    {
+      "id": "QUESTION_4213_ID",
+      "slug": "implement-queue-using-stack",
+      "title": "Implement Queue using Stack",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/implement-queue-using-stacks/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=sFvP5Ois0CE",
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Qualcomm",
+        "Amazon",
+        "Google",
+        "Microsoft",
+        "Adobe",
+        "Uber",
+        "Oracle",
+        "Infosys",
+        "Meta"
+      ]
+    },
+    {
+      "id": "QUESTION_8208_ID",
+      "slug": "valid-parenthesis",
+      "title": "Valid Parentheses",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/valid-parentheses/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=NlHupEeDXzY",
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Google",
+        "JP morgan",
+        "Meta",
+        "IBM",
+        "Visa",
+        "Intuit",
+        "Linkedin",
+        "Amazon",
+        "TCS"
+      ]
+    },
+    {
+      "id": "QUESTION_3763_ID",
+      "slug": "next-greater-element",
+      "title": "Next Greater Element I",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/next-greater-element-i/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=NKbExYwvjb0",
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Google",
+        "Microsoft",
+        "Swiggy",
+        "Amazon",
+        "Morgan Stanley",
+        "Oracle",
+        "Apple",
+        "Meta"
+      ]
+    },
+    {
+      "id": "QUESTION_6097_ID",
+      "slug": "implement-stack-using-queue",
+      "title": "Implement Stack using Queue",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/implement-stack-using-queues/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=sFvP5Ois0CE",
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Google",
+        "Optum",
+        "Amazon",
+        "Oracle",
+        "Microsoft",
+        "Adobe",
+        "Meta"
+      ]
+    },
+    {
+      "id": "QUESTION_7936_ID",
+      "slug": "1st-non-repeating-in-stream",
+      "title": "1st Non Repeating in Stream",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/first-unique-character-in-a-string/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Meta",
+        "Goldman Sachs",
+        "Amazon",
+        "Google",
+        "Microsoft",
+        "Adobe",
+        "TCS"
+      ]
+    },
+    {
+      "id": "QUESTION_6584_ID",
+      "slug": "reverse-1st-k-elements-of-queue-2",
+      "title": "Reverse 1st K Elements of Queue",
+      "difficulty": "Easy",
+      "problemLink": "https://www.geeksforgeeks.org/problems/reverse-first-k-elements-of-queue/1",
+      "platform": "GFG",
+      "solutionLink": null,
+      "articleLink": "https://dsa.apnacollege.in/reverse-1st-k-elements-of-queue",
+      "avgTime": "10-20 min",
+      "companies": [
+        "Amdocs",
+        "Microsoft",
+        "Amazon"
+      ]
+    }
+  ],
+  "Day 14 : Stacks & Queues (Part 2)": [
+    {
+      "id": "QUESTION_6263_ID",
+      "slug": "next-smaller-element",
+      "title": "Next Greater Element II",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/next-greater-element-ii/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/If--3pm9K3U?t=28",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Amazon",
+        "Uber"
+      ]
+    },
+    {
+      "id": "QUESTION_3650_ID",
+      "slug": "celebrity-problem",
+      "title": "Celebrity Problem",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/find-the-celebrity/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=OZPmEA_8FM8",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Apple",
+        "Phone Pe",
+        "Linkedin",
+        "Salesforce",
+        "Uber",
+        "Amazon",
+        "Microsoft",
+        "Google",
+        "Visa"
+      ]
+    },
+    {
+      "id": "QUESTION_3422_ID",
+      "slug": "lru-cache",
+      "title": "LRU Cache",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/lru-cache/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=GsY6y0iPaHw",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Apple",
+        "PayPal",
+        "Microsoft",
+        "Uber",
+        "Meta",
+        "Samsung",
+        "Intuit",
+        "Oracle",
+        "Visa",
+        "Adobe",
+        "Miro",
+        "Ebay",
+        "Goldman Sachs",
+        "Amazon"
+      ]
+    },
+    {
+      "id": "QUESTION_5241_ID",
+      "slug": "time-needed-to-buy-tickets",
+      "title": "Time needed to Buy Tickets",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/time-needed-to-buy-tickets/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Microsoft",
+        "Google",
+        "Uber",
+        "Amazon",
+        "Meta"
+      ]
+    },
+    {
+      "id": "QUESTION_1066_ID",
+      "slug": "get-min-element-from-stack",
+      "title": "Get Min Element from Stack",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/min-stack/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=wHDm-N2m2XY",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Amazon",
+        "Intuit",
+        "PayPal",
+        "Adobe",
+        "Salesforce",
+        "Google",
+        "Meta",
+        "nike"
+      ]
+    }
+  ],
+  "Day 15 : Stacks & Queues (Part 3)": [
+    {
+      "id": "QUESTION_4838_ID",
+      "slug": "stock-span",
+      "title": "Stock Span",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/online-stock-span/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/01vBuZyMfqk?t=20",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Microsoft",
+        "Adobe",
+        "Google",
+        "Apple",
+        "Meta",
+        "Amazon"
+      ]
+    },
+    {
+      "id": "QUESTION_1266_ID",
+      "slug": "rotten-oranges",
+      "title": "Rotten Oranges",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/rotting-oranges/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/RmXo5SWkhCs?t=20",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Flipkart",
+        "Intuit",
+        "Samsung",
+        "Amazon",
+        "Google",
+        "Microsoft",
+        "Oracle",
+        "Meta",
+        "Phone Pe"
+      ]
+    },
+    {
+      "id": "QUESTION_5397_ID",
+      "slug": "sort-a-stack",
+      "title": "Sort a Stack",
+      "difficulty": "Medium",
+      "problemLink": "https://www.geeksforgeeks.org/problems/sort-a-stack/1",
+      "platform": "GFG",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Amazon",
+        "Intuit",
+        "Microsoft",
+        "Goldman Sachs",
+        "IBM"
+      ]
+    },
+    {
+      "id": "QUESTION_2939_ID",
+      "slug": "circular-tour-gas-station",
+      "title": "Circular Tour / Gas Station",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/gas-station/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=SmTow5Ht4iU",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Meta",
+        "Cisco",
+        "Microsoft",
+        "Amazon",
+        "Google",
+        "Oracle",
+        "Adobe",
+        "Salesforce",
+        "Bank of Newyork",
+        "Infosys"
+      ]
+    },
+    {
+      "id": "QUESTION_7249_ID",
+      "slug": "max-area-in-histogram",
+      "title": "Max Area in Histogram",
+      "difficulty": "Hard",
+      "problemLink": "https://leetcode.com/problems/largest-rectangle-in-histogram/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=ysy1o-QEj3k&t=4s",
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "DE Shaw",
+        "Meta",
+        "TCS",
+        "Google",
+        "Amazon",
+        "Microsoft",
+        "Uber",
+        "Adobe"
+      ]
+    }
+  ],
+  "Day 16 : Binary Trees (Part 1)": [
+    {
+      "id": "QUESTION_1044_ID",
+      "slug": "preorder-traversal",
+      "title": "Preorder Traversal",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/binary-tree-preorder-traversal/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/eKJrXBCRuNQ?t=2285",
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Meta",
+        "Adobe",
+        "Google",
+        "Microsoft",
+        "Amazon",
+        "Salesforce"
+      ]
+    },
+    {
+      "id": "QUESTION_1218_ID",
+      "slug": "level-order-traversal",
+      "title": "Level Order Traversal",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/binary-tree-level-order-traversal/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/eKJrXBCRuNQ?t=3345",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Adobe",
+        "Meta",
+        "Uber",
+        "Oracle",
+        "Google",
+        "Amazon",
+        "Intuit",
+        "Apple"
+      ]
+    },
+    {
+      "id": "QUESTION_3926_ID",
+      "slug": "inorder-traversal",
+      "title": "Inorder Traversal",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/binary-tree-inorder-traversal/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/eKJrXBCRuNQ?t=2831",
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Microsoft",
+        "Adobe",
+        "Uber",
+        "Amazon",
+        "Google",
+        "Meta"
+      ]
+    },
+    {
+      "id": "QUESTION_1555_ID",
+      "slug": "minimum-distance-between-nodes",
+      "title": "Minimum Distance between Nodes",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/minimum-distance-between-bst-nodes/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=WZmjRXF_Zi4",
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Google",
+        "Microsoft"
+      ]
+    },
+    {
+      "id": "QUESTION_4122_ID",
+      "slug": "symmetric-tree",
+      "title": "Symmetric Tree",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/symmetric-tree/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Linkedin",
+        "Microsoft",
+        "Amazon",
+        "Adobe",
+        "Google"
+      ]
+    },
+    {
+      "id": "QUESTION_4244_ID",
+      "slug": "postorder-traversal-2",
+      "title": "Postorder Traversal",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/binary-tree-postorder-traversal/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/eKJrXBCRuNQ?t=3157",
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Apple",
+        "Meta",
+        "Amazon",
+        "Google",
+        "Adobe"
+      ]
+    }
+  ],
+  "Day 17 : Binary Trees (Part 2)": [
+    {
+      "id": "QUESTION_2424_ID",
+      "slug": "subtree-of-another-tree",
+      "title": "Subtree of Another Tree",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/subtree-of-another-tree/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/tumW7jsjv68?t=611",
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Ebay",
+        "Microsoft",
+        "Amazon",
+        "Google",
+        "Uber",
+        "Morgan Stanley"
+      ]
+    },
+    {
+      "id": "QUESTION_8459_ID",
+      "slug": "is-tree-height-balanced",
+      "title": "Is Tree Height Balanced",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/balanced-binary-tree/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=7tzHzN_Ehus",
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Amazon",
+        "Google",
+        "Microsoft",
+        "Adobe",
+        "Uber"
+      ]
+    },
+    {
+      "id": "QUESTION_5797_ID",
+      "slug": "morris-inorder-traversal",
+      "title": "Morris Inorder Traversal",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/binary-tree-inorder-traversal/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/PUfADhkq1LI?t=9",
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Google",
+        "Apple",
+        "Microsoft",
+        "Adobe",
+        "Amazon",
+        "Uber"
+      ]
+    },
+    {
+      "id": "QUESTION_1638_ID",
+      "slug": "diameter-of-a-tree",
+      "title": "Diameter of a Tree",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/diameter-of-binary-tree/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=aPyDPImR5UM",
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Oracle",
+        "Amazon",
+        "Meta",
+        "Adobe",
+        "Visa",
+        "Google",
+        "TCS"
+      ]
+    },
+    {
+      "id": "QUESTION_6037_ID",
+      "slug": "are-2-trees-identical-or-not",
+      "title": "Are 2 Trees Identical or Not",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/same-tree/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/tumW7jsjv68?t=20",
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Apple",
+        "TCS",
+        "Meta",
+        "Uber",
+        "Linkedin",
+        "Flipkart",
+        "Adobe",
+        "Google",
+        "Amazon"
+      ]
+    },
+    {
+      "id": "QUESTION_5574_ID",
+      "slug": "check-if-bt-mirror-of-itself-or-not",
+      "title": "Check if BT Mirror of itself or not",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/symmetric-tree/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Linkedin",
+        "Amazon",
+        "Google",
+        "Microsoft",
+        "Apple",
+        "Meta",
+        "Adobe"
+      ]
+    }
+  ],
+  "Day 18 : Binary Trees (Part 3)": [
+    {
+      "id": "QUESTION_6695_ID",
+      "slug": "transform-to-sum-tree",
+      "title": "Transform to Sum Tree",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/binary-search-tree-to-greater-sum-tree/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=TY6kEejJEM0",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Microsoft",
+        "Amazon",
+        "SAP Labs",
+        "Ebay"
+      ]
+    },
+    {
+      "id": "QUESTION_6275_ID",
+      "slug": "bottom-view-of-a-tree",
+      "title": "Bottom View of a Tree",
+      "difficulty": "Medium",
+      "problemLink": "https://www.geeksforgeeks.org/problems/bottom-view-of-binary-tree/1",
+      "platform": "GFG",
+      "solutionLink": "https://www.youtube.com/watch?v=FGr-syrhvOA",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Amazon",
+        "Adobe",
+        "Google",
+        "Josh technology"
+      ]
+    },
+    {
+      "id": "QUESTION_8822_ID",
+      "slug": "top-view-of-a-tree",
+      "title": "Top View of a Tree",
+      "difficulty": "Medium",
+      "problemLink": "https://www.geeksforgeeks.org/problems/top-view-of-binary-tree/1",
+      "platform": "GFG",
+      "solutionLink": "https://www.youtube.com/watch?v=FGr-syrhvOA",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Flipkart",
+        "Oracle",
+        "Uber",
+        "Google",
+        "Amazon",
+        "Accolite",
+        "JP morgan"
+      ]
+    },
+    {
+      "id": "QUESTION_4014_ID",
+      "slug": "lowest-common-ancestor-lca",
+      "title": "Lowest Common Ancestor (LCA)",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=oX5D0uKOMck",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Salesforce",
+        "Flipkart",
+        "Morgan Stanley",
+        "Adobe",
+        "Oracle",
+        "Linkedin",
+        "Intuit",
+        "Google",
+        "Amazon"
+      ]
+    },
+    {
+      "id": "QUESTION_3508_ID",
+      "slug": "kth-level-of-tree",
+      "title": "Kth Level of Tree",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/maximum-level-sum-of-a-binary-tree/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=ze4JO_ODl3w",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Meta",
+        "Google",
+        "Microsoft",
+        "Amazon",
+        "Adobe"
+      ]
+    },
+    {
+      "id": "QUESTION_5343_ID",
+      "slug": "construct-bt-from-inorder-preorder",
+      "title": "Construct BT from Inorder & Preorder",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=33b1M980cCA",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Adobe",
+        "Microsoft",
+        "Amazon",
+        "Uber",
+        "VMWare",
+        "Apple"
+      ]
+    }
+  ],
+  "Day 19 : Binary Trees (Part 4)": [
+    {
+      "id": "QUESTION_4792_ID",
+      "slug": "flatten-bt-to-ll",
+      "title": "Flatten BT to LL",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/flatten-binary-tree-to-linked-list/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=dU2Z5HWSGM0",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Myntra",
+        "Google",
+        "Apple",
+        "Amazon",
+        "Microsoft",
+        "Adobe",
+        "Oracle"
+      ]
+    },
+    {
+      "id": "QUESTION_5737_ID",
+      "slug": "max-path-sum",
+      "title": "Max Path Sum",
+      "difficulty": "Hard",
+      "problemLink": "https://leetcode.com/problems/binary-tree-maximum-path-sum/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "Oracle",
+        "Uber",
+        "Amazon",
+        "Google",
+        "Salesforce",
+        "Goldman Sachs",
+        "Flipkart"
+      ]
+    },
+    {
+      "id": "QUESTION_3809_ID",
+      "slug": "max-width-of-bt",
+      "title": "Max Width of BT",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/maximum-width-of-binary-tree/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=rhz-csskg_A",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Microsoft",
+        "Google",
+        "Amazon",
+        "Uber",
+        "Adobe"
+      ]
+    },
+    {
+      "id": "QUESTION_4943_ID",
+      "slug": "construct-bt-from-inorder-postorder",
+      "title": "Construct BT from Inorder and Postorder",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/33b1M980cCA?list=PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt&t=7",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Bloomberg",
+        "Google",
+        "Adobe",
+        "Microsoft",
+        "Amazon"
+      ]
+    },
+    {
+      "id": "QUESTION_6321_ID",
+      "slug": "zig-zag-traversal-of-bt",
+      "title": "Zig Zag Traversal of BT",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Oracle",
+        "Microsoft",
+        "Amazon",
+        "Ebay",
+        "Flipkart",
+        "Adobe",
+        "Google",
+        "Meta"
+      ]
+    },
+    {
+      "id": "QUESTION_7072_ID",
+      "slug": "kth-ancestor",
+      "title": "Kth Ancestor",
+      "difficulty": "Hard",
+      "problemLink": "https://leetcode.com/problems/kth-ancestor-of-a-tree-node/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "Google",
+        "Amazon",
+        "Microsoft"
+      ]
+    }
+  ],
+  "Day 20 : BST (Part 1)": [
+    {
+      "id": "QUESTION_8821_ID",
+      "slug": "validate-bst",
+      "title": "Validate BST",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/validate-binary-search-tree/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=dSBcCynP1nA&t=21s",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "IBM",
+        "Adobe",
+        "citadel",
+        "Uber",
+        "Oracle",
+        "Amazon",
+        "Google",
+        "Salesforce"
+      ]
+    },
+    {
+      "id": "QUESTION_8793_ID",
+      "slug": "lca-in-bst",
+      "title": "LCA in BST",
+      "difficulty": "Hard",
+      "problemLink": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=ORxkZ12FrU4",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Bloomberg",
+        "Microsoft",
+        "Apple",
+        "Meta",
+        "Samsung",
+        "Oracle",
+        "Linkedin",
+        "Amazon"
+      ]
+    },
+    {
+      "id": "QUESTION_2054_ID",
+      "slug": "kth-largest-in-bst",
+      "title": "Kth largest in BST",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/kth-largest-element-in-a-stream/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Meta",
+        "Atlassian",
+        "Salesforce",
+        "Amazon",
+        "Google",
+        "Adobe"
+      ]
+    },
+    {
+      "id": "QUESTION_8692_ID",
+      "slug": "sorted-array-to-balanced-bst",
+      "title": "Sorted Array to Balanced BST",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=0s6sCjs_4g0",
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Amazon",
+        "Adobe",
+        "Airbnb",
+        "Samsung",
+        "Google"
+      ]
+    },
+    {
+      "id": "QUESTION_2236_ID",
+      "slug": "kth-smallest-in-bst",
+      "title": "Kth Smallest in BST",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=Kq4BbvIhj44",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Google",
+        "Amazon",
+        "Accolite",
+        "Uber",
+        "Microsoft"
+      ]
+    }
+  ],
+  "Day 21 : BST (Part 2)": [
+    {
+      "id": "QUESTION_4693_ID",
+      "slug": "recover-bst",
+      "title": "Recover BST",
+      "difficulty": "Hard",
+      "problemLink": "https://leetcode.com/problems/recover-binary-search-tree/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=0KGzfij_SCk",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Oracle",
+        "Google",
+        "Amazon",
+        "Microsoft",
+        "Adobe"
+      ]
+    },
+    {
+      "id": "QUESTION_8303_ID",
+      "slug": "flatten-bst-to-sorted-list",
+      "title": "Flatten BST to Sorted list",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/convert-binary-search-tree-to-sorted-doubly-linked-list/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/dU2Z5HWSGM0?si=wyQANxRxIlsJsDoC",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Amazon",
+        "Microsoft",
+        "Meta",
+        "Nvidia"
+      ]
+    },
+    {
+      "id": "QUESTION_1619_ID",
+      "slug": "bst-iterator",
+      "title": "BST Iterator",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/binary-search-tree-iterator/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=dS1bKglre3A",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Amazon",
+        "Adobe",
+        "Linkedin",
+        "Microsoft"
+      ]
+    },
+    {
+      "id": "QUESTION_7154_ID",
+      "slug": "populate-next-right-pointers",
+      "title": "Populate Next Right Pointers",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/populating-next-right-pointers-in-each-node/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=a8VKpW1DsD8",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Amazon",
+        "Flipkart",
+        "Oracle",
+        "Adobe",
+        "Salesforce"
+      ]
+    },
+    {
+      "id": "QUESTION_7227_ID",
+      "slug": "construct-from-preorder",
+      "title": "Construct from Preorder",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/-n5Ur1wE5Jc?si=Bh0ukUvFtj3p1Ku8",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Microsoft",
+        "Adobe",
+        "Google"
+      ]
+    }
+  ],
+  "Day 22 : BST (Part 3)": [
+    {
+      "id": "QUESTION_8368_ID",
+      "slug": "merge-2-bsts",
+      "title": "Merge 2 BSTs",
+      "difficulty": "Hard",
+      "problemLink": "https://leetcode.com/problems/merge-bsts-to-create-single-bst/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=AiKZjCuy2k4",
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "Bloomberg",
+        "Microsoft"
+      ]
+    },
+    {
+      "id": "QUESTION_6517_ID",
+      "slug": "serialize-deserialize-bst",
+      "title": "Serialize & Deserialize BST",
+      "difficulty": "Hard",
+      "problemLink": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "citadel",
+        "Qualcomm",
+        "Intuit",
+        "Uber",
+        "Linkedin",
+        "Amazon",
+        "Meta",
+        "Nvidia",
+        "Google"
+      ]
+    },
+    {
+      "id": "QUESTION_9641_ID",
+      "slug": "inorder-predecessor",
+      "title": "Inorder Predecessor",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/delete-node-in-a-bst/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=IHNkql1tAnk",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Flipkart",
+        "Meta",
+        "Amazon",
+        "Google",
+        "Microsoft",
+        "Oracle",
+        "Adobe"
+      ]
+    },
+    {
+      "id": "QUESTION_7969_ID",
+      "slug": "largest-bst-in-bt",
+      "title": "Largest BST in BT",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/largest-bst-subtree/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=Pr-HFxp7npk",
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "Meta",
+        "Microsoft"
+      ]
+    },
+    {
+      "id": "QUESTION_2793_ID",
+      "slug": "inorder-successor",
+      "title": "Inorder Successor",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/inorder-successor-in-bst/description/",
+      "platform": "LC",
+      "solutionLink": "https://www.youtube.com/watch?v=IHNkql1tAnk",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Meta",
+        "Microsoft"
+      ]
+    }
+  ],
+  "Day 23 : Heaps": [
+    {
+      "id": "QUESTION_7928_ID",
+      "slug": "heap-sort",
+      "title": "Heap Sort",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/sort-an-array/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Adobe",
+        "TCS",
+        "Infosys",
+        "Meta",
+        "Apple",
+        "Oracle",
+        "Google",
+        "Amazon"
+      ]
+    },
+    {
+      "id": "QUESTION_5879_ID",
+      "slug": "merge-k-sorted-arrays",
+      "title": "Merge K Sorted Arrays",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/merge-sorted-array/description/?envType=problem-list-v2&envId=sorting",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "HCL",
+        "Adobe",
+        "Oracle",
+        "IBM",
+        "Amazon",
+        "Google",
+        "Microsoft",
+        "Cisco"
+      ]
+    },
+    {
+      "id": "QUESTION_2678_ID",
+      "slug": "k-most-frequent-elements",
+      "title": "K most Frequent Elements",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/top-k-frequent-elements/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Amazon",
+        "Microsoft",
+        "Google",
+        "Oracle",
+        "Goldman Sachs",
+        "Uber",
+        "Salesforce"
+      ]
+    },
+    {
+      "id": "QUESTION_7654_ID",
+      "slug": "median-from-stream",
+      "title": "Median from Stream",
+      "difficulty": "Hard",
+      "problemLink": "https://leetcode.com/problems/find-median-from-data-stream/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "PayPal",
+        "Microsoft",
+        "Amazon",
+        "Google",
+        "Goldman Sachs",
+        "Oracle",
+        "Apple",
+        "Pinterest",
+        "Meta"
+      ]
+    },
+    {
+      "id": "QUESTION_8731_ID",
+      "slug": "smallest-range-in-k-sorted-list",
+      "title": "Smallest Range in K Sorted List",
+      "difficulty": "Hard",
+      "problemLink": "https://leetcode.com/problems/smallest-range-covering-elements-from-k-lists/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "Amazon",
+        "Meta",
+        "Phone Pe",
+        "Microsoft",
+        "Adobe",
+        "DE Shaw",
+        "Flipkart"
+      ]
+    },
+    {
+      "id": "QUESTION_1717_ID",
+      "slug": "kth-smallest-element",
+      "title": "Kth Smallest Element",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/description/?envType=problem-list-v2&envId=sorting",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Meta",
+        "Salesforce",
+        "Phone Pe",
+        "Amazon",
+        "Apple"
+      ]
+    }
+  ],
+  "Day 24 : Tries": [
+    {
+      "id": "QUESTION_9595_ID",
+      "slug": "word-break-problem",
+      "title": "Word Break Problem",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/word-break/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Oracle",
+        "Salesforce",
+        "Flipkart",
+        "Intuit",
+        "Uber",
+        "netflix",
+        "Amazon",
+        "Google",
+        "Walmart"
+      ]
+    },
+    {
+      "id": "QUESTION_2245_ID",
+      "slug": "implement-a-trie",
+      "title": "Implement a Trie",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/implement-trie-prefix-tree/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Nvidia",
+        "Meta",
+        "Amazon",
+        "Google",
+        "Uber",
+        "Microsoft",
+        "Samsung"
+      ]
+    },
+    {
+      "id": "QUESTION_5569_ID",
+      "slug": "longest-string-with-all-prefix",
+      "title": "Longest String with All Prefix",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/longest-word-with-all-prefixes/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "id": "QUESTION_1247_ID",
+      "slug": "implement-a-phone-directory",
+      "title": "Implement a Phone Directory",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/design-phone-directory/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "id": "QUESTION_2530_ID",
+      "slug": "longest-common-prefix-2",
+      "title": "Longest Common Prefix",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/longest-common-prefix/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Oracle",
+        "Accenture",
+        "TCS",
+        "Infosys",
+        "Amazon",
+        "Google",
+        "Visa",
+        "Deloitte"
+      ]
+    }
+  ],
+  "Day 25 : Graphs (Part 1)": [
+    {
+      "id": "QUESTION_1145_ID",
+      "slug": "bfs-breadth-first-search",
+      "title": "BFS : Breadth First Search",
+      "difficulty": "Medium",
+      "problemLink": "https://www.geeksforgeeks.org/problems/bfs-traversal-of-graph/1",
+      "platform": "GFG",
+      "solutionLink": "https://youtu.be/scQITTLgFJo?si=wWP38t1K-etIUYRr",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Microsoft",
+        "Samsung",
+        "Adobe",
+        "Amazon",
+        "Flipkart",
+        "Ola",
+        "SAP Labs"
+      ]
+    },
+    {
+      "id": "QUESTION_5176_ID",
+      "slug": "dfs-depth-first-search",
+      "title": "DFS : Depth First Search",
+      "difficulty": "Medium",
+      "problemLink": "https://www.geeksforgeeks.org/problems/depth-first-traversal-for-a-graph/1",
+      "platform": "GFG",
+      "solutionLink": "https://youtu.be/3czYbhac160?si=x2Z0M_2JhXz2J8zr",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Amazon",
+        "Accolite",
+        "Intuit",
+        "Samsung"
+      ]
+    },
+    {
+      "id": "QUESTION_4644_ID",
+      "slug": "detect-cycle-in-undirected-using-bfs",
+      "title": "Detect Cycle in Undirected using BFS",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/course-schedule/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/MIjOkApZ39g?si=2JoLLAipBhDTi_N5",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Visa",
+        "Flipkart",
+        "Amazon",
+        "Google",
+        "Adobe",
+        "Microsoft",
+        "Oracle"
+      ]
+    },
+    {
+      "id": "QUESTION_2573_ID",
+      "slug": "detect-cycle-in-undirected-using-dfs",
+      "title": "Detect Cycle in Undirected using DFS",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/course-schedule/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/OZClCpPQDR4?si=LHmPSDxyURUIDxsD",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Microsoft",
+        "Oracle",
+        "Visa",
+        "Amazon",
+        "Adobe",
+        "Flipkart",
+        "Google"
+      ]
+    },
+    {
+      "id": "QUESTION_8211_ID",
+      "slug": "detect-cycle-in-directed-using-dfs",
+      "title": "Detect Cycle in Directed using DFS",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/redundant-connection/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/AcppN5XFt24?t=27",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Microsoft",
+        "Google",
+        "Amazon",
+        "InMobi"
+      ]
+    },
+    {
+      "id": "QUESTION_6919_ID",
+      "slug": "detect-cycle-in-directed-using-bfs",
+      "title": "Detect Cycle in Directed using BFS",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/redundant-connection/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/AcppN5XFt24",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Microsoft",
+        "Amazon",
+        "InMobi",
+        "Google"
+      ]
+    }
+  ],
+  "Day 26 : Graphs (Part 2)": [
+    {
+      "id": "QUESTION_6936_ID",
+      "slug": "flood-fill-algorithm",
       "title": "Flood Fill Algorithm",
       "difficulty": "Easy",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/flood-fill/",
-      "gfgLink": null,
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/flood-fill/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/JI_e2RzARbM?si=WGTSPN-KWL0C4a9q",
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Adobe",
+        "Google",
+        "Microsoft",
+        "Uber",
+        "Amazon",
+        "Yahoo",
+        "Apple"
+      ]
     },
     {
-      "id": "graphs-3",
-      "title": "Number of Triangles",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/number-of-triangles-in-directed-and-undirected-graphs/",
-      "otherLink": null
-    },
-    {
-      "id": "graphs-4",
-      "title": "Detect cycle in a graph",
+      "id": "QUESTION_6873_ID",
+      "slug": "topological-sorting-dfs",
+      "title": "Topological Sorting (DFS)",
       "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/detect-cycle-in-a-graph/",
-      "otherLink": null
+      "problemLink": "https://www.geeksforgeeks.org/problems/topological-sort/1",
+      "platform": "GFG",
+      "solutionLink": "https://youtu.be/0WIINUY12Yg",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Microsoft",
+        "Flipkart",
+        "Samsung",
+        "OYO",
+        "Amazon",
+        "Accolite",
+        "Morgan Stanley",
+        "DE Shaw",
+        "Visa",
+        "Moonfrog Labs"
+      ]
     },
     {
-      "id": "graphs-5",
-      "title": "Detect cycle in an undirected graph",
+      "id": "QUESTION_7728_ID",
+      "slug": "topological-sorting-bfs",
+      "title": "Topological Sorting (BFS)",
       "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1",
-      "otherLink": null
+      "problemLink": "https://www.geeksforgeeks.org/problems/topological-sort/1",
+      "platform": "GFG",
+      "solutionLink": "https://youtu.be/BnQpaTZg6Sc",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Flipkart",
+        "Amazon",
+        "Microsoft",
+        "Moonfrog Labs",
+        "Visa",
+        "Samsung",
+        "OYO",
+        "Accolite",
+        "Morgan Stanley",
+        "DE Shaw"
+      ]
     },
     {
-      "id": "graphs-6",
-      "title": "Rat in a Maze Problem",
+      "id": "QUESTION_9323_ID",
+      "slug": "course-schedule-ii",
+      "title": "Course Schedule II",
       "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/rat-in-a-maze-problem/1",
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/course-schedule-ii/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/rZsgWxodGmM?si=OgsOy5YcwN41QYwm",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Google",
+        "Amazon",
+        "Uber",
+        "Salesforce",
+        "Linkedin",
+        "Intuit",
+        "Meta",
+        "Microsoft",
+        "Nvidia"
+      ]
     },
     {
-      "id": "graphs-7",
-      "title": "Steps by Knight",
+      "id": "QUESTION_9476_ID",
+      "slug": "cheapest-flights-within-k-stops",
+      "title": "Cheapest Flights within K Stops",
       "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/steps-by-knight5927/1",
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/cheapest-flights-within-k-stops/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/CLmykzpeCCs?si=VSbiBnnh-v9PNl6v",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Stripe",
+        "Apple",
+        "Airbnb",
+        "Oracle",
+        "DE Shaw",
+        "Amazon"
+      ]
     },
     {
-      "id": "graphs-8",
-      "title": "Clone graph",
-      "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/clone-graph/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "graphs-9",
-      "title": "Number of Operations to Make Network Connected",
-      "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/number-of-operations-to-make-network-connected/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "graphs-10",
-      "title": "Dijkstra’s shortest path algorithm",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/dijkstras-shortest-path-algorithm-greedy-algo-7/",
-      "otherLink": null
-    },
-    {
-      "id": "graphs-11",
-      "title": "Topological Sort",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/topological-sort/1",
-      "otherLink": null
-    },
-    {
-      "id": "graphs-12",
-      "title": "Oliver and the Game",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": false,
-      "lcLink": null,
-      "gfgLink": null,
-      "otherLink": "https://www.hackerearth.com/practice/algorithms/graphs/topological-sort/practice-problems/algorithm/oliver-and-the-game-3/"
-    },
-    {
-      "id": "graphs-13",
-      "title": "Minimum time taken by each job to be completed given by a Directed Acyclic Graph",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/minimum-time-taken-by-each-job-to-be-completed-given-by-a-directed-acyclic-graph/",
-      "otherLink": null
-    },
-    {
-      "id": "graphs-14",
-      "title": "Find whether it is possible to finish all tasks or not from given dependencies",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/find-whether-it-is-possible-to-finish-all-tasks-or-not-from-given-dependencies/",
-      "otherLink": null
-    },
-    {
-      "id": "graphs-15",
-      "title": "Find the number of islands",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/find-the-number-of-islands/1",
-      "otherLink": null
-    },
-    {
-      "id": "graphs-16",
-      "title": "Prim's Algo",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/prims-minimum-spanning-tree-mst-greedy-algo-5/",
-      "otherLink": null
-    },
-    {
-      "id": "graphs-17",
-      "title": "Negative Weighted Cycle",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/negative-weight-cycle3504/1",
-      "otherLink": null
-    },
-    {
-      "id": "graphs-18",
-      "title": "Floyd Warshall",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/implementing-floyd-warshall2042/1",
-      "otherLink": null
-    },
-    {
-      "id": "graphs-19",
-      "title": "Graph Coloring",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/graph-coloring-applications/",
-      "otherLink": null
-    },
-    {
-      "id": "graphs-20",
-      "title": "Snakes and Ladders",
-      "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/snakes-and-ladders/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "graphs-21",
-      "title": "Kosaraju's Theorem",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/strongly-connected-components-kosarajus-algo/1",
-      "otherLink": null
-    },
-    {
-      "id": "graphs-22",
-      "title": "Journey to moon",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": false,
-      "lcLink": null,
-      "gfgLink": null,
-      "otherLink": "https://www.hackerrank.com/challenges/journey-to-the-moon/problem"
-    },
-    {
-      "id": "graphs-23",
-      "title": "Vertex Cover",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/vertex-cover-problem-set-1-introduction-approximate-algorithm-2/",
-      "otherLink": null
-    },
-    {
-      "id": "graphs-24",
-      "title": "M Coloring Problem",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/m-coloring-problem-1587115620/1",
-      "otherLink": null
-    },
-    {
-      "id": "graphs-25",
-      "title": "Cheapest Flights Within K Stops",
-      "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/cheapest-flights-within-k-stops/description/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "graphs-26",
-      "title": "Find if there is a path of more than k length from a source",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/find-if-there-is-a-path-of-more-than-k-length-from-a-source/",
-      "otherLink": null
-    },
-    {
-      "id": "graphs-27",
-      "title": "Bellman Ford",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/detect-negative-cycle-graph-bellman-ford/",
-      "otherLink": null
-    },
-    {
-      "id": "graphs-28",
-      "title": "Bipartitie Graph",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/bipartite-graph/",
-      "otherLink": null
-    },
-    {
-      "id": "graphs-29",
-      "title": "Word-Ladder",
+      "id": "QUESTION_4484_ID",
+      "slug": "dijkstras-algorithm-2",
+      "title": "Dijkstra's Algorithm",
       "difficulty": "Hard",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/word-ladder/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "graphs-30",
-      "title": "Allen Dictionary",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/alien-dictionary/1",
-      "otherLink": null
-    },
-    {
-      "id": "graphs-31",
-      "title": "Kruskals MST",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/kruskals-minimum-spanning-tree-algorithm-greedy-algo-2/",
-      "otherLink": null
-    },
-    {
-      "id": "graphs-32",
-      "title": "Total number spanning trees graph",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/total-number-spanning-trees-graph/",
-      "otherLink": null
-    },
-    {
-      "id": "graphs-33",
-      "title": "Travelling Salesman",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/travelling-salesman-problem-set-1/",
-      "otherLink": null
-    },
-    {
-      "id": "graphs-34",
-      "title": "Find longest path directed acyclic graph",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/find-longest-path-directed-acyclic-graph/",
-      "otherLink": null
-    },
-    {
-      "id": "graphs-35",
-      "title": "Two Clique Problem",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/two-clique-problem-check-graph-can-divided-two-cliques/",
-      "otherLink": null
-    },
-    {
-      "id": "graphs-36",
-      "title": "Minimise the cash flow",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/minimize-cash-flow-among-given-set-friends-borrowed-money/",
-      "otherLink": null
-    },
-    {
-      "id": "graphs-37",
-      "title": "Chinese postman",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/chinese-postman-route-inspection-set-1-introduction/",
-      "otherLink": null
-    },
-    {
-      "id": "graphs-38",
-      "title": "Water Jug",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/water-jug-problem-using-bfs/",
-      "otherLink": null
-    },
-    {
-      "id": "graphs-39",
-      "title": "Water Jug 2",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/water-jug-problem-using-bfs/",
-      "otherLink": null
+      "problemLink": "https://www.geeksforgeeks.org/problems/implementing-dijkstra-set-1-adjacency-matrix/1",
+      "platform": "GFG",
+      "solutionLink": "https://youtu.be/8gYBHjtjWBI?si=nymThY9oC_NcAMPE",
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "Microsoft",
+        "Flipkart"
+      ]
     }
   ],
-  "Tries": [
+  "Day 27 : Graphs (Part 3)": [
     {
-      "id": "tries-0",
-      "title": "Construct a trie from scratch",
+      "id": "QUESTION_6693_ID",
+      "slug": "rotting-oranges",
+      "title": "Rotting Oranges",
       "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/trie-insert-and-search/",
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/rotting-oranges/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/RmXo5SWkhCs?si=PekrhTqJxNbimhVp",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Intuit",
+        "Amazon",
+        "Flipkart",
+        "Salesforce",
+        "Google",
+        "Zoho",
+        "Samsung",
+        "Meta",
+        "citadel",
+        "Facebook",
+        "Phone Pe",
+        "Oracle"
+      ]
     },
     {
-      "id": "tries-1",
-      "title": "Print unique rows in a given boolean matrix",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/unique-rows-in-boolean-matrix/1",
-      "otherLink": null
-    },
-    {
-      "id": "tries-2",
-      "title": "Word Break Problem | (Trie solution)",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/word-break-problem-trie-solution/",
-      "otherLink": null
-    },
-    {
-      "id": "tries-3",
-      "title": "Given a sequence of words, print all anagrams together",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/k-anagrams-1/0",
-      "otherLink": null
-    },
-    {
-      "id": "tries-4",
-      "title": "Find shortest unique prefix for every word in a given list",
+      "id": "QUESTION_6183_ID",
+      "slug": "bellman-ford-algorithm",
+      "title": "Bellman Ford Algorithm",
       "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/find-all-shortest-unique-prefixes-to-represent-each-word-in-a-given-list/",
-      "otherLink": null
+      "problemLink": "https://www.geeksforgeeks.org/problems/distance-from-the-source-bellman-ford-algorithm/0",
+      "platform": "GFG",
+      "solutionLink": "https://youtu.be/3rFHlbJ7qKc?si=nSmurlJ6tWbk0ymU",
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "Sharechat",
+        "Microsoft",
+        "Directi",
+        "Amazon"
+      ]
     },
     {
-      "id": "tries-5",
-      "title": "Implement a Phone Directory",
+      "id": "QUESTION_6142_ID",
+      "slug": "prims-algorithm-mst",
+      "title": "Prim's Algorithm (MST)",
       "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/phone-directory/0",
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/min-cost-to-connect-all-points/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/Sflh1z6cIMk?si=a-giZuHw0ZKhq7pm",
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "DE Shaw",
+        "Adobe",
+        "Microsoft",
+        "Directi",
+        "Google",
+        "Uber",
+        "Apple",
+        "Amazon"
+      ]
+    },
+    {
+      "id": "QUESTION_4582_ID",
+      "slug": "floyd-warshall-algorithm",
+      "title": "Floyd Warshall Algorithm",
+      "difficulty": "Hard",
+      "problemLink": "https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/iZBXd-vjHUA?t=16",
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "Uber",
+        "Google",
+        "Microsoft",
+        "Amazon",
+        "Meta"
+      ]
+    },
+    {
+      "id": "QUESTION_9717_ID",
+      "slug": "kruskals-algorithm-mst",
+      "title": "Kruskal's Algorithm (MST)",
+      "difficulty": "Hard",
+      "problemLink": "https://leetcode.com/problems/min-cost-to-connect-all-points/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/inoM6jwj1CA?si=oI5j5RHPlq_syIOT",
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "Uber",
+        "Amazon",
+        "Adobe",
+        "Microsoft",
+        "DE Shaw",
+        "Directi"
+      ]
+    },
+    {
+      "id": "QUESTION_8801_ID",
+      "slug": "clone-a-graph",
+      "title": "Clone a Graph",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/clone-graph/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Uber",
+        "Adobe",
+        "Amazon",
+        "Google",
+        "Meta"
+      ]
+    },
+    {
+      "id": "QUESTION_1352_ID",
+      "slug": "01-matrix",
+      "title": "01 Matrix",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/01-matrix/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Flipkart",
+        "Doordash",
+        "Adobe",
+        "Linkedin",
+        "Google",
+        "Amazon"
+      ]
     }
   ],
-  "DP": [
+  "Day 28 : Graphs (Part 4)": [
     {
-      "id": "dp-0",
-      "title": "Knapsack with Duplicate Items",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/knapsack-with-duplicate-items4201/1",
-      "otherLink": null
+      "id": "QUESTION_6772_ID",
+      "slug": "number-of-provinces",
+      "title": "Number of Provinces",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/number-of-provinces/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/J1yCPIP-K8s?si=I86S3sfHWkRMrNxb",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Meta",
+        "Sprinklr",
+        "Google",
+        "Amazon"
+      ]
     },
     {
-      "id": "dp-1",
-      "title": "BBT counter",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/bbt-counter4914/1",
-      "otherLink": null
+      "id": "QUESTION_8012_ID",
+      "slug": "number-of-islands",
+      "title": "Number of Islands",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/number-of-islands/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/AME6baBpswY?si=0zFCNvVP0GX8e7U7",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Amazon",
+        "Linkedin",
+        "Oracle",
+        "Salesforce",
+        "Microsoft",
+        "Goldman Sachs",
+        "Meta",
+        "Nvidia",
+        "PayPal",
+        "Apple",
+        "Adobe"
+      ]
     },
     {
-      "id": "dp-2",
-      "title": "Reach a given score",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/reach-a-given-score-1587115621/1",
-      "otherLink": null
+      "id": "QUESTION_1394_ID",
+      "slug": "is-graph-bipartite",
+      "title": "Is Graph Bipartite?",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/is-graph-bipartite/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Meta",
+        "Pinterest",
+        "Flipkart",
+        "Microsoft",
+        "Uber",
+        "Samsung"
+      ]
     },
     {
-      "id": "dp-3",
-      "title": "Maximum difference of zeros and ones in binary string",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/maximum-difference-of-zeros-and-ones-in-binary-string4111/1",
-      "otherLink": null
+      "id": "QUESTION_8629_ID",
+      "slug": "strongly-connected-components-kosarajus",
+      "title": "Strongly Connected Components (Kosaraju's)",
+      "difficulty": "Hard",
+      "problemLink": "https://www.geeksforgeeks.org/problems/strongly-connected-components-kosarajus-algo/1",
+      "platform": "GFG",
+      "solutionLink": "https://youtu.be/lqY8TE0P1S8",
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "Paytm"
+      ]
     },
     {
-      "id": "dp-4",
-      "title": "Climbing Stairs",
-      "difficulty": "Easy",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/climbing-stairs/",
-      "gfgLink": null,
-      "otherLink": null
+      "id": "QUESTION_1950_ID",
+      "slug": "most-stones-removed",
+      "title": "Most Stones Removed",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/most-stones-removed-with-same-row-or-column/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Microsoft",
+        "Amazon",
+        "Google"
+      ]
     },
     {
-      "id": "dp-5",
-      "title": "Permutation Coefficient",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/permutation-coefficient/",
-      "otherLink": null
+      "id": "QUESTION_3141_ID",
+      "slug": "number-of-ways-to-arrive-at-destination",
+      "title": "Number of Ways to Arrive at Destination",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Amazon",
+        "Google"
+      ]
     },
     {
-      "id": "dp-6",
-      "title": "Longest Repeating Subsequence",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/longest-repeating-subsequence2004/1",
-      "otherLink": null
+      "id": "QUESTION_5005_ID",
+      "slug": "alien-dictionary",
+      "title": "Critical Connections in a Network",
+      "difficulty": "Hard",
+      "problemLink": "https://leetcode.com/problems/critical-connections-in-a-network/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/6h1SucBNxgc?list=PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt&t=1426",
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "citadel",
+        "Uber",
+        "Google",
+        "Airbnb"
+      ]
+    }
+  ],
+  "Day 29 : DP (Part 1)": [
+    {
+      "id": "QUESTION_7615_ID",
+      "slug": "0-1-knapsack",
+      "title": "0-1 Knapsack",
+      "difficulty": "Medium",
+      "problemLink": "https://www.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1",
+      "platform": "GFG",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Walmart",
+        "Twitter",
+        "Amazon",
+        "Visa",
+        "GreyOrange",
+        "Flipkart",
+        "Directi",
+        "Snapdeal",
+        "Oracle",
+        "Morgan Stanley",
+        "Mobicip",
+        "Payu",
+        "Microsoft"
+      ]
     },
     {
-      "id": "dp-7",
-      "title": "Pairs with specific difference",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/pairs-with-specific-difference1533/1",
-      "otherLink": null
-    },
-    {
-      "id": "dp-8",
-      "title": "Longest subsequence-1",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/longest-subsequence-such-that-difference-between-adjacents-is-one4724/1",
-      "otherLink": null
-    },
-    {
-      "id": "dp-9",
+      "id": "QUESTION_5409_ID",
+      "slug": "coin-change",
       "title": "Coin Change",
       "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/coin-change/",
-      "gfgLink": null,
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/coin-change/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Microsoft",
+        "Adobe",
+        "Intuit",
+        "Salesforce",
+        "Accenture",
+        "Barclays",
+        "Infosys",
+        "Google",
+        "Amazon",
+        "Apple"
+      ]
     },
     {
-      "id": "dp-10",
-      "title": "LIS",
+      "id": "QUESTION_1552_ID",
+      "slug": "buy-sell-stocks-i",
+      "title": "Buy & Sell Stocks I",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/description/",
+      "platform": "LC",
+      "solutionLink": "https://youtu.be/WBzZCm46mFo?si=0HH8sY1_cmD_h2rz",
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "MakeMyTrip",
+        "Goldman Sachs",
+        "Intuit",
+        "Flipkart",
+        "Media.Net",
+        "Ola",
+        "Oracle",
+        "Amazon",
+        "Pubmatic",
+        "Paytm",
+        "Salesforce",
+        "Swiggy",
+        "Walmart",
+        "Quikr",
+        "DE Shaw",
+        "Directi",
+        "Microsoft",
+        "Google"
+      ]
+    },
+    {
+      "id": "QUESTION_6595_ID",
+      "slug": "target-sum-subset",
+      "title": "Target Sum Subset",
       "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/longest-increasing-subsequence/",
-      "gfgLink": null,
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/target-sum/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Amazon",
+        "Myntra",
+        "Microsoft",
+        "Meta"
+      ]
     },
     {
-      "id": "dp-11",
-      "title": "Longest Common Subsequence",
+      "id": "QUESTION_5290_ID",
+      "slug": "unbounded-knapsack",
+      "title": "Unbounded Knapsack",
       "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/longest-common-subsequence/",
-      "gfgLink": null,
-      "otherLink": null
-    },
+      "problemLink": "https://www.geeksforgeeks.org/problems/knapsack-with-duplicate-items4201/1",
+      "platform": "GFG",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Google",
+        "Amazon"
+      ]
+    }
+  ],
+  "Day 30 : DP (Part 2)": [
     {
-      "id": "dp-12",
-      "title": "Word Break",
-      "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/word-break/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "dp-13",
-      "title": "Combination Sum IV",
-      "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/combination-sum-iv/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "dp-14",
-      "title": "House Robber",
-      "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/house-robber/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "dp-15",
-      "title": "Houe Robber 2",
-      "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/house-robber-ii/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "dp-16",
-      "title": "Decode Ways",
-      "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/decode-ways/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "dp-17",
-      "title": "Unique Paths",
-      "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/unique-paths/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "dp-18",
-      "title": "Jumps Game",
-      "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/jump-game/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "dp-19",
-      "title": "Knapsack Problem",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1",
-      "otherLink": null
-    },
-    {
-      "id": "dp-20",
-      "title": "nCr",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/ncr1019/1",
-      "otherLink": null
-    },
-    {
-      "id": "dp-21",
-      "title": "Catalan Number",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/program-nth-catalan-number/",
-      "otherLink": null
-    },
-    {
-      "id": "dp-22",
-      "title": "Edit Distance",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/edit-distance3702/1",
-      "otherLink": null
-    },
-    {
-      "id": "dp-23",
-      "title": "Subset Sum",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/subset-sum-problem2014/1",
-      "otherLink": null
-    },
-    {
-      "id": "dp-24",
-      "title": "Gold mine",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/gold-mine-problem/",
-      "otherLink": null
-    },
-    {
-      "id": "dp-25",
-      "title": "Assembly Line Scheduling",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/assembly-line-scheduling-dp-34/",
-      "otherLink": null
-    },
-    {
-      "id": "dp-26",
-      "title": "Maximize The Cut Segments",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/cutted-segments1642/1",
-      "otherLink": null
-    },
-    {
-      "id": "dp-27",
-      "title": "Maximum sum increasing subsequence",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/maximum-sum-increasing-subsequence4749/1",
-      "otherLink": null
-    },
-    {
-      "id": "dp-28",
-      "title": "Count all subsequences having product less than K",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/count-subsequences-product-less-k/",
-      "otherLink": null
-    },
-    {
-      "id": "dp-29",
-      "title": "Maximum sum increasing subsequence",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/maximum-subsequence-sum-such-that-no-three-are-consecutive/",
-      "otherLink": null
-    },
-    {
-      "id": "dp-30",
-      "title": "Egg dropping puzzle",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/egg-dropping-puzzle-1587115620/1",
-      "otherLink": null
-    },
-    {
-      "id": "dp-31",
-      "title": "Max length chain",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/max-length-chain/1",
-      "otherLink": null
-    },
-    {
-      "id": "dp-32",
-      "title": "Largest Square in Matrix",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/largest-square-formed-in-a-matrix0806/1",
-      "otherLink": null
-    },
-    {
-      "id": "dp-33",
-      "title": "Maximum Path Sum",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/path-in-matrix3805/1",
-      "otherLink": null
-    },
-    {
-      "id": "dp-34",
-      "title": "Minimum Number of Jumps",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/minimum-number-of-jumps-1587115620/1",
-      "otherLink": null
-    },
-    {
-      "id": "dp-35",
-      "title": "Minimum removals from array to make max – min <= K",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "http://geeksforgeeks.org/minimum-removals-array-make-max-min-k/",
-      "otherLink": null
-    },
-    {
-      "id": "dp-36",
+      "id": "QUESTION_3369_ID",
+      "slug": "longest-common-substring",
       "title": "Longest Common Substring",
       "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/longest-common-substring1452/1",
-      "otherLink": null
+      "problemLink": "https://www.geeksforgeeks.org/problems/longest-common-substring1452/1",
+      "platform": "GFG",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Morgan Stanley",
+        "Microsoft",
+        "Amazon"
+      ]
     },
     {
-      "id": "dp-37",
-      "title": "Partition Equal Subset Sum",
+      "id": "QUESTION_5668_ID",
+      "slug": "longest-common-subsequence",
+      "title": "Longest Common Subsequence",
       "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/subset-sum-problem2014/1",
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/longest-common-subsequence/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Google",
+        "Oracle",
+        "Meta",
+        "Amazon",
+        "TCS",
+        "Microsoft"
+      ]
     },
     {
-      "id": "dp-38",
-      "title": "Longest Palindromic Subsequnce",
+      "id": "QUESTION_2497_ID",
+      "slug": "longest-increasing-subsequence",
+      "title": "Longest Increasing Subsequence",
       "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/longest-palindromic-subsequence-dp-12/",
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/longest-increasing-subsequence/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Google",
+        "Salesforce",
+        "Ibm",
+        "Intuit",
+        "Goldman Sachs",
+        "PayPal",
+        "Atlassian",
+        "Amazon"
+      ]
     },
     {
-      "id": "dp-39",
-      "title": "Count Palindromic Subsequences",
+      "id": "QUESTION_1689_ID",
+      "slug": "edit-distance",
+      "title": "Edit Distance",
       "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/count-palindromic-subsequences/1",
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/edit-distance/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "TCS",
+        "Google",
+        "Accenture",
+        "Citrix",
+        "Rubrik",
+        "Adobe",
+        "Goldman Sachs"
+      ]
     },
     {
-      "id": "dp-40",
-      "title": "Longest Palindromic Substring",
+      "id": "QUESTION_2931_ID",
+      "slug": "longest-palindromic-subsequence",
+      "title": "Longest Palindromic Subsequence",
       "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/longest-palindromic-substring/",
-      "gfgLink": null,
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/longest-palindromic-subsequence/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Linkedin",
+        "Meta",
+        "Google",
+        "Amazon",
+        "TCS",
+        "Cisco"
+      ]
     },
     {
-      "id": "dp-41",
-      "title": "Longest Alternating Sequence",
+      "id": "QUESTION_1351_ID",
+      "slug": "buy-sell-stocks-ii",
+      "title": "Buy & Sell Stocks II",
       "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/longest-alternating-subsequence5951/1",
-      "otherLink": null
-    },
-    {
-      "id": "dp-42",
-      "title": "Weighted Job Scheduling",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/weighted-job-scheduling/",
-      "otherLink": null
-    },
-    {
-      "id": "dp-43",
-      "title": "Coin Game",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/coin-game-winner-every-player-three-choices/",
-      "otherLink": null
-    },
-    {
-      "id": "dp-44",
-      "title": "Coin Game Winner",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/count-derangements-permutation-such-that-no-element-appears-in-its-original-position/",
-      "otherLink": null
-    },
-    {
-      "id": "dp-45",
-      "title": "Optimal Strategy for a game",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/optimal-strategy-for-a-game-1587115620/1",
-      "otherLink": null
-    },
-    {
-      "id": "dp-46",
-      "title": "Word Wrap",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/word-wrap1646/1",
-      "otherLink": null
-    },
-    {
-      "id": "dp-47",
-      "title": "Mobile numeric keypad",
-      "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/mobile-numeric-keypad5456/1",
-      "otherLink": null
-    },
-    {
-      "id": "dp-48",
-      "title": "Maximum Length of Pair Chain",
-      "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/maximum-length-of-pair-chain/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "dp-49",
-      "title": "Matrix Chain Multiplication",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/matrix-chain-multiplication-dp-8/",
-      "otherLink": null
-    },
-    {
-      "id": "dp-50",
-      "title": "Maximum profit by buying and selling a share at most twice",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/maximum-profit-by-buying-and-selling-a-share-at-most-twice/",
-      "otherLink": null
-    },
-    {
-      "id": "dp-51",
-      "title": "Optimal BST",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/optimal-binary-search-tree-dp-24/",
-      "otherLink": null
-    },
-    {
-      "id": "dp-52",
-      "title": "Largest Submatrix with sum 0",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/largest-rectangular-sub-matrix-whose-sum-0/",
-      "otherLink": null
-    },
-    {
-      "id": "dp-53",
-      "title": "Largest area rectangular sub-matrix with equal number of 1’s and 0’s",
-      "difficulty": "Hard",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/largest-area-rectangular-sub-matrix-equal-number-1s-0s/",
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Amazon",
+        "Uber",
+        "Goldman Sachs",
+        "TCS",
+        "Apple",
+        "Adobe"
+      ]
     }
   ],
-  "Bit Manipulation": [
+  "Day 31 : DP (Part 3)": [
     {
-      "id": "bit-manipulation-0",
-      "title": "Count set bits in an integer",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/set-bits0143/1",
-      "otherLink": null
-    },
-    {
-      "id": "bit-manipulation-1",
-      "title": "Find the two non-repeating elements in an array of repeating elements",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/finding-the-numbers0215/1",
-      "otherLink": null
-    },
-    {
-      "id": "bit-manipulation-2",
-      "title": "Program to find whether a no is power of two",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/power-of-2/0",
-      "otherLink": null
-    },
-    {
-      "id": "bit-manipulation-3",
-      "title": "Find position of the only set bit",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/find-position-of-set-bit3706/1",
-      "otherLink": null
-    },
-    {
-      "id": "bit-manipulation-4",
-      "title": "Count number of bits to be flipped to convert A to B",
-      "difficulty": "Easy",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/bit-difference/0",
-      "otherLink": null
-    },
-    {
-      "id": "bit-manipulation-5",
-      "title": "Count total set bits in all numbers from 1 to n",
+      "id": "QUESTION_5966_ID",
+      "slug": "nth-catalan",
+      "title": "Nth Catalan",
       "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/count-total-set-bits/0",
-      "otherLink": null
+      "problemLink": "https://www.geeksforgeeks.org/problems/nth-catalan-number0817/1",
+      "platform": "GFG",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Amazon",
+        "Google"
+      ]
     },
     {
-      "id": "bit-manipulation-6",
-      "title": "Copy set bits in a range",
+      "id": "QUESTION_7863_ID",
+      "slug": "unique-bsts",
+      "title": "Unique BSTs",
       "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/copy-set-bits-in-a-range/",
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/unique-binary-search-trees/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Amazon",
+        "Oracle",
+        "Tower Research Capital",
+        "Google",
+        "Microsoft"
+      ]
     },
     {
-      "id": "bit-manipulation-7",
-      "title": "Calculate square of a number without using *, / and pow()",
+      "id": "QUESTION_3403_ID",
+      "slug": "rod-cutting",
+      "title": "Rod Cutting",
+      "difficulty": "Hard",
+      "problemLink": "https://leetcode.com/problems/minimum-cost-to-cut-a-stick/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "Adobe",
+        "Oracle",
+        "Apple",
+        "Phone Pe"
+      ]
+    },
+    {
+      "id": "QUESTION_8178_ID",
+      "slug": "palindromic-partitioning",
+      "title": "Palindromic Partitioning",
       "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/calculate-square-of-a-number-without-using-and-pow/",
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/palindrome-partitioning/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Amazon",
+        "Microsoft",
+        "Google",
+        "Infosys",
+        "Meta"
+      ]
     },
     {
-      "id": "bit-manipulation-8",
-      "title": "Divide two integers without using multiplication, division and mod operator",
+      "id": "QUESTION_7762_ID",
+      "slug": "mcm",
+      "title": "MCM",
+      "difficulty": "Hard",
+      "problemLink": "https://www.geeksforgeeks.org/problems/matrix-chain-multiplication0303/1",
+      "platform": "GFG",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "Flipkart",
+        "Walmart"
+      ]
+    }
+  ],
+  "Day 32 : DP (Part 4)": [
+    {
+      "id": "QUESTION_1976_ID",
+      "slug": "minimum-partitioning",
+      "title": "Minimum Partitioning",
+      "difficulty": "Hard",
+      "problemLink": "https://leetcode.com/problems/partition-array-into-two-arrays-to-minimize-sum-difference/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "Uber",
+        "Meta",
+        "Amazon",
+        "Samsung",
+        "Google",
+        "Arcesium"
+      ]
+    },
+    {
+      "id": "QUESTION_2019_ID",
+      "slug": "max-product-subarray",
+      "title": "Max Product Subarray",
       "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://www.geeksforgeeks.org/divide-two-integers-without-using-multiplication-division-mod-operator/",
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/maximum-product-subarray/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Linkedin",
+        "Meta",
+        "DE Shaw",
+        "Adobe",
+        "Uber",
+        "Amazon"
+      ]
     },
     {
-      "id": "bit-manipulation-9",
+      "id": "QUESTION_9436_ID",
+      "slug": "wildcard-pattern-matching",
+      "title": "Wildcard Pattern Matching",
+      "difficulty": "Hard",
+      "problemLink": "https://leetcode.com/problems/wildcard-matching/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "Salesforce",
+        "Ola",
+        "Apple",
+        "Amazon",
+        "Microsoft"
+      ]
+    },
+    {
+      "id": "QUESTION_1679_ID",
+      "slug": "longest-bitonic-subsequence",
+      "title": "Longest Bitonic Subsequence",
+      "difficulty": "Hard",
+      "problemLink": "https://leetcode.com/problems/minimum-number-of-removals-to-make-mountain-array/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "Meta",
+        "Google",
+        "Microsoft",
+        "Amazon"
+      ]
+    },
+    {
+      "id": "QUESTION_4392_ID",
+      "slug": "egg-dropping",
+      "title": "Egg Dropping",
+      "difficulty": "Hard",
+      "problemLink": "https://leetcode.com/problems/super-egg-drop/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "40-60 min",
+      "companies": [
+        "Goldman Sachs",
+        "Google",
+        "Hike",
+        "MakeMyTrip",
+        "Myntra",
+        "Nearbuy",
+        "DE Shaw",
+        "Amazon",
+        "Microsoft",
+        "VMWare",
+        "Unisys",
+        "Samsung",
+        "Philips",
+        "Oracle"
+      ]
+    }
+  ],
+  "Day 33 : Greedy": [
+    {
+      "id": "QUESTION_5237_ID",
+      "slug": "fractional-knapsack",
+      "title": "Fractional Knapsack",
+      "difficulty": "Medium",
+      "problemLink": "https://www.geeksforgeeks.org/problems/fractional-knapsack-1587115620/1",
+      "platform": "GFG",
+      "solutionLink": "https://youtu.be/yggezlvUN2w?si=uv6eGxtpvOZq9JxZ",
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Microsoft"
+      ]
+    },
+    {
+      "id": "QUESTION_2329_ID",
+      "slug": "assign-cookies",
+      "title": "Assign Cookies",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/assign-cookies/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Google",
+        "Adobe",
+        "Uber",
+        "Amazon"
+      ]
+    },
+    {
+      "id": "QUESTION_8893_ID",
+      "slug": "indian-coins",
+      "title": "Indian Coins",
+      "difficulty": "Easy",
+      "problemLink": "https://www.geeksforgeeks.org/problems/-minimum-number-of-coins4426/1",
+      "platform": "GFG",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "Accolite",
+        "Samsung",
+        "Oracle",
+        "Google",
+        "Microsoft",
+        "Morgan Stanley",
+        "Visa",
+        "Snapdeal",
+        "Paytm",
+        "Synopsys",
+        "Amazon"
+      ]
+    },
+    {
+      "id": "QUESTION_3654_ID",
+      "slug": "job-scheduling",
+      "title": "Job Scheduling",
+      "difficulty": "Medium",
+      "problemLink": "https://www.geeksforgeeks.org/problems/job-sequencing-problem--170647/1",
+      "platform": "GFG",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Adobe",
+        "Amazon",
+        "Airbnb",
+        "Microsoft"
+      ]
+    },
+    {
+      "id": "QUESTION_6491_ID",
+      "slug": "activity-selection",
+      "title": "Activity Selection",
+      "difficulty": "Medium",
+      "problemLink": "https://www.geeksforgeeks.org/problems/activity-selection-1587115620/1",
+      "platform": "GFG",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Meta",
+        "Amazon",
+        "Microsoft",
+        "Google"
+      ]
+    },
+    {
+      "id": "QUESTION_2511_ID",
+      "slug": "max-length-of-pair-chain",
+      "title": "Max Length of Pair Chain",
+      "difficulty": "Medium",
+      "problemLink": "https://leetcode.com/problems/maximum-length-of-pair-chain/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Swiggy",
+        "Bloomberg",
+        "Amazon",
+        "Microsoft",
+        "Adobe"
+      ]
+    }
+  ],
+  "Day 34 : Miscellaneous": [
+    {
+      "id": "QUESTION_1650_ID",
+      "slug": "power-set",
       "title": "Power Set",
       "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": true,
-      "lcLink": null,
-      "gfgLink": "https://practice.geeksforgeeks.org/problems/power-set4302/1",
-      "otherLink": null
-    }
-  ],
-  "Segment Trees": [
+      "problemLink": "https://leetcode.com/problems/subsets/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Adobe",
+        "Google",
+        "Atlassian",
+        "TCS",
+        "Fiverr",
+        "Uber"
+      ]
+    },
     {
-      "id": "segment-trees-0",
-      "title": "Range Sum Query - Immutable",
+      "id": "QUESTION_8412_ID",
+      "slug": "max-xor-of-two-nums",
+      "title": "Max XOR of Two Numbers",
       "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/range-sum-query-immutable/",
-      "gfgLink": null,
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Amazon",
+        "Adobe",
+        "Google",
+        "Goldman Sachs"
+      ]
     },
     {
-      "id": "segment-trees-1",
-      "title": "Range Minimum Query",
+      "id": "QUESTION_6220_ID",
+      "slug": "power-of-two",
+      "title": "Power of Two",
+      "difficulty": "Easy",
+      "problemLink": "https://leetcode.com/problems/power-of-two/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "10-20 min",
+      "companies": [
+        "TCS",
+        "Adobe",
+        "Apple",
+        "Google",
+        "Snapdeal"
+      ]
+    },
+    {
+      "id": "QUESTION_4021_ID",
+      "slug": "xor-beauty-of-array",
+      "title": "XOR Beauty of Array",
       "difficulty": "Medium",
-      "hasLC": false,
-      "hasGFG": false,
-      "lcLink": null,
-      "gfgLink": null,
-      "otherLink": "https://cp-algorithms.com/sequences/rmq.html"
+      "problemLink": "https://leetcode.com/problems/find-xor-beauty-of-array/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Amazon"
+      ]
     },
     {
-      "id": "segment-trees-2",
-      "title": "Range Sum Query - Mutable",
+      "id": "QUESTION_9499_ID",
+      "slug": "watering-plants",
+      "title": "Watering Plants II",
       "difficulty": "Medium",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/range-sum-query-mutable/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "segment-trees-3",
-      "title": "Create Sorted Array through Instructions",
-      "difficulty": "Hard",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/create-sorted-array-through-instructions/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "segment-trees-4",
-      "title": "Count of Range Sum",
-      "difficulty": "Hard",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/count-of-range-sum/",
-      "gfgLink": null,
-      "otherLink": null
-    },
-    {
-      "id": "segment-trees-5",
-      "title": "Count of Smaller Numbers After Self",
-      "difficulty": "Hard",
-      "hasLC": true,
-      "hasGFG": false,
-      "lcLink": "https://leetcode.com/problems/count-of-smaller-numbers-after-self/",
-      "gfgLink": null,
-      "otherLink": null
+      "problemLink": "https://leetcode.com/problems/watering-plants-ii/description/",
+      "platform": "LC",
+      "solutionLink": null,
+      "articleLink": null,
+      "avgTime": "20-30 min",
+      "companies": [
+        "Google"
+      ]
     }
   ]
 };

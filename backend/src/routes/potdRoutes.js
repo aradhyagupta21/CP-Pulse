@@ -81,7 +81,7 @@ router.get('/user-stats/:userId', async (req, res) => {
     }
 
     let lcStats = { streak: 0, totalSolved: 0, todaySolved: false };
-    let gfgStats = { streak: 0, totalSolved: 0, todaySolved: false };
+    let gfgStats = { streak: 0, maxStreak: 0, totalSolved: 0, todaySolved: false };
 
     // 1. Fetch LeetCode POTD Streak & Total POTD Solved automatically
     if (user.leetcodeHandle) {
@@ -272,20 +272,46 @@ router.get('/user-stats/:userId', async (req, res) => {
           const podSolvedMatch = html.match(/"pod_correct_submissions_count"\s*:\s*(\d+)/);
           if (podSolvedMatch) podCorrectSubmissions = parseInt(podSolvedMatch[1], 10);
 
+          const currentVal = currStreakMatch ? currentStreak : (gfgProgress.length || 0);
+          const maxVal = Math.max(longestStreak, currentVal, user.gfgMaxStreak || 0);
+          const totalVal = podCorrectSubmissions || totalSolved || gfgProgress.length || 0;
+
+          if (
+            user.gfgStreak !== currentVal ||
+            (user.gfgMaxStreak || 0) !== maxVal ||
+            (user.gfgTotalSolved || 0) !== totalVal
+          ) {
+            await dbHelper.updateUser(user._id, {
+              gfgStreak: currentVal,
+              gfgMaxStreak: maxVal,
+              gfgTotalSolved: totalVal
+            });
+          }
+
           gfgStats = {
-            streak: currentStreak || longestStreak || gfgProgress.length || 0,
-            totalSolved: podCorrectSubmissions || totalSolved || gfgProgress.length || 0,
+            streak: currentVal,
+            maxStreak: maxVal,
+            totalSolved: totalVal,
             todaySolved: currentStreak > 0 || hasLocalToday
           };
         } else {
+          const fallbackStreak = user.gfgStreak || gfgProgress.length || 0;
           gfgStats = {
-            streak: user.gfgStreak || gfgProgress.length || 0,
+            streak: fallbackStreak,
+            maxStreak: Math.max(user.gfgMaxStreak || 0, fallbackStreak),
             totalSolved: user.gfgTotalSolved || gfgProgress.length || 0,
             todaySolved: hasLocalToday
           };
         }
       } catch (gfgErr) {
         console.warn('GFG automatic streak fetch error:', gfgErr.message);
+        const fallbackStreak = user.gfgStreak || 0;
+        gfgStats = {
+          streak: fallbackStreak,
+          maxStreak: Math.max(user.gfgMaxStreak || 0, fallbackStreak),
+          totalSolved: user.gfgTotalSolved || 0,
+          todaySolved: false
+        };
       }
     }
 

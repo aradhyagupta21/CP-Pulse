@@ -10,7 +10,7 @@ export default function Potd({ currentUser, stats }) {
   const [liveGfgPotd, setLiveGfgPotd] = useState(null);
   
   const [lcStats, setLcStats] = useState({ streak: 0, totalSolved: 0, todaySolved: false });
-  const [gfgStats, setGfgStats] = useState({ streak: 0, totalSolved: 0, todaySolved: false });
+  const [gfgStats, setGfgStats] = useState({ streak: 0, maxStreak: 0, totalSolved: 0, todaySolved: false });
   
   const [isLoading, setIsLoading] = useState(true);
   const [isRefreshing, setIsRefreshing] = useState(false);
@@ -219,24 +219,32 @@ export default function Potd({ currentUser, stats }) {
           )}
 
           {/* GeeksForGeeks Streak Tracker */}
-          <div className="bg-white dark:bg-[#110e1b] border border-slate-200 dark:border-slate-800/80 rounded-3xl p-8 shadow-sm dark:shadow-2xl flex flex-col items-center justify-center text-center relative overflow-hidden h-64">
+          <div className="bg-white dark:bg-[#110e1b] border border-slate-200 dark:border-slate-800/80 rounded-3xl p-8 shadow-sm dark:shadow-2xl flex flex-col items-center justify-center text-center relative overflow-hidden min-h-64">
             <div className="absolute top-0 left-0 w-full h-full bg-emerald-500/5 opacity-50 pointer-events-none"></div>
             <div className="p-4 bg-emerald-500/10 rounded-2xl text-emerald-500 mb-6">
               <Flame className="w-10 h-10" />
             </div>
             <h2 className="text-xl font-bold text-slate-800 dark:text-white mb-6">GeeksForGeeks Streak Tracker</h2>
-            <div className="flex items-center gap-8">
+            <div className="flex flex-wrap items-center justify-center gap-5 sm:gap-7">
               <div>
                 <p className="text-[10px] font-bold text-slate-500 uppercase tracking-widest mb-1">Total Solved</p>
-                <div className="text-4xl font-black text-slate-800 dark:text-slate-200">
+                <div className="text-3xl sm:text-4xl font-black text-slate-800 dark:text-slate-200">
                   {gfgStats.totalSolved || gfgSolvedFromStats}
                 </div>
               </div>
               <div className="w-px h-12 bg-slate-200 dark:bg-slate-800"></div>
               <div>
                 <p className="text-[10px] font-bold text-slate-500 uppercase tracking-widest mb-1">Current Streak</p>
-                <div className="text-4xl font-black text-emerald-500 flex items-baseline gap-1">
+                <div className="text-3xl sm:text-4xl font-black text-emerald-500 flex items-baseline justify-center gap-1">
                   {gfgStats.streak}
+                  <span className="text-sm font-bold text-slate-500">Days</span>
+                </div>
+              </div>
+              <div className="w-px h-12 bg-slate-200 dark:bg-slate-800"></div>
+              <div>
+                <p className="text-[10px] font-bold text-slate-500 uppercase tracking-widest mb-1">Max Streak</p>
+                <div className="text-3xl sm:text-4xl font-black text-amber-500 flex items-baseline justify-center gap-1">
+                  {gfgStats.maxStreak ?? 0}
                   <span className="text-sm font-bold text-slate-500">Days</span>
                 </div>
               </div>
