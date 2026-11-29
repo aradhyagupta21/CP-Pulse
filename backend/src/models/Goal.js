@@ -12,7 +12,7 @@ const GoalSchema = new mongoose.Schema({
   },
   platform: {
     type: String,
-    enum: ['Codeforces', 'CodeChef', 'LeetCode', 'GFG', 'All'],
+    enum: ['Codeforces', 'CodeChef', 'LeetCode', 'All'],
     required: true
   },
   targetType: {

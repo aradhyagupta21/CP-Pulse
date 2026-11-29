@@ -60,26 +60,6 @@ const UserSchema = new mongoose.Schema({
     type: String,
     default: ''
   },
-  gfgHandle: {
-    type: String,
-    default: ''
-  },
-  gfgStreak: {
-    type: Number,
-    default: null
-  },
-  gfgMaxStreak: {
-    type: Number,
-    default: null
-  },
-  gfgTotalSolved: {
-    type: Number,
-    default: null
-  },
-  gfgLastSyncedAt: {
-    type: Date,
-    default: null
-  },
   friends: {
     type: [String], // Array of handles or user IDs
     default: []

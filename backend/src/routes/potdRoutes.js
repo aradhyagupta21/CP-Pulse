@@ -1,7 +1,6 @@
 import express from 'express';
 import axios from 'axios';
 import { dbHelper } from '../config/dbHelper.js';
-import { fetchGfgProfileMetrics } from '../utils/gfgParser.js';
 
 const router = express.Router();
 
@@ -49,104 +48,8 @@ router.get('/', async (req, res) => {
   }
 });
 
-// GET /api/potd/gfg
-// Fetches the live Problem of the Day from GeeksforGeeks
-router.get('/gfg', async (req, res) => {
-  try {
-    const response = await axios.get('https://practiceapi.geeksforgeeks.org/api/vr/problems-of-day/problem/today/');
-    if (response.data && response.data.problem_name) {
-      res.json({
-        date: response.data.date.split(' ')[0],
-        link: response.data.problem_url,
-        id: response.data.problem_id.toString(),
-        title: response.data.problem_name,
-        difficulty: response.data.difficulty
-      });
-    } else {
-      res.status(500).json({ error: 'Unexpected response format from GFG' });
-    }
-  } catch (error) {
-    console.error('Error fetching GFG POTD:', error.message);
-    res.status(500).json({ error: 'Failed to fetch POTD from GeeksforGeeks' });
-  }
-});
-
-export const resolveGfgHandle = (user) => {
-  if (!user) return '';
-  let gfgHandle = user.gfgHandle;
-  if (!gfgHandle && Array.isArray(user.credentials)) {
-    const gfgCred = user.credentials.find(c => c.platform === 'GeeksforGeeks' || c.platform === 'GFG');
-    if (gfgCred?.handle) gfgHandle = gfgCred.handle;
-  }
-  return gfgHandle || user.leetcodeHandle || user.username || '';
-};
-
-export const syncGfgUserStats = async (user, {
-  httpGet = axios.get,
-  db = dbHelper,
-  hasLocalToday = false
-} = {}) => {
-  const savedStreak = typeof user?.gfgStreak === 'number' ? user.gfgStreak : null;
-  const savedMaxStreak = typeof user?.gfgMaxStreak === 'number' ? user.gfgMaxStreak : null;
-  const savedTotalSolved = typeof user?.gfgTotalSolved === 'number' ? user.gfgTotalSolved : null;
-
-  const gfgHandle = resolveGfgHandle(user);
-  if (!gfgHandle) {
-    return {
-      streak: savedStreak,
-      maxStreak: savedMaxStreak,
-      totalSolved: savedTotalSolved,
-      todaySolved: hasLocalToday,
-      success: false
-    };
-  }
-
-  const fetchResult = await fetchGfgProfileMetrics(gfgHandle, httpGet);
-  if (!fetchResult.success || !fetchResult.metrics) {
-    return {
-      streak: savedStreak,
-      maxStreak: savedMaxStreak,
-      totalSolved: savedTotalSolved,
-      todaySolved: hasLocalToday,
-      success: false
-    };
-  }
-
-  const m = fetchResult.metrics;
-  const currentVal = m.currentStreak ?? savedStreak;
-  const totalVal = m.podCorrectSubmissions ?? m.totalSolved ?? savedTotalSolved;
-  const maxCandidates = [m.longestStreak, currentVal, savedMaxStreak].filter(
-    (v) => typeof v === 'number'
-  );
-  const maxVal = maxCandidates.length > 0 ? Math.max(...maxCandidates) : null;
-
-  const updates = {};
-  if (currentVal !== null && user.gfgStreak !== currentVal) {
-    updates.gfgStreak = currentVal;
-  }
-  if (maxVal !== null && user.gfgMaxStreak !== maxVal) {
-    updates.gfgMaxStreak = maxVal;
-  }
-  if (totalVal !== null && user.gfgTotalSolved !== totalVal) {
-    updates.gfgTotalSolved = totalVal;
-  }
-
-  if (Object.keys(updates).length > 0 && db?.updateUser) {
-    updates.gfgLastSyncedAt = new Date();
-    await db.updateUser(user._id, updates);
-  }
-
-  return {
-    streak: currentVal,
-    maxStreak: maxVal,
-    totalSolved: totalVal,
-    todaySolved: (typeof m.currentStreak === 'number' && m.currentStreak > 0) || hasLocalToday,
-    success: true
-  };
-};
-
 // GET /api/potd/user-stats/:userId
-// Automatically fetches LC and GFG POTD streak and total POTD solved count
+// Automatically fetches LeetCode POTD streak and total POTD solved count
 router.get('/user-stats/:userId', async (req, res) => {
   try {
     const user = await dbHelper.getUserById(req.params.userId);
@@ -155,15 +58,8 @@ router.get('/user-stats/:userId', async (req, res) => {
     }
 
     let lcStats = { streak: 0, totalSolved: 0, todaySolved: false };
-    let gfgStats = {
-      streak: typeof user.gfgStreak === 'number' ? user.gfgStreak : null,
-      maxStreak: typeof user.gfgMaxStreak === 'number' ? user.gfgMaxStreak : null,
-      totalSolved: typeof user.gfgTotalSolved === 'number' ? user.gfgTotalSolved : null,
-      todaySolved: false,
-      success: false
-    };
 
-    // 1. Fetch LeetCode POTD Streak & Total POTD Solved automatically
+    // Fetch LeetCode POTD Streak & Total POTD Solved automatically
     if (user.leetcodeHandle) {
       try {
         const now = new Date();
@@ -292,28 +188,8 @@ router.get('/user-stats/:userId', async (req, res) => {
       }
     }
 
-    // 2. Fetch GeeksforGeeks Streak & Total Solved automatically
-    try {
-      const sheetProgress = await dbHelper.getSheetProgress(req.params.userId);
-      const gfgProgress = sheetProgress.filter(p => p.patternId === 'gfg_potd' && p.status === 'solved');
-      const todayStr = new Date().toISOString().split('T')[0];
-      const hasLocalToday = gfgProgress.some(p => {
-        const dateStr = p.updatedAt ? new Date(p.updatedAt).toISOString().split('T')[0] : '';
-        return dateStr === todayStr;
-      });
-
-      gfgStats = await syncGfgUserStats(user, {
-        httpGet: axios.get,
-        db: dbHelper,
-        hasLocalToday
-      });
-    } catch (gfgErr) {
-      console.warn('GFG automatic streak fetch error:', gfgErr.message);
-    }
-
     res.json({
-      leetcode: lcStats,
-      geeksforgeeks: gfgStats
+      leetcode: lcStats
     });
   } catch (err) {
     console.error('Failed to fetch user potd stats:', err.message);

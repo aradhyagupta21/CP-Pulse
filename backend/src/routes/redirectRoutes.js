@@ -16,9 +16,6 @@ router.get('/', async (req, res) => {
   if (platform === 'lc') {
     searchQuery = `site:leetcode.com/problems ${q}`;
     defaultUrl = `https://leetcode.com/problemset/all/?search=${encodeURIComponent(q)}`;
-  } else if (platform === 'gfg') {
-    searchQuery = `site:practice.geeksforgeeks.org/problems ${q}`;
-    defaultUrl = `https://www.geeksforgeeks.org/explore?page=1&sortBy=submissions&q=${encodeURIComponent(q)}`;
   } else {
     return res.status(400).send('Invalid platform');
   }
@@ -27,12 +24,7 @@ router.get('/', async (req, res) => {
     const results = await googleIt({ query: searchQuery, disableConsole: true, limit: 3 });
     if (results && results.length > 0) {
       // Find the best match link
-      let valid = null;
-      if (platform === 'lc') {
-        valid = results.find(r => r.link && r.link.includes('leetcode.com/problems/'));
-      } else {
-        valid = results.find(r => r.link && r.link.includes('practice.geeksforgeeks.org/problems/'));
-      }
+      const valid = results.find(r => r.link && r.link.includes('leetcode.com/problems/'));
 
       if (valid) {
         return res.redirect(valid.link);

@@ -24,7 +24,6 @@ export default function Dashboard({ currentUser, stats, goals, onSync, isLoading
   const [editCfHandle, setEditCfHandle] = useState('');
   const [editCcHandle, setEditCcHandle] = useState('');
   const [editLcHandle, setEditLcHandle] = useState('');
-  const [editGfgHandle, setEditGfgHandle] = useState('');
   const [editUsername, setEditUsername] = useState('');
   const [editFullName, setEditFullName] = useState('');
   const [editLocation, setEditLocation] = useState('');
@@ -177,7 +176,6 @@ export default function Dashboard({ currentUser, stats, goals, onSync, isLoading
     setEditCfHandle(currentUser?.codeforcesHandle || '');
     setEditCcHandle(currentUser?.codechefHandle || '');
     setEditLcHandle(currentUser?.leetcodeHandle || '');
-    setEditGfgHandle(currentUser?.gfgHandle || '');
     setEditUsername(currentUser?.username || '');
     setEditFullName(currentUser?.fullName || '');
     setEditLocation(currentUser?.location || '');
@@ -204,8 +202,7 @@ export default function Dashboard({ currentUser, stats, goals, onSync, isLoading
         branch: editBranch.trim(),
         codeforcesHandle: editCfHandle.trim(),
         codechefHandle: editCcHandle.trim(),
-        leetcodeHandle: editLcHandle.trim(),
-        gfgHandle: editGfgHandle.trim()
+        leetcodeHandle: editLcHandle.trim()
       });
       onUserUpdate(res.data);
       setShowEditHandles(false);
@@ -513,7 +510,7 @@ export default function Dashboard({ currentUser, stats, goals, onSync, isLoading
                 </div>
 
                 <p className="text-xs font-bold text-brand-indigo uppercase tracking-wider border-b border-slate-800/80 pb-2 mt-4">Platform Handles</p>
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                 <div className="space-y-1">
                   <label className="text-xs font-semibold text-slate-500">Codeforces Handle</label>
                   <input 
@@ -542,16 +539,6 @@ export default function Dashboard({ currentUser, stats, goals, onSync, isLoading
                     onChange={(e) => setEditLcHandle(e.target.value)}
                     placeholder="e.g. aradhya_1"
                     className="w-full bg-[#110e1b] border border-slate-800/80 px-3 py-2 rounded-lg text-slate-100 outline-none focus:border-royal/20"
-                  />
-                </div>
-                <div className="space-y-1">
-                  <label className="text-xs font-semibold text-slate-500">GeeksforGeeks Handle</label>
-                  <input 
-                    type="text" 
-                    value={editGfgHandle} 
-                    onChange={(e) => setEditGfgHandle(e.target.value)}
-                    placeholder="e.g. aradhyagupta2108"
-                    className="w-full bg-[#110e1b] border border-slate-800/80 px-3 py-2 rounded-lg text-slate-100 outline-none focus:border-emerald-500/20"
                   />
                 </div>
                 </div>
@@ -683,7 +670,7 @@ export default function Dashboard({ currentUser, stats, goals, onSync, isLoading
               <h3 className="text-lg font-bold text-brand-indigo mb-2">Features of the Platform</h3>
               <ul className="list-disc pl-5 space-y-2">
                 <li>Track your coding performance across multiple platforms in one place.</li>
-                <li>Access the Daily <strong>Problem of the Day (POTD)</strong> with direct links to LeetCode and GeeksforGeeks.</li>
+                <li>Access the Daily <strong>Problem of the Day (POTD)</strong> with direct links to LeetCode.</li>
                 <li>Practice problems <strong>topic-wise</strong> as well as <strong>rating-wise</strong> to strengthen your problem-solving skills.</li>
                 <li>Learn Data Structures and Algorithms through curated content, including access to the popular <strong>Striver's DSA Course</strong>.</li>
                 <li>Add, organize, and manage your personal tasks efficiently.</li>
@@ -801,7 +788,7 @@ export default function Dashboard({ currentUser, stats, goals, onSync, isLoading
           {/* Platform Profiles Details */}
           <div>
             <h2 className="text-2xl font-bold text-slate-100 mb-6">Linked Handles Breakdown</h2>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {/* Codeforces Panel */}
               <div 
                 onClick={() => {
@@ -1019,71 +1006,6 @@ export default function Dashboard({ currentUser, stats, goals, onSync, isLoading
                       className="w-full text-center py-2 bg-brand-indigo/10 border border-royal/20 rounded-xl text-brand-indigo font-bold text-xs hover:bg-brand-indigo/20 transition"
                     >
                       Configure LeetCode Account
-                    </button>
-                  </div>
-                )}
-              </div>
-
-              {/* GeeksforGeeks Panel */}
-              <div 
-                onClick={() => {
-                  if (currentUser.gfgHandle) {
-                    window.open(`https://www.geeksforgeeks.org/user/${currentUser.gfgHandle}/`, '_blank', 'noopener,noreferrer');
-                  } else {
-                    handleStartEdit();
-                  }
-                }}
-                title={currentUser.gfgHandle ? `Open @${currentUser.gfgHandle} on GeeksforGeeks` : "Click to link GeeksforGeeks handle"}
-                className={`bg-[#110e1b] border border-slate-800/80 p-6 rounded-2xl relative overflow-hidden group cursor-pointer transition-all duration-200 hover:border-emerald-500/50 hover:shadow-lg hover:shadow-emerald-500/10 ${
-                  currentUser.gfgHandle ? 'hover:-translate-y-0.5' : ''
-                }`}
-              >
-                <div className="absolute top-0 right-0 p-6 opacity-5 group-hover:opacity-10 transition-opacity pointer-events-none">
-                  <BookOpen className="w-24 h-24 text-emerald-500" />
-                </div>
-                <div className="flex justify-between items-start">
-                  <div>
-                    <span className="px-2.5 py-1 text-xs font-bold bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 rounded-full">
-                      GeeksforGeeks
-                    </span>
-                    <h3 className="text-xl font-bold text-slate-100 mt-3 flex items-center gap-2 group-hover:text-emerald-400 transition-colors">
-                      {currentUser.gfgHandle ? `@${currentUser.gfgHandle}` : 'Not Linked'}
-                      {currentUser.gfgHandle && (
-                        <ExternalLink className="w-4 h-4 text-slate-500 group-hover:text-emerald-400 transition-colors" />
-                      )}
-                    </h3>
-                  </div>
-                </div>
-                {currentUser.gfgHandle ? (
-                  <div className="grid grid-cols-2 gap-4 mt-6 pt-4 border-t border-slate-800/80">
-                    <div>
-                      <p className="text-xs text-slate-500 uppercase">Handle</p>
-                      <p className="text-sm font-semibold text-emerald-400 mt-1 truncate">
-                        {currentUser.gfgHandle}
-                      </p>
-                    </div>
-                    <div>
-                      <p className="text-xs text-slate-500 uppercase">Status</p>
-                      <p className="text-sm font-semibold text-emerald-400 mt-1">
-                        Active
-                      </p>
-                    </div>
-                    <div className="col-span-2">
-                      <p className="text-xs text-slate-500">Click to view public practice profile and problem history on GFG.</p>
-                    </div>
-                  </div>
-                ) : (
-                  <div className="mt-8 space-y-4">
-                    <p className="text-xs text-slate-500">Link your GeeksforGeeks handle to track POTD streaks and problem statistics.</p>
-                    <button
-                      type="button"
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        handleStartEdit();
-                      }}
-                      className="w-full text-center py-2 bg-emerald-500/10 border border-emerald-500/20 rounded-xl text-emerald-400 font-bold text-xs hover:bg-emerald-500/20 transition"
-                    >
-                      Configure GFG Account
                     </button>
                   </div>
                 )}

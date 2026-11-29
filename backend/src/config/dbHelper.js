@@ -130,11 +130,6 @@ export const dbHelper = {
         codeforcesHandle: userData.codeforcesHandle || '',
         codechefHandle: userData.codechefHandle || '',
         leetcodeHandle: userData.leetcodeHandle || '',
-        gfgHandle: userData.gfgHandle || '',
-        gfgStreak: userData.gfgStreak ?? null,
-        gfgMaxStreak: userData.gfgMaxStreak ?? null,
-        gfgTotalSolved: userData.gfgTotalSolved ?? null,
-        gfgLastSyncedAt: userData.gfgLastSyncedAt ?? null,
         friends: userData.friends || [],
         credentials: userData.credentials || [],
         createdAt: new Date(),
@@ -201,11 +196,13 @@ export const dbHelper = {
   // --- STATISTICS METHODS ---
   async getStatistics(userId) {
     const idStr = userId.toString();
+    const activePlatforms = new Set(['Codeforces', 'CodeChef', 'LeetCode']);
     if (checkMongoConnection()) {
-      return await Statistics.find({ userId });
+      const stats = await Statistics.find({ userId });
+      return stats.filter(s => activePlatforms.has(s.platform));
     } else {
       const stats = readJSON(STATS_FILE);
-      return stats.filter(s => s.userId === idStr);
+      return stats.filter(s => s.userId === idStr && activePlatforms.has(s.platform));
     }
   },
 

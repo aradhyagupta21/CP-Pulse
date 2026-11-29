@@ -1,6 +1,5 @@
 import axios from 'axios';
 import * as cheerio from 'cheerio';
-import { fetchGfgProfileMetrics } from '../utils/gfgParser.js';
 
 export const apiService = {
   // Fetch Codeforces profile
@@ -577,47 +576,6 @@ export const apiService = {
       
       console.warn(`CodeChef fetch failed for handle ${handle}; preserving existing cached stats.`);
       throw e;
-    }
-  },
-
-  // Fetch GeeksforGeeks profile stats
-  async fetchGeeksforGeeks(handle, httpGet = axios.get) {
-    if (!handle) return null;
-    try {
-      const result = await fetchGfgProfileMetrics(handle, httpGet);
-      if (!result.success || !result.metrics || result.metrics.totalSolved === null) {
-        console.warn(`GFG fetch did not return valid profile metrics for ${handle} (${result.reason}); preserving saved stats.`);
-        return null;
-      }
-
-      const totalSolved = result.metrics.totalSolved;
-      const score = result.metrics.score ?? 0;
-
-      return {
-        platform: 'GeeksforGeeks',
-        currentRating: score,
-        maxRating: score,
-        contestsCount: 0,
-        solvedCount: totalSolved,
-        solvedByTopic: {
-          'Arrays': Math.round(totalSolved * 0.35),
-          'Strings': Math.round(totalSolved * 0.15),
-          'DP': Math.round(totalSolved * 0.15),
-          'Trees': Math.round(totalSolved * 0.15),
-          'Graphs': Math.round(totalSolved * 0.10),
-          'Math': Math.round(totalSolved * 0.10)
-        },
-        difficultyDistribution: {
-          Easy: Math.round(totalSolved * 0.50),
-          Medium: Math.round(totalSolved * 0.35),
-          Hard: Math.round(totalSolved * 0.15)
-        },
-        ratingHistory: [],
-        recentSubmissions: []
-      };
-    } catch (err) {
-      console.warn(`GFG fetch error: ${err.message}`);
-      return null;
     }
   }
 };

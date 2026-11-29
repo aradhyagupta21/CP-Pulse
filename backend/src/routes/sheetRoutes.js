@@ -34,22 +34,19 @@ router.post('/update', async (req, res) => {
     const updatedProgress = await dbHelper.upsertSheetProgress(userId, problemId, patternId, normalizedStatus);
 
     // Auto-update streak goals
-    if (patternId === 'potd' || patternId === 'gfg_potd') {
+    if (patternId === 'potd') {
       const goals = await dbHelper.getGoals(userId);
       const streakGoals = goals.filter(g => g.targetType === 'streak_count');
       if (streakGoals.length > 0) {
         const allProgress = await dbHelper.getSheetProgress(userId);
         
         for (const goal of streakGoals) {
-          const matchPattern = goal.platform === 'GFG' ? 'gfg_potd' : 'potd';
-          if (patternId === matchPattern) {
-            const filtered = allProgress.filter(p => p.patternId === matchPattern && p.status === 'solved');
-            const newStreak = calculateStreak(filtered);
-            await dbHelper.updateGoal(goal._id, { 
-              currentValue: newStreak, 
-              isCompleted: newStreak >= goal.targetValue 
-            });
-          }
+          const filtered = allProgress.filter(p => p.patternId === 'potd' && p.status === 'solved');
+          const newStreak = calculateStreak(filtered);
+          await dbHelper.updateGoal(goal._id, { 
+            currentValue: newStreak, 
+            isCompleted: newStreak >= goal.targetValue 
+          });
         }
       }
     }

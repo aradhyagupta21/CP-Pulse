@@ -42,8 +42,7 @@ router.post('/:userId', async (req, res) => {
       currentValue = platStat ? (platStat.currentRating || 0) : 0;
     } else if (targetType === 'streak_count') {
       const progress = await dbHelper.getSheetProgress(userId);
-      const patternToMatch = platform === 'GFG' ? 'gfg_potd' : 'potd';
-      const filteredProgress = progress.filter(p => p.patternId === patternToMatch && p.status === 'solved');
+      const filteredProgress = progress.filter(p => p.patternId === 'potd' && p.status === 'solved');
       currentValue = calculateStreak(filteredProgress);
     }
 

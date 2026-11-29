@@ -55,15 +55,6 @@ router.post('/:userId/sync', async (req, res) => {
       );
     }
 
-    // Sync GeeksforGeeks
-    if (user.gfgHandle) {
-      syncPromises.push(
-        apiService.fetchGeeksforGeeks(user.gfgHandle).then(data => {
-          if (data) return dbHelper.upsertStatistics(userId, 'GeeksforGeeks', data);
-        }).catch(err => console.error(`GFG Sync Failed: ${err.message}`))
-      );
-    }
-
     await Promise.all(syncPromises);
     
     // Fetch and return the updated statistics
@@ -85,8 +76,7 @@ router.post('/:userId/sync', async (req, res) => {
         updatedVal = platStat ? (platStat.currentRating || 0) : 0;
       } else if (goal.targetType === 'streak_count') {
         const progress = await dbHelper.getSheetProgress(userId);
-        const patternToMatch = goal.platform === 'GFG' ? 'gfg_potd' : 'potd';
-        const filteredProgress = progress.filter(p => p.patternId === patternToMatch && p.status === 'solved');
+        const filteredProgress = progress.filter(p => p.patternId === 'potd' && p.status === 'solved');
         updatedVal = calculateStreak(filteredProgress);
       }
       
