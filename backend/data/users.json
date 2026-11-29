@@ -28,11 +28,12 @@
       }
     ],
     "createdAt": "2026-06-10T15:28:38.261Z",
-    "updatedAt": "2026-11-29T14:24:31.803Z",
+    "updatedAt": "2026-11-29T14:58:20.647Z",
     "gfgHandle": "aradhyagupta2108",
-    "gfgStreak": 0,
+    "gfgStreak": 1,
     "gfgMaxStreak": 37,
-    "gfgTotalSolved": 114
+    "gfgTotalSolved": 115,
+    "gfgLastSyncedAt": "2026-11-29T14:58:20.647Z"
   },
   {
     "_id": "u_mq88sjrrcilas",
@@ -75,27 +76,28 @@
     "updatedAt": "2026-06-10T19:55:23.676Z"
   },
   {
-    "_id": "u_mtwkkjf9h5b0e",
+    "_id": "u_mx22w3c1uaevm",
     "username": "aradhyagupta",
     "email": "aradhyaaagupta@gmail.com",
     "phone": "",
     "password": "7141638d9d8749b09358be1d2050c20951a7d3b56c95b5511a6850ce8c929698",
     "fullName": "Aradhya Gupta",
-    "location": "Lucknow, India",
-    "college": "Institute of Engineering and Technology",
+    "location": "Lucknow",
+    "college": "Insititute of Engineering and Technology, Lucknow",
     "branch": "Computer Science Engineering",
-    "graduationYear": "2028",
-    "cgpa": "9.61",
+    "graduationYear": "",
+    "cgpa": "",
     "codeforcesHandle": "GuptaAradhya",
     "codechefHandle": "fair_joy_77",
     "leetcodeHandle": "aradhyagupta2108",
-    "friends": [],
-    "credentials": [],
-    "createdAt": "2026-09-11T06:22:46.101Z",
-    "updatedAt": "2026-11-29T14:31:24.612Z",
     "gfgHandle": "aradhyagupta2108",
     "gfgStreak": 1,
     "gfgMaxStreak": 37,
-    "gfgTotalSolved": 115
+    "gfgTotalSolved": 115,
+    "gfgLastSyncedAt": "2026-11-29T16:54:39.285Z",
+    "friends": [],
+    "credentials": [],
+    "createdAt": "2026-11-29T16:53:36.098Z",
+    "updatedAt": "2026-11-29T16:54:39.285Z"
   }
 ]

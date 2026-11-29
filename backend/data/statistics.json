@@ -4244,9 +4244,9 @@
         ]
       }
     ],
-    "lastUpdated": "2026-11-29T14:24:21.674Z",
+    "lastUpdated": "2026-11-29T14:58:10.192Z",
     "createdAt": "2026-06-10T15:28:50.461Z",
-    "updatedAt": "2026-11-29T14:24:21.674Z"
+    "updatedAt": "2026-11-29T14:58:10.192Z"
   },
   {
     "_id": "s_mq884l27m2n28",
@@ -4386,9 +4386,9 @@
       }
     ],
     "recentSubmissions": [],
-    "lastUpdated": "2026-11-29T14:24:21.740Z",
+    "lastUpdated": "2026-11-29T14:58:10.360Z",
     "createdAt": "2026-06-10T15:28:51.103Z",
-    "updatedAt": "2026-11-29T14:24:21.740Z"
+    "updatedAt": "2026-11-29T14:58:10.360Z"
   },
   {
     "_id": "s_mq884l3ypnn82",
@@ -6806,9 +6806,9 @@
         ]
       }
     ],
-    "lastUpdated": "2026-11-29T14:24:22.291Z",
+    "lastUpdated": "2026-11-29T14:58:11.103Z",
     "createdAt": "2026-06-10T15:28:51.166Z",
-    "updatedAt": "2026-11-29T14:24:22.291Z"
+    "updatedAt": "2026-11-29T14:58:11.103Z"
   },
   {
     "_id": "s_mq88vgd1695uk",
@@ -8615,9 +8615,9 @@
         ]
       }
     ],
-    "lastUpdated": "2026-11-29T14:24:24.715Z",
+    "lastUpdated": "2026-11-29T14:58:13.619Z",
     "createdAt": "2026-06-10T15:49:44.725Z",
-    "updatedAt": "2026-11-29T14:24:24.715Z"
+    "updatedAt": "2026-11-29T14:58:13.619Z"
   },
   {
     "_id": "s_mq88vhbhyh2yt",
@@ -13092,9 +13092,9 @@
         ]
       }
     ],
-    "lastUpdated": "2026-11-29T14:24:25.358Z",
+    "lastUpdated": "2026-11-29T14:58:14.538Z",
     "createdAt": "2026-06-10T15:49:45.965Z",
-    "updatedAt": "2026-11-29T14:24:25.358Z"
+    "updatedAt": "2026-11-29T14:58:14.538Z"
   },
   {
     "_id": "s_mq88vhojjtyav",
@@ -13360,9 +13360,9 @@
       }
     ],
     "recentSubmissions": [],
-    "lastUpdated": "2026-11-29T14:24:24.799Z",
+    "lastUpdated": "2026-11-29T14:58:13.607Z",
     "createdAt": "2026-06-10T15:49:46.435Z",
-    "updatedAt": "2026-11-29T14:24:24.799Z"
+    "updatedAt": "2026-11-29T14:58:13.607Z"
   },
   {
     "_id": "s_mq8aqxm4l5yia",
@@ -15169,9 +15169,9 @@
         ]
       }
     ],
-    "lastUpdated": "2026-11-29T14:24:27.798Z",
+    "lastUpdated": "2026-11-29T14:58:17.253Z",
     "createdAt": "2026-06-10T16:42:13.036Z",
-    "updatedAt": "2026-11-29T14:24:27.798Z"
+    "updatedAt": "2026-11-29T14:58:17.253Z"
   },
   {
     "_id": "s_mq8aqykhkpeen",
@@ -19646,9 +19646,9 @@
         ]
       }
     ],
-    "lastUpdated": "2026-11-29T14:24:28.384Z",
+    "lastUpdated": "2026-11-29T14:58:17.773Z",
     "createdAt": "2026-06-10T16:42:14.273Z",
-    "updatedAt": "2026-11-29T14:24:28.384Z"
+    "updatedAt": "2026-11-29T14:58:17.773Z"
   },
   {
     "_id": "s_mq8aqyv3hsung",
@@ -19914,155 +19914,13 @@
       }
     ],
     "recentSubmissions": [],
-    "lastUpdated": "2026-11-29T14:24:28.128Z",
+    "lastUpdated": "2026-11-29T14:58:17.115Z",
     "createdAt": "2026-06-10T16:42:14.656Z",
-    "updatedAt": "2026-11-29T14:24:28.128Z"
+    "updatedAt": "2026-11-29T14:58:17.115Z"
   },
   {
-    "_id": "s_mtwkkt1sj2q3y",
-    "userId": "u_mtwkkjf9h5b0e",
-    "platform": "CodeChef",
-    "currentRating": 1416,
-    "maxRating": 1433,
-    "contestsCount": 16,
-    "solvedCount": 59,
-    "solvedByTopic": {
-      "Arrays": 24,
-      "Graphs": 3,
-      "DP": 6,
-      "Trees": 3,
-      "Greedy": 9,
-      "Binary Search": 6,
-      "Math": 6,
-      "Strings": 3
-    },
-    "difficultyDistribution": {
-      "Easy": 35,
-      "Medium": 18,
-      "Hard": 6
-    },
-    "ratingHistory": [
-      {
-        "contestName": "Starters 205 (Rated)",
-        "rating": 1103,
-        "rank": 6568,
-        "date": "2025-09-24T16:30:06.000Z",
-        "ratingChange": -397
-      },
-      {
-        "contestName": "Starters 206 (Rated)",
-        "rating": 1213,
-        "rank": 4258,
-        "date": "2025-10-01T16:30:06.000Z",
-        "ratingChange": 110
-      },
-      {
-        "contestName": "Starters 207 (Rated)",
-        "rating": 1249,
-        "rank": 7511,
-        "date": "2025-10-08T16:30:06.000Z",
-        "ratingChange": 36
-      },
-      {
-        "contestName": "Starters 208 (Rated)",
-        "rating": 1298,
-        "rank": 7565,
-        "date": "2025-10-15T16:30:06.000Z",
-        "ratingChange": 49
-      },
-      {
-        "contestName": "Starters 209 (Rated)",
-        "rating": 1388,
-        "rank": 743,
-        "date": "2025-10-22T16:30:06.000Z",
-        "ratingChange": 90
-      },
-      {
-        "contestName": "Starters 210 (Rated)",
-        "rating": 1423,
-        "rank": 3081,
-        "date": "2025-10-29T16:30:06.000Z",
-        "ratingChange": 35
-      },
-      {
-        "contestName": "Starters 213 (Rated)",
-        "rating": 1433,
-        "rank": 1518,
-        "date": "2025-11-19T16:30:04.000Z",
-        "ratingChange": 10
-      },
-      {
-        "contestName": "Starters 216 (Rated)",
-        "rating": 1427,
-        "rank": 1733,
-        "date": "2025-12-10T16:30:04.000Z",
-        "ratingChange": -6
-      },
-      {
-        "contestName": "Starters 221 (Rated)",
-        "rating": 1430,
-        "rank": 2047,
-        "date": "2026-01-14T16:30:04.000Z",
-        "ratingChange": 3
-      },
-      {
-        "contestName": "Starters 222 (Rated)",
-        "rating": 1411,
-        "rank": 3417,
-        "date": "2026-01-21T16:30:04.000Z",
-        "ratingChange": -19
-      },
-      {
-        "contestName": "Starters 224 (Rated)",
-        "rating": 1380,
-        "rank": 3864,
-        "date": "2026-02-04T16:30:04.000Z",
-        "ratingChange": -31
-      },
-      {
-        "contestName": "Starters 225 (Rated)",
-        "rating": 1418,
-        "rank": 2970,
-        "date": "2026-02-11T16:30:06.000Z",
-        "ratingChange": 38
-      },
-      {
-        "contestName": "Starters 226 (Rated)",
-        "rating": 1412,
-        "rank": 3003,
-        "date": "2026-02-18T16:30:04.000Z",
-        "ratingChange": -6
-      },
-      {
-        "contestName": "Starters 230 (Rated)",
-        "rating": 1393,
-        "rank": 3502,
-        "date": "2026-03-18T16:30:04.000Z",
-        "ratingChange": -19
-      },
-      {
-        "contestName": "Starters 231 (Rated)",
-        "rating": 1398,
-        "rank": 7095,
-        "date": "2026-03-25T16:30:06.000Z",
-        "ratingChange": 5
-      },
-      {
-        "contestName": "Starters 243 (Rated)",
-        "rating": 1416,
-        "rank": 2375,
-        "date": "2026-06-17T16:30:06.000Z",
-        "ratingChange": 18
-      }
-    ],
-    "recentSubmissions": [],
-    "lastUpdated": "2026-11-29T14:30:53.133Z",
-    "createdAt": "2026-09-11T06:22:58.576Z",
-    "updatedAt": "2026-11-29T14:30:53.133Z"
-  },
-  {
-    "_id": "s_mtwkktt0t55pf",
-    "userId": "u_mtwkkjf9h5b0e",
+    "_id": "s_mx22x4w0cduhy",
+    "userId": "u_mx22w3c1uaevm",
     "platform": "LeetCode",
     "currentRating": 0,
     "maxRating": 0,
@@ -21266,13 +21124,155 @@
         ]
       }
     ],
-    "lastUpdated": "2026-11-29T14:30:52.751Z",
-    "createdAt": "2026-09-11T06:22:59.556Z",
-    "updatedAt": "2026-11-29T14:30:52.751Z"
+    "lastUpdated": "2026-11-29T16:54:24.768Z",
+    "createdAt": "2026-11-29T16:54:24.768Z",
+    "updatedAt": "2026-11-29T16:54:24.768Z"
   },
   {
-    "_id": "s_mtwkktulr0aeb",
-    "userId": "u_mtwkkjf9h5b0e",
+    "_id": "s_mx22x538m7dyp",
+    "userId": "u_mx22w3c1uaevm",
+    "platform": "CodeChef",
+    "currentRating": 1416,
+    "maxRating": 1433,
+    "contestsCount": 16,
+    "solvedCount": 59,
+    "solvedByTopic": {
+      "Arrays": 24,
+      "Graphs": 3,
+      "DP": 6,
+      "Trees": 3,
+      "Greedy": 9,
+      "Binary Search": 6,
+      "Math": 6,
+      "Strings": 3
+    },
+    "difficultyDistribution": {
+      "Easy": 35,
+      "Medium": 18,
+      "Hard": 6
+    },
+    "ratingHistory": [
+      {
+        "contestName": "Starters 205 (Rated)",
+        "rating": 1103,
+        "rank": 6568,
+        "date": "2025-09-24T16:30:06.000Z",
+        "ratingChange": -397
+      },
+      {
+        "contestName": "Starters 206 (Rated)",
+        "rating": 1213,
+        "rank": 4258,
+        "date": "2025-10-01T16:30:06.000Z",
+        "ratingChange": 110
+      },
+      {
+        "contestName": "Starters 207 (Rated)",
+        "rating": 1249,
+        "rank": 7511,
+        "date": "2025-10-08T16:30:06.000Z",
+        "ratingChange": 36
+      },
+      {
+        "contestName": "Starters 208 (Rated)",
+        "rating": 1298,
+        "rank": 7565,
+        "date": "2025-10-15T16:30:06.000Z",
+        "ratingChange": 49
+      },
+      {
+        "contestName": "Starters 209 (Rated)",
+        "rating": 1388,
+        "rank": 743,
+        "date": "2025-10-22T16:30:06.000Z",
+        "ratingChange": 90
+      },
+      {
+        "contestName": "Starters 210 (Rated)",
+        "rating": 1423,
+        "rank": 3081,
+        "date": "2025-10-29T16:30:06.000Z",
+        "ratingChange": 35
+      },
+      {
+        "contestName": "Starters 213 (Rated)",
+        "rating": 1433,
+        "rank": 1518,
+        "date": "2025-11-19T16:30:04.000Z",
+        "ratingChange": 10
+      },
+      {
+        "contestName": "Starters 216 (Rated)",
+        "rating": 1427,
+        "rank": 1733,
+        "date": "2025-12-10T16:30:04.000Z",
+        "ratingChange": -6
+      },
+      {
+        "contestName": "Starters 221 (Rated)",
+        "rating": 1430,
+        "rank": 2047,
+        "date": "2026-01-14T16:30:04.000Z",
+        "ratingChange": 3
+      },
+      {
+        "contestName": "Starters 222 (Rated)",
+        "rating": 1411,
+        "rank": 3417,
+        "date": "2026-01-21T16:30:04.000Z",
+        "ratingChange": -19
+      },
+      {
+        "contestName": "Starters 224 (Rated)",
+        "rating": 1380,
+        "rank": 3864,
+        "date": "2026-02-04T16:30:04.000Z",
+        "ratingChange": -31
+      },
+      {
+        "contestName": "Starters 225 (Rated)",
+        "rating": 1418,
+        "rank": 2970,
+        "date": "2026-02-11T16:30:06.000Z",
+        "ratingChange": 38
+      },
+      {
+        "contestName": "Starters 226 (Rated)",
+        "rating": 1412,
+        "rank": 3003,
+        "date": "2026-02-18T16:30:04.000Z",
+        "ratingChange": -6
+      },
+      {
+        "contestName": "Starters 230 (Rated)",
+        "rating": 1393,
+        "rank": 3502,
+        "date": "2026-03-18T16:30:04.000Z",
+        "ratingChange": -19
+      },
+      {
+        "contestName": "Starters 231 (Rated)",
+        "rating": 1398,
+        "rank": 7095,
+        "date": "2026-03-25T16:30:06.000Z",
+        "ratingChange": 5
+      },
+      {
+        "contestName": "Starters 243 (Rated)",
+        "rating": 1416,
+        "rank": 2375,
+        "date": "2026-06-17T16:30:06.000Z",
+        "ratingChange": 18
+      }
+    ],
+    "recentSubmissions": [],
+    "lastUpdated": "2026-11-29T16:54:25.028Z",
+    "createdAt": "2026-11-29T16:54:25.028Z",
+    "updatedAt": "2026-11-29T16:54:25.028Z"
+  },
+  {
+    "_id": "s_mx22x5cas7hos",
+    "userId": "u_mx22w3c1uaevm",
     "platform": "Codeforces",
     "currentRating": 922,
     "maxRating": 1059,
@@ -23686,13 +23686,13 @@
         ]
       }
     ],
-    "lastUpdated": "2026-11-29T14:30:53.542Z",
-    "createdAt": "2026-09-11T06:22:59.613Z",
-    "updatedAt": "2026-11-29T14:30:53.542Z"
+    "lastUpdated": "2026-11-29T16:54:25.354Z",
+    "createdAt": "2026-11-29T16:54:25.354Z",
+    "updatedAt": "2026-11-29T16:54:25.354Z"
   },
   {
-    "_id": "s_mtx6yaeqj0vfp",
-    "userId": "u_mtwkkjf9h5b0e",
+    "_id": "s_mx22x60nxqegg",
+    "userId": "u_mx22w3c1uaevm",
     "platform": "GeeksforGeeks",
     "currentRating": 505,
     "maxRating": 505,
@@ -23713,8 +23713,8 @@
     },
     "ratingHistory": [],
     "recentSubmissions": [],
-    "lastUpdated": "2026-11-29T14:30:54.087Z",
-    "createdAt": "2026-09-11T16:49:19.154Z",
-    "updatedAt": "2026-11-29T14:30:54.087Z"
+    "lastUpdated": "2026-11-29T16:54:26.231Z",
+    "createdAt": "2026-11-29T16:54:26.231Z",
+    "updatedAt": "2026-11-29T16:54:26.231Z"
   }
 ]
