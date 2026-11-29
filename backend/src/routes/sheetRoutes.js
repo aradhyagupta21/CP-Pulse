@@ -1,5 +1,5 @@
 import express from 'express';
-import { dbHelper } from '../config/dbHelper.js';
+import { dbHelper, normalizeSheetStatus } from '../config/dbHelper.js';
 import { calculateStreak } from '../utils/streakCalculator.js';
 
 const router = express.Router();
@@ -24,7 +24,14 @@ router.post('/update', async (req, res) => {
       return res.status(400).json({ error: 'Missing required fields' });
     }
 
-    const updatedProgress = await dbHelper.upsertSheetProgress(userId, problemId, patternId, status);
+    let normalizedStatus;
+    try {
+      normalizedStatus = normalizeSheetStatus(status);
+    } catch (validationErr) {
+      return res.status(400).json({ error: validationErr.message });
+    }
+
+    const updatedProgress = await dbHelper.upsertSheetProgress(userId, problemId, patternId, normalizedStatus);
 
     // Auto-update streak goals
     if (patternId === 'potd' || patternId === 'gfg_potd') {

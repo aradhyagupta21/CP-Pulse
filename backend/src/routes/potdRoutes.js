@@ -1,5 +1,7 @@
 import express from 'express';
 import axios from 'axios';
+import { dbHelper } from '../config/dbHelper.js';
+import { fetchGfgProfileMetrics } from '../utils/gfgParser.js';
 
 const router = express.Router();
 
@@ -69,7 +71,79 @@ router.get('/gfg', async (req, res) => {
   }
 });
 
-import { dbHelper } from '../config/dbHelper.js';
+export const resolveGfgHandle = (user) => {
+  if (!user) return '';
+  let gfgHandle = user.gfgHandle;
+  if (!gfgHandle && Array.isArray(user.credentials)) {
+    const gfgCred = user.credentials.find(c => c.platform === 'GeeksforGeeks' || c.platform === 'GFG');
+    if (gfgCred?.handle) gfgHandle = gfgCred.handle;
+  }
+  return gfgHandle || user.leetcodeHandle || user.username || '';
+};
+
+export const syncGfgUserStats = async (user, {
+  httpGet = axios.get,
+  db = dbHelper,
+  hasLocalToday = false
+} = {}) => {
+  const savedStreak = typeof user?.gfgStreak === 'number' ? user.gfgStreak : null;
+  const savedMaxStreak = typeof user?.gfgMaxStreak === 'number' ? user.gfgMaxStreak : null;
+  const savedTotalSolved = typeof user?.gfgTotalSolved === 'number' ? user.gfgTotalSolved : null;
+
+  const gfgHandle = resolveGfgHandle(user);
+  if (!gfgHandle) {
+    return {
+      streak: savedStreak,
+      maxStreak: savedMaxStreak,
+      totalSolved: savedTotalSolved,
+      todaySolved: hasLocalToday,
+      success: false
+    };
+  }
+
+  const fetchResult = await fetchGfgProfileMetrics(gfgHandle, httpGet);
+  if (!fetchResult.success || !fetchResult.metrics) {
+    return {
+      streak: savedStreak,
+      maxStreak: savedMaxStreak,
+      totalSolved: savedTotalSolved,
+      todaySolved: hasLocalToday,
+      success: false
+    };
+  }
+
+  const m = fetchResult.metrics;
+  const currentVal = m.currentStreak ?? savedStreak;
+  const totalVal = m.podCorrectSubmissions ?? m.totalSolved ?? savedTotalSolved;
+  const maxCandidates = [m.longestStreak, currentVal, savedMaxStreak].filter(
+    (v) => typeof v === 'number'
+  );
+  const maxVal = maxCandidates.length > 0 ? Math.max(...maxCandidates) : null;
+
+  const updates = {};
+  if (currentVal !== null && user.gfgStreak !== currentVal) {
+    updates.gfgStreak = currentVal;
+  }
+  if (maxVal !== null && user.gfgMaxStreak !== maxVal) {
+    updates.gfgMaxStreak = maxVal;
+  }
+  if (totalVal !== null && user.gfgTotalSolved !== totalVal) {
+    updates.gfgTotalSolved = totalVal;
+  }
+
+  if (Object.keys(updates).length > 0 && db?.updateUser) {
+    updates.gfgLastSyncedAt = new Date();
+    await db.updateUser(user._id, updates);
+  }
+
+  return {
+    streak: currentVal,
+    maxStreak: maxVal,
+    totalSolved: totalVal,
+    todaySolved: (typeof m.currentStreak === 'number' && m.currentStreak > 0) || hasLocalToday,
+    success: true
+  };
+};
 
 // GET /api/potd/user-stats/:userId
 // Automatically fetches LC and GFG POTD streak and total POTD solved count
@@ -81,7 +155,13 @@ router.get('/user-stats/:userId', async (req, res) => {
     }
 
     let lcStats = { streak: 0, totalSolved: 0, todaySolved: false };
-    let gfgStats = { streak: 0, maxStreak: 0, totalSolved: 0, todaySolved: false };
+    let gfgStats = {
+      streak: typeof user.gfgStreak === 'number' ? user.gfgStreak : null,
+      maxStreak: typeof user.gfgMaxStreak === 'number' ? user.gfgMaxStreak : null,
+      totalSolved: typeof user.gfgTotalSolved === 'number' ? user.gfgTotalSolved : null,
+      todaySolved: false,
+      success: false
+    };
 
     // 1. Fetch LeetCode POTD Streak & Total POTD Solved automatically
     if (user.leetcodeHandle) {
@@ -213,106 +293,22 @@ router.get('/user-stats/:userId', async (req, res) => {
     }
 
     // 2. Fetch GeeksforGeeks Streak & Total Solved automatically
-    let gfgHandle = user.gfgHandle;
-    if (!gfgHandle && Array.isArray(user.credentials)) {
-      const gfgCred = user.credentials.find(c => c.platform === 'GeeksforGeeks' || c.platform === 'GFG');
-      if (gfgCred?.handle) gfgHandle = gfgCred.handle;
-    }
-    if (!gfgHandle) gfgHandle = user.leetcodeHandle || user.username;
+    try {
+      const sheetProgress = await dbHelper.getSheetProgress(req.params.userId);
+      const gfgProgress = sheetProgress.filter(p => p.patternId === 'gfg_potd' && p.status === 'solved');
+      const todayStr = new Date().toISOString().split('T')[0];
+      const hasLocalToday = gfgProgress.some(p => {
+        const dateStr = p.updatedAt ? new Date(p.updatedAt).toISOString().split('T')[0] : '';
+        return dateStr === todayStr;
+      });
 
-    if (gfgHandle) {
-      try {
-        const urlsToTry = [
-          `https://www.geeksforgeeks.org/user/${gfgHandle}/`,
-          `https://www.geeksforgeeks.org/profile/${gfgHandle}`
-        ];
-        
-        let gfgRes = null;
-        for (const url of urlsToTry) {
-          gfgRes = await axios.get(url, {
-            headers: {
-              'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
-              'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
-            },
-            timeout: 8000
-          }).catch(() => null);
-
-          if (gfgRes?.data && typeof gfgRes.data === 'string' && (gfgRes.data.includes('pod_') || gfgRes.data.includes('total_problems_solved'))) {
-            break;
-          }
-        }
-
-        const sheetProgress = await dbHelper.getSheetProgress(req.params.userId);
-        const gfgProgress = sheetProgress.filter(p => p.patternId === 'gfg_potd' && p.status === 'solved');
-        const todayStr = new Date().toISOString().split('T')[0];
-        const hasLocalToday = gfgProgress.some(p => {
-          const dateStr = p.updatedAt ? new Date(p.updatedAt).toISOString().split('T')[0] : '';
-          return dateStr === todayStr;
-        });
-
-        if (gfgRes?.data) {
-          const html = typeof gfgRes.data === 'string' 
-            ? gfgRes.data.replace(/\\"/g, '"').replace(/\\\\/g, '\\')
-            : JSON.stringify(gfgRes.data);
-          
-          let totalSolved = 0;
-          let currentStreak = 0;
-          let longestStreak = 0;
-          let podCorrectSubmissions = 0;
-
-          const totalSolvedMatch = html.match(/"total_problems_solved"\s*:\s*(\d+)/);
-          if (totalSolvedMatch) totalSolved = parseInt(totalSolvedMatch[1], 10);
-
-          const currStreakMatch = html.match(/"pod_solved_current_streak"\s*:\s*(\d+)/);
-          if (currStreakMatch) currentStreak = parseInt(currStreakMatch[1], 10);
-
-          const longStreakMatch = html.match(/"pod_solved_longest_streak"\s*:\s*(\d+)/);
-          if (longStreakMatch) longestStreak = parseInt(longStreakMatch[1], 10);
-
-          const podSolvedMatch = html.match(/"pod_correct_submissions_count"\s*:\s*(\d+)/);
-          if (podSolvedMatch) podCorrectSubmissions = parseInt(podSolvedMatch[1], 10);
-
-          const currentVal = currStreakMatch ? currentStreak : (gfgProgress.length || 0);
-          const maxVal = Math.max(longestStreak, currentVal, user.gfgMaxStreak || 0);
-          const totalVal = podCorrectSubmissions || totalSolved || gfgProgress.length || 0;
-
-          if (
-            user.gfgStreak !== currentVal ||
-            (user.gfgMaxStreak || 0) !== maxVal ||
-            (user.gfgTotalSolved || 0) !== totalVal
-          ) {
-            await dbHelper.updateUser(user._id, {
-              gfgStreak: currentVal,
-              gfgMaxStreak: maxVal,
-              gfgTotalSolved: totalVal
-            });
-          }
-
-          gfgStats = {
-            streak: currentVal,
-            maxStreak: maxVal,
-            totalSolved: totalVal,
-            todaySolved: currentStreak > 0 || hasLocalToday
-          };
-        } else {
-          const fallbackStreak = user.gfgStreak || gfgProgress.length || 0;
-          gfgStats = {
-            streak: fallbackStreak,
-            maxStreak: Math.max(user.gfgMaxStreak || 0, fallbackStreak),
-            totalSolved: user.gfgTotalSolved || gfgProgress.length || 0,
-            todaySolved: hasLocalToday
-          };
-        }
-      } catch (gfgErr) {
-        console.warn('GFG automatic streak fetch error:', gfgErr.message);
-        const fallbackStreak = user.gfgStreak || 0;
-        gfgStats = {
-          streak: fallbackStreak,
-          maxStreak: Math.max(user.gfgMaxStreak || 0, fallbackStreak),
-          totalSolved: user.gfgTotalSolved || 0,
-          todaySolved: false
-        };
-      }
+      gfgStats = await syncGfgUserStats(user, {
+        httpGet: axios.get,
+        db: dbHelper,
+        hasLocalToday
+      });
+    } catch (gfgErr) {
+      console.warn('GFG automatic streak fetch error:', gfgErr.message);
     }
 
     res.json({

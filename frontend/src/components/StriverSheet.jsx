@@ -35,7 +35,7 @@ export default function StriverSheet({ currentUser }) {
         .then(res => {
           const p = {};
           res.data.forEach(item => {
-            if (item.patternId === 'striver-a2z' && item.status === 'Solved') {
+            if (item.patternId === 'striver-a2z' && (item.status || '').toLowerCase() === 'solved') {
               p[item.problemId] = true;
             }
           });
@@ -49,7 +49,7 @@ export default function StriverSheet({ currentUser }) {
     if (!currentUser) return;
     
     const isCompleted = progress[topic];
-    const newStatus = isCompleted ? 'Unsolved' : 'Solved';
+    const newStatus = isCompleted ? 'unsolved' : 'solved';
     
     // optimistic update
     setProgress(prev => ({ ...prev, [topic]: !isCompleted }));

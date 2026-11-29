@@ -30,11 +30,7 @@ export default function Dashboard({ currentUser, stats, goals, onSync, isLoading
   const [editLocation, setEditLocation] = useState('');
   const [editCollege, setEditCollege] = useState('');
   const [editBranch, setEditBranch] = useState('');
-  const [editGraduationYear, setEditGraduationYear] = useState('');
-  const [editCgpa, setEditCgpa] = useState('');
   const [editEmail, setEditEmail] = useState('');
-  const [editCountryCode, setEditCountryCode] = useState('+91');
-  const [editPhone, setEditPhone] = useState('');
   const [isSavingHandles, setIsSavingHandles] = useState(false);
 
   const [showGuidelinesModal, setShowGuidelinesModal] = useState(false);
@@ -187,18 +183,7 @@ export default function Dashboard({ currentUser, stats, goals, onSync, isLoading
     setEditLocation(currentUser?.location || '');
     setEditCollege(currentUser?.college || '');
     setEditBranch(currentUser?.branch || '');
-    setEditGraduationYear(currentUser?.graduationYear || '');
-    setEditCgpa(currentUser?.cgpa || '');
     setEditEmail(currentUser?.email || '');
-    let cCode = '+91';
-    let pNum = currentUser?.phone || '';
-    if (pNum && pNum.includes(' ')) {
-      const parts = pNum.split(' ');
-      cCode = parts[0];
-      pNum = parts.slice(1).join(' ');
-    }
-    setEditCountryCode(cCode);
-    setEditPhone(pNum);
     setError('');
     setShowMyProfileModal(false);
     setShowPasswordModal(false);
@@ -213,13 +198,10 @@ export default function Dashboard({ currentUser, stats, goals, onSync, isLoading
       const res = await axios.put(`${BACKEND_URL}/users/${currentUser._id}`, {
         username: editUsername.trim(),
         email: editEmail.trim(),
-        phone: editPhone.trim() ? `${editCountryCode} ${editPhone.trim()}` : '',
         fullName: editFullName.trim(),
         location: editLocation.trim(),
         college: editCollege.trim(),
         branch: editBranch.trim(),
-        graduationYear: editGraduationYear.trim(),
-        cgpa: editCgpa.trim(),
         codeforcesHandle: editCfHandle.trim(),
         codechefHandle: editCcHandle.trim(),
         leetcodeHandle: editLcHandle.trim(),
@@ -420,15 +402,9 @@ export default function Dashboard({ currentUser, stats, goals, onSync, isLoading
                   <span className="text-slate-200 font-medium break-words">{currentUser.username || '—'}</span>
                 </div>
                 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 border-b border-slate-800/50 pb-3">
-                  <div className="grid grid-cols-[100px_1fr] sm:grid-cols-[120px_1fr] gap-4 items-start">
-                    <span className="text-slate-500 text-sm pt-0.5">Branch</span>
-                    <span className="text-slate-200 font-medium break-words">{currentUser.branch || '—'}</span>
-                  </div>
-                  <div className="grid grid-cols-[100px_1fr] sm:grid-cols-[120px_1fr] gap-4 items-start">
-                    <span className="text-slate-500 text-sm pt-0.5">CGPA</span>
-                    <span className="text-slate-200 font-medium break-words">{currentUser.cgpa || '—'}</span>
-                  </div>
+                <div className="grid grid-cols-[100px_1fr] sm:grid-cols-[120px_1fr] gap-4 items-start border-b border-slate-800/50 pb-3">
+                  <span className="text-slate-500 text-sm pt-0.5">Branch</span>
+                  <span className="text-slate-200 font-medium break-words">{currentUser.branch || '—'}</span>
                 </div>
 
                 <div className="grid grid-cols-[100px_1fr] sm:grid-cols-[120px_1fr] gap-4 items-start border-b border-slate-800/50 pb-3">
@@ -436,16 +412,8 @@ export default function Dashboard({ currentUser, stats, goals, onSync, isLoading
                   <span className="text-slate-200 font-medium break-words">{currentUser.college || '—'}</span>
                 </div>
                 <div className="grid grid-cols-[100px_1fr] sm:grid-cols-[120px_1fr] gap-4 items-start border-b border-slate-800/50 pb-3">
-                  <span className="text-slate-500 text-sm pt-0.5">Grad Year</span>
-                  <span className="text-slate-200 font-medium break-words">{currentUser.graduationYear || '—'}</span>
-                </div>
-                <div className="grid grid-cols-[100px_1fr] sm:grid-cols-[120px_1fr] gap-4 items-start border-b border-slate-800/50 pb-3">
                   <span className="text-slate-500 text-sm pt-0.5">Email</span>
                   <span className="text-slate-200 font-medium break-words">{currentUser.email || '—'}</span>
-                </div>
-                <div className="grid grid-cols-[100px_1fr] sm:grid-cols-[120px_1fr] gap-4 items-start border-b border-slate-800/50 pb-3">
-                  <span className="text-slate-500 text-sm pt-0.5">Phone</span>
-                  <span className="text-slate-200 font-medium break-words">{currentUser.phone || '—'}</span>
                 </div>
                 <div className="grid grid-cols-[100px_1fr] sm:grid-cols-[120px_1fr] gap-4 items-start">
                   <span className="text-slate-500 text-sm pt-0.5">Location</span>
@@ -515,30 +483,6 @@ export default function Dashboard({ currentUser, stats, goals, onSync, isLoading
                     />
                   </div>
                   <div className="space-y-1">
-                    <label className="text-xs font-semibold text-slate-500">Phone Number</label>
-                    <div className="flex gap-2">
-                      <select
-                        value={editCountryCode}
-                        onChange={(e) => setEditCountryCode(e.target.value)}
-                        className="w-1/3 bg-[#110e1b] border border-slate-800/80 px-3 py-2 rounded-lg text-slate-100 outline-none focus:border-royal/20 appearance-none"
-                      >
-                        <option value="+91">+91 (India)</option>
-                        <option value="+1">+1 (USA/CAN)</option>
-                        <option value="+44">+44 (UK)</option>
-                        <option value="+61">+61 (AUS)</option>
-                        <option value="+86">+86 (CN)</option>
-                        <option value="+81">+81 (JP)</option>
-                      </select>
-                      <input 
-                        type="tel" 
-                        value={editPhone} 
-                        onChange={(e) => setEditPhone(e.target.value)}
-                        className="w-2/3 bg-[#110e1b] border border-slate-800/80 px-3 py-2 rounded-lg text-slate-100 outline-none focus:border-royal/20"
-                        placeholder="Enter phone number"
-                      />
-                    </div>
-                  </div>
-                  <div className="space-y-1">
                     <label className="text-xs font-semibold text-slate-500">Branch</label>
                     <select 
                       value={editBranch && !["", "Computer Science Engineering", "Information Technology", "AI/ML", "Electronics and Communication Engineering", "Electrical Engineering", "Mechanical Engineering", "Chemical Engineering", "Civil Engineering"].includes(editBranch) ? "Other" : editBranch}
@@ -565,30 +509,6 @@ export default function Dashboard({ currentUser, stats, goals, onSync, isLoading
                         className="w-full mt-2 bg-[#110e1b] border border-slate-800/80 px-3 py-2 rounded-lg text-slate-100 outline-none focus:border-royal/20"
                       />
                     ) : null}
-                  </div>
-                  <div className="space-y-1">
-                    <label className="text-xs font-semibold text-slate-500">Graduation Year</label>
-                    <select 
-                      value={editGraduationYear} 
-                      onChange={(e) => setEditGraduationYear(e.target.value)}
-                      className="w-full bg-[#110e1b] border border-slate-800/80 px-3 py-2 rounded-lg text-slate-100 outline-none focus:border-royal/20 appearance-none"
-                    >
-                      <option value="" disabled>Select Year</option>
-                      {Array.from({length: 6}, (_, i) => new Date().getFullYear() + i).map(year => (
-                        <option key={year} value={year}>{year}</option>
-                      ))}
-                    </select>
-                  </div>
-                  <div className="space-y-1">
-                    <label className="text-xs font-semibold text-slate-500">CGPA</label>
-                    <input 
-                      type="number" 
-                      step="0.01"
-                      value={editCgpa} 
-                      onChange={(e) => setEditCgpa(e.target.value)}
-                      placeholder="0.00"
-                      className="w-full bg-[#110e1b] border border-slate-800/80 px-3 py-2 rounded-lg text-slate-100 outline-none focus:border-royal/20"
-                    />
                   </div>
                 </div>
 

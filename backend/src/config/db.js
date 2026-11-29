@@ -22,5 +22,5 @@ export const connectDB = async () => {
 };
 
 export const checkMongoConnection = () => {
-  return isMongoConnected;
+  return isMongoConnected && mongoose.connection.readyState === 1;
 };

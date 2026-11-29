@@ -35,6 +35,19 @@ initFile(GOALS_FILE);
 initFile(SIMULATIONS_FILE);
 initFile(SHEET_FILE);
 
+const VALID_SHEET_STATUSES = ['solved', 'revisit', 'unsolved'];
+
+export const normalizeSheetStatus = (status) => {
+  if (typeof status !== 'string') {
+    throw new Error(`Invalid status. Expected one of: ${VALID_SHEET_STATUSES.join(', ')}`);
+  }
+  const normalized = status.trim().toLowerCase();
+  if (!VALID_SHEET_STATUSES.includes(normalized)) {
+    throw new Error(`Invalid status "${status}". Expected one of: ${VALID_SHEET_STATUSES.join(', ')}`);
+  }
+  return normalized;
+};
+
 const readJSON = (filePath) => {
   try {
     return JSON.parse(fs.readFileSync(filePath, 'utf-8'));
@@ -117,6 +130,11 @@ export const dbHelper = {
         codeforcesHandle: userData.codeforcesHandle || '',
         codechefHandle: userData.codechefHandle || '',
         leetcodeHandle: userData.leetcodeHandle || '',
+        gfgHandle: userData.gfgHandle || '',
+        gfgStreak: userData.gfgStreak ?? null,
+        gfgMaxStreak: userData.gfgMaxStreak ?? null,
+        gfgTotalSolved: userData.gfgTotalSolved ?? null,
+        gfgLastSyncedAt: userData.gfgLastSyncedAt ?? null,
         friends: userData.friends || [],
         credentials: userData.credentials || [],
         createdAt: new Date(),
@@ -346,20 +364,33 @@ export const dbHelper = {
   async getSheetProgress(userId) {
     const idStr = userId.toString();
     if (checkMongoConnection()) {
-      return await SheetProgress.find({ userId });
+      const records = await SheetProgress.find({ userId });
+      return records.map((r) => {
+        const obj = r.toObject ? r.toObject() : { ...r };
+        if (typeof obj.status === 'string') {
+          obj.status = obj.status.toLowerCase();
+        }
+        return obj;
+      });
     } else {
       const records = readJSON(SHEET_FILE);
-      return records.filter(r => r.userId === idStr);
+      return records
+        .filter(r => r.userId === idStr)
+        .map(r => ({
+          ...r,
+          status: typeof r.status === 'string' ? r.status.toLowerCase() : 'unsolved'
+        }));
     }
   },
 
   async upsertSheetProgress(userId, problemId, patternId, status) {
     const idStr = userId.toString();
+    const normalizedStatus = normalizeSheetStatus(status);
     if (checkMongoConnection()) {
       return await SheetProgress.findOneAndUpdate(
         { userId, problemId },
-        { userId, problemId, patternId, status, updatedAt: new Date() },
-        { new: true, upsert: true }
+        { userId, problemId, patternId, status: normalizedStatus, updatedAt: new Date() },
+        { new: true, upsert: true, runValidators: true }
       );
     } else {
       const records = readJSON(SHEET_FILE);
@@ -370,7 +401,7 @@ export const dbHelper = {
         userId: idStr,
         problemId,
         patternId,
-        status,
+        status: normalizedStatus,
         updatedAt: new Date()
       };
 

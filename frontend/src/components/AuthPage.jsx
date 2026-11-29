@@ -14,10 +14,6 @@ export default function AuthPage({ onAuthSuccess, connError, onRetryConnection, 
   const [location, setLocation] = useState('');
   const [college, setCollege] = useState('');
   const [branch, setBranch] = useState('');
-  const [graduationYear, setGraduationYear] = useState('');
-  const [cgpa, setCgpa] = useState('');
-  const [countryCode, setCountryCode] = useState('+91');
-  const [phone, setPhone] = useState('');
   const [codeforcesHandle, setCodeforcesHandle] = useState('');
   const [codechefHandle, setCodechefHandle] = useState('');
   const [leetcodeHandle, setLeetcodeHandle] = useState('');
@@ -69,9 +65,6 @@ export default function AuthPage({ onAuthSuccess, connError, onRetryConnection, 
             location: location.trim(),
             college: college.trim(),
             branch: branch.trim(),
-            graduationYear: graduationYear.toString().trim(),
-            cgpa: cgpa.toString().trim(),
-            phone: phone.trim() ? `${countryCode} ${phone.trim()}` : '',
             codeforcesHandle: codeforcesHandle.trim(),
             codechefHandle: codechefHandle.trim(),
             leetcodeHandle: leetcodeHandle.trim()
@@ -188,30 +181,6 @@ export default function AuthPage({ onAuthSuccess, connError, onRetryConnection, 
                     />
                   </div>
                 </div>
-                <div className="space-y-1 mt-3">
-                  <label className="text-[11px] font-semibold text-slate-500 uppercase tracking-wider">Phone Number</label>
-                  <div className="flex gap-2">
-                    <select
-                      value={countryCode}
-                      onChange={(e) => setCountryCode(e.target.value)}
-                      className="w-1/3 bg-[#110e1b] border border-slate-800 px-3 py-2.5 rounded-xl text-slate-100 outline-none focus:border-royal/20 text-xs appearance-none"
-                    >
-                      <option value="+91">+91 (India)</option>
-                      <option value="+1">+1 (USA/CAN)</option>
-                      <option value="+44">+44 (UK)</option>
-                      <option value="+61">+61 (AUS)</option>
-                      <option value="+86">+86 (CN)</option>
-                      <option value="+81">+81 (JP)</option>
-                    </select>
-                    <input
-                      type="tel"
-                      value={phone}
-                      onChange={(e) => setPhone(e.target.value)}
-                      placeholder="e.g. 9876543210"
-                      className="w-2/3 bg-[#110e1b] border border-slate-800 px-4 py-2.5 rounded-xl text-slate-100 outline-none focus:border-royal/20 text-xs"
-                    />
-                  </div>
-                </div>
                 <p className="text-[11px] font-bold text-slate-500 uppercase tracking-wider mt-3">Profile Information</p>
                 <div className="grid grid-cols-1 gap-3">
                   <div className="relative">
@@ -274,30 +243,6 @@ export default function AuthPage({ onAuthSuccess, connError, onRetryConnection, 
                         />
                       </div>
                     ) : null}
-                  </div>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-3">
-                    <div className="relative">
-                      <select
-                        value={graduationYear}
-                        onChange={(e) => setGraduationYear(e.target.value)}
-                        className="w-full bg-[#110e1b] border border-slate-800 px-4 py-2.5 rounded-xl text-slate-100 outline-none focus:border-royal/20 text-xs appearance-none"
-                      >
-                        <option value="" disabled>Grad Year</option>
-                        {Array.from({length: 6}, (_, i) => new Date().getFullYear() + i).map(year => (
-                          <option key={year} value={year}>{year}</option>
-                        ))}
-                      </select>
-                    </div>
-                    <div className="relative">
-                      <input
-                        type="number"
-                        step="0.01"
-                        value={cgpa}
-                        onChange={(e) => setCgpa(e.target.value)}
-                        placeholder="CGPA"
-                        className="w-full bg-[#110e1b] border border-slate-800 px-4 py-2.5 rounded-xl text-slate-100 outline-none focus:border-royal/20 text-xs"
-                      />
-                    </div>
                   </div>
                 </div>
                 

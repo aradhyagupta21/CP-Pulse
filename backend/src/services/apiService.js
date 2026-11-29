@@ -1,5 +1,6 @@
 import axios from 'axios';
 import * as cheerio from 'cheerio';
+import { fetchGfgProfileMetrics } from '../utils/gfgParser.js';
 
 export const apiService = {
   // Fetch Codeforces profile
@@ -385,40 +386,50 @@ export const apiService = {
   },
 
   // Fetch CodeChef profile
-  async fetchCodeChef(handle) {
+  async fetchCodeChef(handle, httpGet = axios.get) {
     if (!handle) return null;
     try {
       // Try profile scraping using axios & cheerio
-      const profileUrl = `https://www.codechef.com/users/${handle}`;
-      const response = await axios.get(profileUrl, {
+      const profileUrl = `https://www.codechef.com/users/${encodeURIComponent(handle)}`;
+      const response = await httpGet(profileUrl, {
         headers: {
           'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36'
         },
         timeout: 8000
       });
 
-      const $ = cheerio.load(response.data);
+      if (typeof response?.data !== 'string' || response.data.trim().length === 0) {
+        throw new Error('CodeChef returned empty or non-HTML response.');
+      }
 
-      // Extract current rating
-      let currentRating = 0;
+      const $ = cheerio.load(response.data);
+      const hasProfileDom =
+        $('.user-details-container').length > 0 ||
+        $('.rating-number').length > 0 ||
+        $('.problems-solved').length > 0;
+
+      if (!hasProfileDom) {
+        throw new Error('CodeChef HTML missing profile elements (possible challenge/block page).');
+      }
+
+      // Extract current rating (distinguish valid 0 from missing)
+      let parsedRating = null;
       const ratingText = $('.rating-number').first().text().trim();
-      if (ratingText) {
-        currentRating = parseInt(ratingText, 10) || 0;
+      const ratingMatch = ratingText.match(/\d+/);
+      if (ratingMatch) {
+        parsedRating = Number.parseInt(ratingMatch[0], 10);
       }
 
       // Extract highest rating
-      let maxRating = 0;
+      let parsedMaxRating = null;
       const maxRatingText = $('.rating-header small').text();
       const maxMatch = maxRatingText.match(/Highest Rating\s*(\d+)/i);
       if (maxMatch) {
-        maxRating = parseInt(maxMatch[1], 10) || 0;
-      } else {
-        maxRating = currentRating;
+        parsedMaxRating = Number.parseInt(maxMatch[1], 10);
       }
 
-      // Extract solved count
-      let solvedCount = 0;
-      // CodeChef lists total solved problems in "Total Problems Solved" section
+      // Extract solved count (distinguish valid 0 from missing)
+      let parsedSolved = null;
       const solvedHeader = $('.problems-solved h3').filter((i, el) => {
         return $(el).text().includes('Total Problems Solved');
       }).first();
@@ -426,17 +437,19 @@ export const apiService = {
       if (solvedHeader.length) {
         const solvedText = solvedHeader.text().match(/\d+/);
         if (solvedText) {
-          solvedCount = parseInt(solvedText[0], 10) || 0;
+          parsedSolved = Number.parseInt(solvedText[0], 10);
         }
       }
 
-      // If scraping failed or rating is 0, let's try the community wrapper
-      if (!currentRating || !solvedCount) {
-        throw new Error('Scraping returned empty rating or solved count. Retrying wrapper...');
+      if (parsedRating === null && parsedSolved === null) {
+        throw new Error('CodeChef profile missing rating and solved count metrics.');
       }
 
+      const currentRating = parsedRating ?? 0;
+      const maxRating = parsedMaxRating ?? currentRating;
+      const solvedCount = parsedSolved ?? 0;
+
       // If scraped successfully, build stats
-      const seed = handle.split('').reduce((acc, char) => acc + char.charCodeAt(0), 0);
       const solvedByTopic = {
         'Arrays': Math.round(solvedCount * 0.40),
         'Graphs': Math.round(solvedCount * 0.05),
@@ -463,8 +476,8 @@ export const apiService = {
           if (Array.isArray(parsedHistory)) {
             let lastRating = 1500; // Default CodeChef starting rating
             parsedHistory.forEach((h, index) => {
-              const rating = parseInt(h.rating) || 0;
-              const rank = parseInt(h.rank) || 0;
+              const rating = parseInt(h.rating, 10) || 0;
+              const rank = parseInt(h.rank, 10) || 0;
               const dateStr = h.end_date || `${h.getyear}-${h.getmonth}-${h.getday}`;
               const contestName = h.name || h.code;
               
@@ -502,81 +515,83 @@ export const apiService = {
         recentSubmissions
       };
     } catch (e) {
-      // Wrapper approach or mock fallback
       console.warn(`CodeChef scraper error: ${e.message}. Attempting community wrapper API...`);
       try {
-        const wrapperUrl = `https://codechef-api.vercel.app/handle/${handle}`;
-        const wRes = await axios.get(wrapperUrl, { timeout: 8000 });
-        if (wRes.data && wRes.data.currentRating) {
-          const wd = wRes.data;
-          const solved = wd.fullySolved?.count || wd.solvedProblems || 50;
-          return {
-            platform: 'CodeChef',
-            currentRating: wd.currentRating || 0,
-            maxRating: wd.highestRating || wd.currentRating || 0,
-            contestsCount: wd.ratingData?.length || 0,
-            solvedCount: solved,
-            solvedByTopic: {
-              'Arrays': Math.round(solved * 0.40),
-              'Graphs': Math.round(solved * 0.05),
-              'DP': Math.round(solved * 0.10),
-              'Trees': Math.round(solved * 0.05),
-              'Greedy': Math.round(solved * 0.15),
-              'Binary Search': Math.round(solved * 0.10),
-              'Math': Math.round(solved * 0.10),
-              'Strings': Math.round(solved * 0.05)
-            },
-            difficultyDistribution: {
-              Easy: Math.round(solved * 0.60),
-              Medium: Math.round(solved * 0.30),
-              Hard: Math.round(solved * 0.10)
-            },
-            ratingHistory: (wd.ratingData || []).map((r, index, arr) => {
-              const rating = parseInt(r.rating) || 0;
-              const prevRating = index > 0 ? parseInt(arr[index - 1].rating) || 1500 : 1500;
-              return {
-                contestName: r.code || r.name,
-                rating,
-                rank: parseInt(r.rank) || 0,
-                date: new Date(r.endDate || Date.now()),
-                ratingChange: rating - prevRating
-              };
-            }),
-            recentSubmissions: []
-          };
+        const wrapperUrl = `https://codechef-api.vercel.app/handle/${encodeURIComponent(handle)}`;
+        const wRes = await httpGet(wrapperUrl, { timeout: 8000 });
+        const wd = wRes?.data;
+        if (
+          wd &&
+          typeof wd === 'object' &&
+          wd.success !== false &&
+          wd.status !== 'Failed' &&
+          typeof wd.currentRating === 'number'
+        ) {
+          const solved =
+            typeof wd.fullySolved?.count === 'number'
+              ? wd.fullySolved.count
+              : (typeof wd.solvedProblems === 'number' ? wd.solvedProblems : null);
+
+          if (solved !== null) {
+            return {
+              platform: 'CodeChef',
+              currentRating: wd.currentRating,
+              maxRating: typeof wd.highestRating === 'number' ? wd.highestRating : wd.currentRating,
+              contestsCount: Array.isArray(wd.ratingData) ? wd.ratingData.length : 0,
+              solvedCount: solved,
+              solvedByTopic: {
+                'Arrays': Math.round(solved * 0.40),
+                'Graphs': Math.round(solved * 0.05),
+                'DP': Math.round(solved * 0.10),
+                'Trees': Math.round(solved * 0.05),
+                'Greedy': Math.round(solved * 0.15),
+                'Binary Search': Math.round(solved * 0.10),
+                'Math': Math.round(solved * 0.10),
+                'Strings': Math.round(solved * 0.05)
+              },
+              difficultyDistribution: {
+                Easy: Math.round(solved * 0.60),
+                Medium: Math.round(solved * 0.30),
+                Hard: Math.round(solved * 0.10)
+              },
+              ratingHistory: (wd.ratingData || [])
+                .filter((r) => r && r.endDate)
+                .map((r, index, arr) => {
+                  const rating = parseInt(r.rating, 10) || 0;
+                  const prevRating = index > 0 ? parseInt(arr[index - 1].rating, 10) || 1500 : 1500;
+                  return {
+                    contestName: r.code || r.name,
+                    rating,
+                    rank: parseInt(r.rank, 10) || 0,
+                    date: new Date(r.endDate),
+                    ratingChange: rating - prevRating
+                  };
+                }),
+              recentSubmissions: []
+            };
+          }
         }
       } catch (wrapperError) {
         console.warn(`CodeChef community wrapper failed: ${wrapperError.message}`);
       }
       
-      console.warn(`Returning CodeChef mock data for handle ${handle}`);
+      console.warn(`CodeChef fetch failed for handle ${handle}; preserving existing cached stats.`);
       throw e;
     }
   },
 
   // Fetch GeeksforGeeks profile stats
-  async fetchGeeksforGeeks(handle) {
+  async fetchGeeksforGeeks(handle, httpGet = axios.get) {
     if (!handle) return null;
     try {
-      const url = `https://www.geeksforgeeks.org/user/${handle}/`;
-      const res = await axios.get(url, {
-        headers: {
-          'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
-          'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
-        },
-        timeout: 8000
-      });
+      const result = await fetchGfgProfileMetrics(handle, httpGet);
+      if (!result.success || !result.metrics || result.metrics.totalSolved === null) {
+        console.warn(`GFG fetch did not return valid profile metrics for ${handle} (${result.reason}); preserving saved stats.`);
+        return null;
+      }
 
-      const html = res.data.replace(/\\"/g, '"').replace(/\\\\/g, '\\');
-
-      let totalSolved = 0;
-      let score = 0;
-
-      const totalSolvedMatch = html.match(/"total_problems_solved"\s*:\s*(\d+)/);
-      if (totalSolvedMatch) totalSolved = parseInt(totalSolvedMatch[1], 10);
-
-      const scoreMatch = html.match(/"score"\s*:\s*(\d+)/);
-      if (scoreMatch) score = parseInt(scoreMatch[1], 10);
+      const totalSolved = result.metrics.totalSolved;
+      const score = result.metrics.score ?? 0;
 
       return {
         platform: 'GeeksforGeeks',

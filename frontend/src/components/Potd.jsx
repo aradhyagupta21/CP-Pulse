@@ -10,7 +10,7 @@ export default function Potd({ currentUser, stats }) {
   const [liveGfgPotd, setLiveGfgPotd] = useState(null);
   
   const [lcStats, setLcStats] = useState({ streak: 0, totalSolved: 0, todaySolved: false });
-  const [gfgStats, setGfgStats] = useState({ streak: 0, maxStreak: 0, totalSolved: 0, todaySolved: false });
+  const [gfgStats, setGfgStats] = useState({ streak: null, maxStreak: null, totalSolved: null, todaySolved: false, success: true });
   
   const [isLoading, setIsLoading] = useState(true);
   const [isRefreshing, setIsRefreshing] = useState(false);
@@ -65,7 +65,10 @@ export default function Potd({ currentUser, stats }) {
 
   // Fallback solved count from stats if available
   const lcSolvedFromStats = stats?.find(s => s.platform === 'LeetCode')?.solvedCount || 0;
-  const gfgSolvedFromStats = stats?.find(s => s.platform === 'GeeksforGeeks' || s.platform === 'GFG')?.solvedCount || 0;
+  const gfgSolvedFromStats = stats?.find(s => s.platform === 'GeeksforGeeks' || s.platform === 'GFG')?.solvedCount ?? null;
+  const displayGfgTotalSolved = gfgStats.totalSolved ?? gfgSolvedFromStats;
+  const displayGfgStreak = gfgStats.streak;
+  const displayGfgMaxStreak = gfgStats.maxStreak;
 
   if (isLoading) {
     return (
@@ -229,23 +232,27 @@ export default function Potd({ currentUser, stats }) {
               <div>
                 <p className="text-[10px] font-bold text-slate-500 uppercase tracking-widest mb-1">Total Solved</p>
                 <div className="text-3xl sm:text-4xl font-black text-slate-800 dark:text-slate-200">
-                  {gfgStats.totalSolved || gfgSolvedFromStats}
+                  {displayGfgTotalSolved ?? '—'}
                 </div>
               </div>
               <div className="w-px h-12 bg-slate-200 dark:bg-slate-800"></div>
               <div>
                 <p className="text-[10px] font-bold text-slate-500 uppercase tracking-widest mb-1">Current Streak</p>
                 <div className="text-3xl sm:text-4xl font-black text-emerald-500 flex items-baseline justify-center gap-1">
-                  {gfgStats.streak}
-                  <span className="text-sm font-bold text-slate-500">Days</span>
+                  {displayGfgStreak ?? '—'}
+                  {displayGfgStreak !== null && displayGfgStreak !== undefined && (
+                    <span className="text-sm font-bold text-slate-500">Days</span>
+                  )}
                 </div>
               </div>
               <div className="w-px h-12 bg-slate-200 dark:bg-slate-800"></div>
               <div>
                 <p className="text-[10px] font-bold text-slate-500 uppercase tracking-widest mb-1">Max Streak</p>
                 <div className="text-3xl sm:text-4xl font-black text-amber-500 flex items-baseline justify-center gap-1">
-                  {gfgStats.maxStreak ?? 0}
-                  <span className="text-sm font-bold text-slate-500">Days</span>
+                  {displayGfgMaxStreak ?? '—'}
+                  {displayGfgMaxStreak !== null && displayGfgMaxStreak !== undefined && (
+                    <span className="text-sm font-bold text-slate-500">Days</span>
+                  )}
                 </div>
               </div>
             </div>
