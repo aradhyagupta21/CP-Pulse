@@ -237,7 +237,7 @@ export default function InterviewPractice({ currentUser }) {
             Interview Practice
           </h1>
           <p className="text-slate-500 dark:text-slate-400 mt-2 max-w-2xl text-sm">
-            {interviewSheetMeta.title} — {interviewSheetMeta.totalTopics} structured day-wise topics and{' '}
+            {interviewSheetMeta.title} — {interviewSheetMeta.totalTopics} topic sections and{' '}
             {interviewSheetMeta.totalQuestions} curated problems from Apna College&apos;s updated DSA Sheet.
           </p>
         </div>

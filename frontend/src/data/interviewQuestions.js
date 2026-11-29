@@ -2,17 +2,21 @@
 export const APNA_COLLEGE_SHEET_URL = "https://dsa.apnacollege.in/sheet/dsa-sheet";
 
 export const interviewSheetMeta = {
-  title: "DSA Sheet Most Important Interview Questions",
-  description: "Most Important Interview Questions",
-  totalTopics: 34,
-  totalQuestions: 190,
-  difficultyCounts: {"Easy":40,"Medium":115,"Hard":35},
+  "title": "DSA Sheet Most Important Interview Questions",
+  "description": "Most Important Interview Questions",
+  "totalTopics": 34,
+  "totalQuestions": 190,
+  "difficultyCounts": {
+    "Easy": 40,
+    "Medium": 115,
+    "Hard": 35
+  }
 };
 
 export const interviewTopics = [
   {
     "id": "TOPIC_5081_ID",
-    "topicName": "Day 1 : Array (Part 1)",
+    "topicName": "Array (Part 1)",
     "category": "Array",
     "seqNo": 1,
     "questions": [
@@ -137,7 +141,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_9842_ID",
-    "topicName": "Day 2 : Array (Part 2)",
+    "topicName": "Array (Part 2)",
     "category": "Array",
     "seqNo": 2,
     "questions": [
@@ -251,7 +255,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_4929_ID",
-    "topicName": "Day 3 : Array (Part 3)",
+    "topicName": "Array (Part 3)",
     "category": "Array",
     "seqNo": 3,
     "questions": [
@@ -335,7 +339,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_4191_ID",
-    "topicName": "Day 4 : Array (Part 4)",
+    "topicName": "Array (Part 4)",
     "category": "Array",
     "seqNo": 4,
     "questions": [
@@ -427,7 +431,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_4812_ID",
-    "topicName": "Day 5 : Array (Part 5)",
+    "topicName": "Array (Part 5)",
     "category": "Array",
     "seqNo": 5,
     "questions": [
@@ -504,7 +508,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_3922_ID",
-    "topicName": "Day 6 : Strings (Part 1)",
+    "topicName": "Strings (Part 1)",
     "category": "Strings",
     "seqNo": 6,
     "questions": [
@@ -624,7 +628,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_5424_ID",
-    "topicName": "Day 7 : Strings (Part 2)",
+    "topicName": "Strings (Part 2)",
     "category": "Strings",
     "seqNo": 7,
     "questions": [
@@ -744,7 +748,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_9251_ID",
-    "topicName": "Day 8 : Binary Search",
+    "topicName": "Binary Search",
     "category": "Binary Search",
     "seqNo": 8,
     "questions": [
@@ -888,7 +892,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_3565_ID",
-    "topicName": "Day 9 : Recursion & Backtracking",
+    "topicName": "Recursion & Backtracking (Part 1)",
     "category": "Recursion & Backtracking",
     "seqNo": 9,
     "questions": [
@@ -994,7 +998,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_4894_ID",
-    "topicName": "Day 10 : Recursion & Backtracking",
+    "topicName": "Recursion & Backtracking (Part 2)",
     "category": "Recursion & Backtracking",
     "seqNo": 10,
     "questions": [
@@ -1093,7 +1097,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_7754_ID",
-    "topicName": "Day 11 : Linked List (Part 1)",
+    "topicName": "Linked List (Part 1)",
     "category": "Linked List",
     "seqNo": 11,
     "questions": [
@@ -1223,7 +1227,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_3765_ID",
-    "topicName": "Day 12 : Linked List (Part 2)",
+    "topicName": "Linked List (Part 2)",
     "category": "Linked List",
     "seqNo": 12,
     "questions": [
@@ -1355,7 +1359,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_3047_ID",
-    "topicName": "Day 13 : Stacks & Queues (Part 1)",
+    "topicName": "Stacks & Queues (Part 1)",
     "category": "Stacks & Queues",
     "seqNo": 13,
     "questions": [
@@ -1484,7 +1488,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_3480_ID",
-    "topicName": "Day 14 : Stacks & Queues (Part 2)",
+    "topicName": "Stacks & Queues (Part 2)",
     "category": "Stacks & Queues",
     "seqNo": 14,
     "questions": [
@@ -1595,7 +1599,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_4839_ID",
-    "topicName": "Day 15 : Stacks & Queues (Part 3)",
+    "topicName": "Stacks & Queues (Part 3)",
     "category": "Stacks & Queues",
     "seqNo": 15,
     "questions": [
@@ -1706,7 +1710,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_5310_ID",
-    "topicName": "Day 16 : Binary Trees (Part 1)",
+    "topicName": "Binary Trees (Part 1)",
     "category": "Binary Trees",
     "seqNo": 16,
     "questions": [
@@ -1824,7 +1828,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_6132_ID",
-    "topicName": "Day 17 : Binary Trees (Part 2)",
+    "topicName": "Binary Trees (Part 2)",
     "category": "Binary Trees",
     "seqNo": 17,
     "questions": [
@@ -1950,7 +1954,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_5173_ID",
-    "topicName": "Day 18 : Binary Trees (Part 3)",
+    "topicName": "Binary Trees (Part 3)",
     "category": "Binary Trees",
     "seqNo": 18,
     "questions": [
@@ -2071,7 +2075,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_3893_ID",
-    "topicName": "Day 19 : Binary Trees (Part 4)",
+    "topicName": "Binary Trees (Part 4)",
     "category": "Binary Trees",
     "seqNo": 19,
     "questions": [
@@ -2192,7 +2196,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_3561_ID",
-    "topicName": "Day 20 : BST (Part 1)",
+    "topicName": "BST (Part 1)",
     "category": "BST",
     "seqNo": 20,
     "questions": [
@@ -2297,7 +2301,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_8376_ID",
-    "topicName": "Day 21 : BST (Part 2)",
+    "topicName": "BST (Part 2)",
     "category": "BST",
     "seqNo": 21,
     "questions": [
@@ -2391,7 +2395,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_9297_ID",
-    "topicName": "Day 22 : BST (Part 3)",
+    "topicName": "BST (Part 3)",
     "category": "BST",
     "seqNo": 22,
     "questions": [
@@ -2486,7 +2490,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_9795_ID",
-    "topicName": "Day 23 : Heaps",
+    "topicName": "Heaps",
     "category": "Heaps",
     "seqNo": 23,
     "questions": [
@@ -2616,7 +2620,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_4429_ID",
-    "topicName": "Day 24 : Tries",
+    "topicName": "Tries",
     "category": "Tries",
     "seqNo": 24,
     "questions": [
@@ -2715,7 +2719,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_7959_ID",
-    "topicName": "Day 25 : Graphs (Part 1)",
+    "topicName": "Graphs (Part 1)",
     "category": "Graphs",
     "seqNo": 25,
     "questions": [
@@ -2834,7 +2838,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_9345_ID",
-    "topicName": "Day 26 : Graphs (Part 2)",
+    "topicName": "Graphs (Part 2)",
     "category": "Graphs",
     "seqNo": 26,
     "questions": [
@@ -2964,7 +2968,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_7733_ID",
-    "topicName": "Day 27 : Graphs (Part 3)",
+    "topicName": "Graphs (Part 3)",
     "category": "Graphs",
     "seqNo": 27,
     "questions": [
@@ -3109,7 +3113,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_2732_ID",
-    "topicName": "Day 28 : Graphs (Part 4)",
+    "topicName": "Graphs (Part 4)",
     "category": "Graphs",
     "seqNo": 28,
     "questions": [
@@ -3239,7 +3243,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_7546_ID",
-    "topicName": "Day 29 : DP (Part 1)",
+    "topicName": "DP (Part 1)",
     "category": "DP",
     "seqNo": 29,
     "questions": [
@@ -3359,7 +3363,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_5236_ID",
-    "topicName": "Day 30 : DP (Part 2)",
+    "topicName": "DP (Part 2)",
     "category": "DP",
     "seqNo": 30,
     "questions": [
@@ -3481,7 +3485,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_2286_ID",
-    "topicName": "Day 31 : DP (Part 3)",
+    "topicName": "DP (Part 3)",
     "category": "DP",
     "seqNo": 31,
     "questions": [
@@ -3572,7 +3576,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_7859_ID",
-    "topicName": "Day 32 : DP (Part 4)",
+    "topicName": "DP (Part 4)",
     "category": "DP",
     "seqNo": 32,
     "questions": [
@@ -3680,7 +3684,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_5398_ID",
-    "topicName": "Day 33 : Greedy",
+    "topicName": "Greedy",
     "category": "Greedy",
     "seqNo": 33,
     "questions": [
@@ -3795,7 +3799,7 @@ export const interviewTopics = [
   },
   {
     "id": "TOPIC_7967_ID",
-    "topicName": "Day 34 : Miscellaneous",
+    "topicName": "Miscellaneous",
     "category": "Miscellaneous",
     "seqNo": 34,
     "questions": [
@@ -3886,7 +3890,7 @@ export const interviewTopics = [
 ];
 
 export const interviewQuestions = {
-  "Day 1 : Array (Part 1)": [
+  "Array (Part 1)": [
     {
       "id": "QUESTION_8977_ID",
       "slug": "merge-2-sorted-arrays",
@@ -4005,7 +4009,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 2 : Array (Part 2)": [
+  "Array (Part 2)": [
     {
       "id": "QUESTION_2285_ID",
       "slug": "kadanes-algorithm",
@@ -4113,7 +4117,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 3 : Array (Part 3)": [
+  "Array (Part 3)": [
     {
       "id": "QUESTION_9315_ID",
       "slug": "set-matrix-zeroes",
@@ -4191,7 +4195,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 4 : Array (Part 4)": [
+  "Array (Part 4)": [
     {
       "id": "QUESTION_2768_ID",
       "slug": "spiral-matrix",
@@ -4277,7 +4281,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 5 : Array (Part 5)": [
+  "Array (Part 5)": [
     {
       "id": "QUESTION_3734_ID",
       "slug": "trapping-rainwater",
@@ -4348,7 +4352,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 6 : Strings (Part 1)": [
+  "Strings (Part 1)": [
     {
       "id": "QUESTION_2131_ID",
       "slug": "valid-palindrome",
@@ -4462,7 +4466,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 7 : Strings (Part 2)": [
+  "Strings (Part 2)": [
     {
       "id": "QUESTION_7763_ID",
       "slug": "group-anagrams",
@@ -4576,7 +4580,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 8 : Binary Search": [
+  "Binary Search": [
     {
       "id": "QUESTION_1531_ID",
       "slug": "aggressive-cows",
@@ -4714,7 +4718,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 9 : Recursion & Backtracking": [
+  "Recursion & Backtracking (Part 1)": [
     {
       "id": "QUESTION_8263_ID",
       "slug": "n-queens",
@@ -4814,7 +4818,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 10 : Recursion & Backtracking": [
+  "Recursion & Backtracking (Part 2)": [
     {
       "id": "QUESTION_2971_ID",
       "slug": "merge-sort",
@@ -4907,7 +4911,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 11 : Linked List (Part 1)": [
+  "Linked List (Part 1)": [
     {
       "id": "QUESTION_6546_ID",
       "slug": "middle-of-a-linked-list",
@@ -5031,7 +5035,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 12 : Linked List (Part 2)": [
+  "Linked List (Part 2)": [
     {
       "id": "QUESTION_1801_ID",
       "slug": "is-ll-a-palindrome-or-not",
@@ -5157,7 +5161,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 13 : Stacks & Queues (Part 1)": [
+  "Stacks & Queues (Part 1)": [
     {
       "id": "QUESTION_4213_ID",
       "slug": "implement-queue-using-stack",
@@ -5280,7 +5284,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 14 : Stacks & Queues (Part 2)": [
+  "Stacks & Queues (Part 2)": [
     {
       "id": "QUESTION_6263_ID",
       "slug": "next-smaller-element",
@@ -5385,7 +5389,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 15 : Stacks & Queues (Part 3)": [
+  "Stacks & Queues (Part 3)": [
     {
       "id": "QUESTION_4838_ID",
       "slug": "stock-span",
@@ -5490,7 +5494,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 16 : Binary Trees (Part 1)": [
+  "Binary Trees (Part 1)": [
     {
       "id": "QUESTION_1044_ID",
       "slug": "preorder-traversal",
@@ -5602,7 +5606,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 17 : Binary Trees (Part 2)": [
+  "Binary Trees (Part 2)": [
     {
       "id": "QUESTION_2424_ID",
       "slug": "subtree-of-another-tree",
@@ -5722,7 +5726,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 18 : Binary Trees (Part 3)": [
+  "Binary Trees (Part 3)": [
     {
       "id": "QUESTION_6695_ID",
       "slug": "transform-to-sum-tree",
@@ -5837,7 +5841,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 19 : Binary Trees (Part 4)": [
+  "Binary Trees (Part 4)": [
     {
       "id": "QUESTION_4792_ID",
       "slug": "flatten-bt-to-ll",
@@ -5952,7 +5956,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 20 : BST (Part 1)": [
+  "BST (Part 1)": [
     {
       "id": "QUESTION_8821_ID",
       "slug": "validate-bst",
@@ -6051,7 +6055,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 21 : BST (Part 2)": [
+  "BST (Part 2)": [
     {
       "id": "QUESTION_4693_ID",
       "slug": "recover-bst",
@@ -6139,7 +6143,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 22 : BST (Part 3)": [
+  "BST (Part 3)": [
     {
       "id": "QUESTION_8368_ID",
       "slug": "merge-2-bsts",
@@ -6228,7 +6232,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 23 : Heaps": [
+  "Heaps": [
     {
       "id": "QUESTION_7928_ID",
       "slug": "heap-sort",
@@ -6352,7 +6356,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 24 : Tries": [
+  "Tries": [
     {
       "id": "QUESTION_9595_ID",
       "slug": "word-break-problem",
@@ -6445,7 +6449,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 25 : Graphs (Part 1)": [
+  "Graphs (Part 1)": [
     {
       "id": "QUESTION_1145_ID",
       "slug": "bfs-breadth-first-search",
@@ -6558,7 +6562,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 26 : Graphs (Part 2)": [
+  "Graphs (Part 2)": [
     {
       "id": "QUESTION_6936_ID",
       "slug": "flood-fill-algorithm",
@@ -6682,7 +6686,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 27 : Graphs (Part 3)": [
+  "Graphs (Part 3)": [
     {
       "id": "QUESTION_6693_ID",
       "slug": "rotting-oranges",
@@ -6821,7 +6825,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 28 : Graphs (Part 4)": [
+  "Graphs (Part 4)": [
     {
       "id": "QUESTION_6772_ID",
       "slug": "number-of-provinces",
@@ -6945,7 +6949,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 29 : DP (Part 1)": [
+  "DP (Part 1)": [
     {
       "id": "QUESTION_7615_ID",
       "slug": "0-1-knapsack",
@@ -7059,7 +7063,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 30 : DP (Part 2)": [
+  "DP (Part 2)": [
     {
       "id": "QUESTION_3369_ID",
       "slug": "longest-common-substring",
@@ -7175,7 +7179,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 31 : DP (Part 3)": [
+  "DP (Part 3)": [
     {
       "id": "QUESTION_5966_ID",
       "slug": "nth-catalan",
@@ -7260,7 +7264,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 32 : DP (Part 4)": [
+  "DP (Part 4)": [
     {
       "id": "QUESTION_1976_ID",
       "slug": "minimum-partitioning",
@@ -7362,7 +7366,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 33 : Greedy": [
+  "Greedy": [
     {
       "id": "QUESTION_5237_ID",
       "slug": "fractional-knapsack",
@@ -7471,7 +7475,7 @@ export const interviewQuestions = {
       ]
     }
   ],
-  "Day 34 : Miscellaneous": [
+  "Miscellaneous": [
     {
       "id": "QUESTION_1650_ID",
       "slug": "power-set",
